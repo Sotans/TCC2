@@ -1,0 +1,122 @@
+\chapter{Trabalhos Relacionados}
+\label{cap:trabalhos-relacionados}
+
+Esta seção apresenta uma revisão de trabalhos existentes com temáticas correlatas ao desenvolvimento de plataformas interativas e à aplicação de metodologias ativas de aprendizagem no ensino de conceitos matemáticos e de computação gráfica. O estudo tem como ponto de partida a pesquisa base de Damiano \cite{damiano2025}, que estabeleceu o CG.lab como um Laboratório Virtual de Aprendizagem, e expande a análise para ferramentas de referência como o PhET Interactive Simulations \cite{phet2008}, a obra Immersive Linear Algebra \cite{strom2016}, o GeoGebra \cite{hohenwarter2007} e o iGeom \cite{brandao2010}. A avaliação comparativa entre essas abordagens permite identificar as distinções metodológicas fundamentais entre os sistemas de livre exploração e a proposta de um ambiente estruturado por trilhas de aprendizagem e feedback mediado.
+
+\section{CG.lab}
+\label{sec:trabalho-base}
+
+A primeira versão do CG.lab, desenvolvida por Damiano \cite{damiano2025}, estabeleceu as bases de uma plataforma web interativa voltada para o ensino de álgebra linear aplicada à computação gráfica. O projeto consolidou-se como um Laboratório Virtual de Aprendizagem (LVA), focado em tornar menos abstratos conceitos como vetores, matrizes e transformações geométricas através de manipulações 2D e 3D. A iniciativa buscou integrar o rigor matemático da álgebra linear com a visualização prática necessária para a compreensão dos fundamentos de renderização.
+
+A metodologia adotada pelo autor incluiu o levantamento de requisitos via brainstorming, o desenvolvimento de um Mínimo Produto Viável (MVP) e um estudo de caso aplicado com estudantes da disciplina de Computação Gráfica na Universidade Federal do Ceará. A plataforma implementou exercícios com feedback imediato e recursos iniciais de gamificação, como missões diárias e sequência de dias, permitindo a validação prática da usabilidade e da eficácia pedagógica da ferramenta. Os resultados da pesquisa original indicaram que a visualização matemática e o feedback em tempo real foram os elementos de maior impacto positivo na percepção dos alunos.
+
+O presente trabalho assume a continuidade desta iniciativa, operando como uma expansão e refinamento da base estabelecida pelo projeto original. Enquanto o trabalho de Damiano \cite{damiano2025} concentrou-se na concepção, implementação e validação inicial do sistema, a pesquisa atual tem como objetivo a evolução da ferramenta. Este desenvolvimento não apenas herda as funcionalidades desenvolvidas anteriormente, mas também incorpora as sugestões de melhoria coletadas no estudo de caso original, como o refinamento da mediação cognitiva e a ampliação da complexidade dos exercícios, para consolidar a plataforma como uma ferramenta de ensino cada vez mais completa e robusta.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{figuras/cglab.png}
+    \caption{Interface de questões no CG.lab.}
+    \fonte{\cite{cglab_points2d}}
+    \label{fig:cglab_points2d}
+\end{figure}
+
+\section{PhET Interactive Simulations}
+\label{sec:trabalho-relacionado-a}
+
+
+O projeto \textit{PhET Interactive Simulations}, fundado pela Universidade de Colorado Boulder, consiste em uma plataforma global que disponibiliza um amplo acervo de simulações interativas de código aberto voltadas para as áreas de ciências e matemática \cite{phet2008}. O propósito central desta iniciativa é fornecer ferramentas digitais que traduzam conceitos abstratos e fórmulas complexas em representações visíveis, permitindo que modelos matemáticos e fenômenos científicos sejam explorados diretamente através de uma interface gráfica dinâmica.
+
+Em termos funcionais, as ferramentas do PhET operam como laboratórios virtuais de livre manipulação. Os usuários interagem diretamente com o sistema por meio de componentes de interface amigáveis, tais como barras deslizantes (\textit{sliders}), campos editáveis e vetores arrastáveis. À medida que o operador altera esses parâmetros numéricos ou espaciais, a tela reage instantaneamente e sem latência, atualizando os gráficos e as equações em sincronia para demonstrar o comportamento imediato do sistema em resposta às modificações efetuadas.
+
+A distinção fundamental entre o ecossistema do PhET e a proposta do CG.lab reside no escopo temático e na mecânica de navegação da plataforma. Enquanto o PhET foi concebido como uma biblioteca generalista que abrange múltiplas disciplinas de ciências sob um modelo de simulação totalmente aberto (formato \textit{sandbox}), o CG.lab concentra-se de forma estrita na Álgebra Linear aplicada à Computação Gráfica. Além disso, ao invés de adotar uma exploração puramente livre e sem direcionamento fixo, o CG.lab organiza o aprendizado por meio de uma trilha sequencial de exercícios práticos e desafios guiados, fornecendo validação instantânea de respostas passo a passo.
+
+\begin{figure}[H]
+    \centering
+    \caption{Interface de simulação interativa da plataforma PhET}
+    \label{fig:phet_interface}
+    \includegraphics[width=0.8\textwidth]{3-pos-textuais/anexos/phet-simulacao.png}
+    \fonte{PhET Interactive Simulations \cite{phet2008}.}
+\end{figure}
+
+\section{Immersive Linear Algebra}
+
+Uma abordagem estritamente voltada à exploração visual e geométrica é encontrada no \textit{Immersive Linear Algebra}, desenvolvido por Strömbom e Akenine-Möller (2016) \cite{strom2016}. O projeto estruturou-se como o primeiro livro didático digital de Álgebra Linear a substituir completamente as tradicionais ilustrações estáticas por diagramas tridimensionais interativos. A intenção principal da obra é fazer com que o leitor manipule diretamente os componentes geométricos na tela, facilitando a compreensão da equivalência analítica e vetorial de maneira imediata.
+
+Na prática, as páginas do livro incorporam gráficos em WebGL que operam em perfeita sincronia com o texto explicativo. Quando o usuário interage com os diagramas arrastando vetores, alterando orientações ou modificando vértices, o sistema recalcula instantaneamente os valores algébricos e atualiza tanto o cenário em três dimensões quanto as matrizes e equações que compõem o corpo do texto. Essa dinâmica reativa elimina qualquer latência ou quebra de contexto, permitindo que as transformações matriciais e operações como o produto vetorial sejam observadas no momento exato de sua execução.
+
+Embora o \textit{Immersive Linear Algebra} e o CG.lab compartilhem o uso de gráficos interativos para mitigar a abstração da disciplina, as duas propostas seguem rumos distintos quanto à dinâmica de uso. O livro digital assume um caráter essencialmente expositivo e demonstrativo, servindo como material de consulta onde o estudante atua como um leitor ativo que valida propriedades pré-existentes. O CG.lab, por outro lado, consolida-se como uma plataforma de exercício e prática. Nele, a interação não é apenas um complemento à leitura, mas o motor para a resolução de desafios estruturados, nos quais o aluno deve programar parâmetros de matrizes e reordenar sequências de operações dentro de uma lógica de verificação ativa e progressiva.
+
+\begin{figure}[H]
+    \centering
+    \caption{Interface de demonstração vetorial interativa do Immersive Linear Algebra}
+    \label{fig:immersive_interface}
+    \includegraphics[width=0.8\textwidth]{3-pos-textuais/anexos/imerssive-algebra.png}
+    \fonte{Str{\"o}mbom e Akenine-M{\"o}ller \cite{strom2016}.}
+\end{figure}
+
+\section{GeoGebra}
+
+O \textit{GeoGebra} consolida-se globalmente como uma das principais ferramentas de geometria dinâmica aplicadas ao cenário educacional. De acordo com \citeonline{hohenwarter2007}, a plataforma caracteriza-se essencialmente como um software de matemática dinâmica projetado para unir conceitos de geometria, álgebra e cálculo em um único ambiente de aprendizado. Sob essa ótica, os autores destacam que a ferramenta opera simultaneamente em duas frentes: como um sistema geométrico interativo capaz de gerar e modificar de forma dinâmica pontos, vetores, segmentos e funções, e como um ambiente analítico em que equações e coordenadas podem ser inseridas diretamente para manipular variáveis numéricas e computar operações algébricas.
+
+Na prática, esse encontro conceitual altera profundamente a maneira como o estudante interage com a matemática abstrata. Em vez de visualizar matrizes e sistemas lineares como blocos estáticos de números isolados em um papel, o usuário ganha a capacidade de manipular diretamente as coordenadas em uma planilha dinâmica. O grande mérito da plataforma está na eliminação de barreiras visuais: ao alimentar o sistema com uma matriz de transformação, o motor gráfico gera de forma síncrona as retas, planos ou vetores correspondentes no espaço tridimensional ($R^3$). Se o aluno utiliza controles deslizantes (\textit{sliders}) para alterar um coeficiente, o \textit{GeoGebra} recalcula a operação instantaneamente, permitindo que movimentos de translação, rotação ou escala sejam percebidos no mesmo milissegundo, construindo uma ponte direta entre a álgebra analítica e a intuição geométrica.
+
+Embora o \textit{GeoGebra} ofereça uma excelente resposta gráfica e uma dinâmica reativa eficaz, a sua proposta afasta-se do escopo do CG.lab devido à sua natureza generalista e exploratória. Sendo um ambiente puramente aberto, o software não impõe caminhos ou restrições procedimentais ao usuário, transferindo para o aluno ou para o roteiro do docente a tarefa de estruturar uma sequência lógica de aprendizado. O CG.lab, em contrapartida, especializa-se no nicho da Álgebra Linear voltada à Computação Gráfica por meio de uma arquitetura baseada em desafios fechados. O sistema proposto não apenas renderiza o espaço dinâmico, mas guia o estudante por meio de validações locais e sequenciais de exercícios, apresentando dicas analíticas específicas sempre que uma operação elementar ou um parâmetro matricial incorreto for detectado.
+
+\begin{figure}[H]
+    \centering
+    \caption{Interface gráfica do GeoGebra exibindo soma de setores e suas propriedades}
+    \label{fig:geogebra_3d}
+    \includegraphics[width=0.8\textwidth]{3-pos-textuais/anexos/geogebra.png}
+    \fonte{Adaptado de \citeonline{geogebra_resource}.}
+\end{figure}
+
+\section{iGeom}
+
+Uma iniciativa que se destaca pelo incentivo à experimentação prática é o \textit{iGeom} (Geometria Interativa na Web), desenvolvido pelo Laboratório de Informática na Educação do IME-USP \cite{brandao2010}. A proposta nasceu do desejo de transformar o estudo da geometria tradicionalmente centrado em livros e lousas estáticas em um processo dinâmico conduzido pelo próprio estudante diretamente no navegador, estimulando a investigação autônoma de propriedades matemáticas.
+
+A grande inovação prática do \textit{iGeom} está na sua capacidade de avaliar as tarefas de forma automática. Em vez de funcionar apenas como uma tela de desenho digital passiva, o sistema permite que o docente elabore problemas específicos como rotacionar ou refletir um polígono e acompanha as ações do aluno passo a passo. À medida que o estudante move pontos e retas na interface, o software calcula as propriedades geométricas nos bastidores para verificar se a lógica matemática foi respeitada. Esse retorno imediato poupa o aluno de carregar dúvidas ao longo do exercício e fornece um histórico valioso sobre o percurso de aprendizado e as tentativas da turma.
+
+Mesmo compartilhando esse espírito de dar feedbacks instantâneos e colocar o estudante no centro da atividade, o \textit{iGeom} e o CG.lab seguem por caminhos teóricos e práticos bem diferentes. O software da USP concentra-se na geometria euclidiana clássica, disponibilizando ferramentas virtuais que simulam o uso do compasso e da régua na tela. O CG.lab, por sua vez, olha para o inverso dessa moeda: o foco está na estrutura algébrica oculta por trás dos gráficos. No ambiente do CG.lab, o motor principal da interação não é o desenho livre, mas sim a manipulação direta de matrizes, vetores e algoritmos de escalonamento. São essas equações que geram e movimentam o cenário tridimensional em tempo real. Além disso, enquanto o \textit{iGeom} funciona como uma tela em branco aberta para construções do zero, o CG.lab acolhe o estudante por meio de uma jornada guiada por desafios sequenciais e suportes cognitivos em tempo real, planejados para reduzir a frustração com o formalismo matemático.
+
+\begin{figure}[H]
+    \centering
+    \caption{Interface de execução do iGeom exibindo o ambiente de construções geométricas no navegador}
+    \label{fig:igeom_interface}
+    \includegraphics[width=0.8\textwidth]{figuras/igeom.jpg}
+    
+    \vspace{0.1cm}
+    \small Fonte: Adaptado de \citeonline{igeom_site2026}.
+\end{figure}
+
+\section{Tabela Comparativa}
+
+O Quadro \ref{quadro:comparativo_final} apresenta uma comparação entre os trabalhos relacionados e o presente trabalho, com base em quatro critérios principais: (1) se o trabalho incorpora elementos de gamificação, como pontuação, sequências, incentivo à prática e engajamento do usuário; (2) se oferece controle de progresso para o usuário; (3) se possui uma estrutura sequencial de conteúdos com progressão de dificuldade; e (4) a qual modalidade de software educacional o trabalho se enquadra.
+
+\begin{quadro}[H]
+    \centering
+    \caption{Comparação dos trabalhos relacionados frente ao CG.lab}
+    \label{quadro:comparativo_final}
+    \begin{tabular}{|p{4.2cm}|c|c|c|p{6.8cm}|}
+        \hline
+        \textbf{Trabalho} & \textbf{(1)} & \textbf{(2)} & \textbf{(3)} & \textbf{(4)} \\ \hline
+        PhET \cite{phet2008} & & & & Simulação e modelagem \\ \hline
+        Immersive Linear Algebra \cite{strom2016} & & & \checkmark & Hipertexto/Hipermídia, Tutorial \\ \hline
+        GeoGebra \cite{hohenwarter2007} & & & & Simulação e modelagem \\ \hline
+        iGeom \cite{brandao2010} & & \checkmark & & Simulação e modelagem, Exercício e prática \\ \hline
+        \textbf{Este trabalho (CG.lab)} & \checkmark & \checkmark & \checkmark & \textbf{Exercício e prática, Simulação e modelagem, Tutorial} \\ \hline
+    \end{tabular}
+    \fonte{Elaborado pelo autor.}
+\end{quadro}
+
+Observando a comparação do Quadro \ref{quadro:comparativo_final}, nota-se que os trabalhos correlatos não atendem aos critérios de gamificação (1) e controle de progresso (2), assim como não apresentam uma estrutura de conteúdos baseada em progressão sequencial de dificuldade (3). Isso ocorre porque essas ferramentas foram desenvolvidas principalmente como ambientes de exploração aberta ou materiais de consulta. Dessa forma, o CG.lab atua de maneira complementar a essa literatura, integrando essas três competências para apoiar o percurso do estudante.
+
+O CG.lab pode ser classificado como um software educacional que combina características de exercício e prática, simulação e modelagem e tutorial. Isso se deve ao fato de a plataforma permitir a experimentação interativa (simulação e modelagem), guiar os alunos através de uma estrutura didática progressiva (tutorial), e propor desafios com exercícios estruturados para a fixação dos conceitos (exercício e prática).
+
+Diante dessa análise, permanecem duas lacunas principais. A primeira refere-se às
+ferramentas correlatas, que não estruturam o percurso do estudante nem oferecem um
+\textit{feedback} que oriente a correção do próprio raciocínio. A segunda refere-se à
+versão inicial do CG.lab \cite{damiano2025}, que não contemplava Matrizes, Determinantes
+e Sistemas Lineares e cujo estudo de caso apontou a necessidade de refinar a mediação
+cognitiva. Assim, este trabalho contribui ao suprir essas lacunas com novos módulos
+apoiados por \textit{scaffolding} e ao avaliar empiricamente o efeito dessa mediação
+sobre a aceitação da ferramenta e a percepção de aprendizagem dos estudantes.

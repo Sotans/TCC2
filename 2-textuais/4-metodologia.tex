@@ -1,0 +1,307 @@
+
+\chapter{Metodologia}
+\label{cap-metodologia}
+Neste capítulo, estão descritas as etapas para realização deste trabalho, demonstradas na Figura \ref{fig:fluxograma_metodologia}. O fluxo metodológico foi concebido em um ciclo iterativo de melhoria de \textit{software}, cujas etapas consistem em: (1) Análise e diagnóstico, focada no mapeamento das limitações e defeitos da versão inicial da plataforma; (2) Desenvolvimento e implementação, etapa dedicada à refatoração do código e aplicação das melhorias de usabilidade; e (3) Validação e avaliação, que compreende a testagem prática da ferramenta atualizada junto aos usuários finais e a análise dos dados coletados, para atestar a eficácia das modificações realizadas.
+
+\begin{figure}[!ht]
+    \centering
+    \caption{Fluxograma das etapas do trabalho}
+    \label{fig:fluxograma_metodologia}
+    \includegraphics[width=1\textwidth]{figuras/diagrama.png}
+    
+    \vspace{0.1cm}
+    \small Fonte: Elaborado pelo autor.
+\end{figure}
+
+\section{Análise e Diagnóstico}
+
+A primeira fase do ciclo metodológico consistiu em uma avaliação crítica da versão
+inicial da plataforma CG.lab. Para que o levantamento de requisitos de melhoria não se
+baseasse apenas em heurísticas teóricas de design, foi conduzida uma pesquisa de
+usabilidade diagnóstica de caráter exploratório no laboratório de informática da
+instituição. O experimento preliminar contou com a participação de 33 alunos da
+disciplina de Computação Gráfica, que utilizaram a plataforma sob condições controladas
+de hardware e tempo. A participação foi voluntária e condicionada à concordância com um
+Termo de Consentimento Livre e Esclarecido (TCLE), que informou os objetivos da pesquisa,
+o caráter anônimo das respostas e a possibilidade de desistência a qualquer momento.
+
+Adicionalmente, o levantamento de requisitos fundamentou-se na análise documental do trabalho original de Damiano \cite{damiano2025}. A revisão da documentação e da arquitetura da versão precursora permitiu extrair uma série de funcionalidades que haviam sido mapeadas inicialmente no escopo do projeto, mas que não foram implementadas na versão final por restrições de prazo ou escopo da época. Esses requisitos, agora classificados como prioritários, foram integrados ao novo conjunto de demandas, permitindo dar continuidade ao projeto original com foco no que ainda restava ser desenvolvido.
+
+Imediatamente após a interação, os usuários responderam a um questionário estruturado. A extração de dados qualitativos focou-se nas perguntas abertas que solicitavam o mapeamento das dificuldades enfrentadas e das melhorias desejadas. As respostas foram submetidas a um processo de categorização temática, o que permitiu agrupar o \textit{feedback} empírico em quatro grandes eixos de limitações estruturais, conforme ilustra a Figura \ref{fig:diagnostico_limitacoes}.
+
+\begin{figure}[!ht]
+    \centering
+    \caption{Categorização das limitações reportadas no diagnóstico da plataforma CG.lab}
+    \label{fig:diagnostico_limitacoes}
+    \includegraphics[width=0.9\textwidth]{figuras/diagnostico_limitacoes_vertical.png}
+    
+    \vspace{0.1cm}
+    \small Fonte: Elaborado pelo autor.
+\end{figure}
+
+A análise da Figura~\ref{fig:diagnostico_limitacoes} revela que a principal barreira metodológica enfrentada pelos estudantes reside na ambiguidade textual dos enunciados (16 menções), evidenciando que a didática escrita da plataforma necessitava de refinamento estrutural para mitigar confusões durante a interpretação das tarefas. O segundo maior obstáculo relatado concentrou-se na ausência de suporte teórico prévio (11 menções); os alunos apontaram repetidamente a necessidade de um espaço para revisão de fórmulas e tutoriais de apoio antes da execução prática dos exercícios.
+
+Adicionalmente, as limitações de usabilidade e interface (10 menções), como a falta de recursos de zoom e menus de configuração, compuseram o terceiro eixo de demandas. Por fim, o diagnóstico mapeou uma lacuna de conhecimento prévio do aluno (3 menções), indicando que parte das barreiras de uso derivava do esquecimento de conceitos matemáticos de base por parte dos próprios estudantes.
+
+\subsection{Síntese do Diagnóstico}
+
+A avaliação da versão inicial do CG.lab demonstrou que, embora a ferramenta cumprisse bem o seu papel de experimentação gráfica, ela apresentava limitações para funcionar como um ambiente de aprendizagem autônomo. O problema central relatado pelos usuários não estava na representação visual da matemática em si, mas na ausência de uma estrutura de apoio conceito conhecido na literatura educacional como \textit{scaffolding} (andaime pedagógico) capaz de preparar e guiar o aluno durante a resolução das atividades.
+
+A dependência exclusiva do conhecimento prévio do estudante, somada à falta de materiais de revisão e à utilização de enunciados ambíguos, acabava transformando o uso do \textit{software} em um processo frustrante de tentativa e erro. Além disso, as limitações de navegação e a falta de opções na interface exigiam um esforço técnico extra do usuário, desviando o seu foco do aprendizado principal.
+
+O diagnóstico evidenciou que a refatoração do sistema exigia ir além de simples ajustes estéticos. O desenvolvimento exige a melhoria nessas três falhas na jornada de aprendizagem do usuário:
+
+\begin{enumerate}[label=\Roman*.]
+    \item \textbf{Ausência de Suporte Teórico Prévio (\textit{Scaffolding}):} A plataforma carecia de tutoriais rápidos, resumos de fórmulas e exemplos visuais que antecedessem os exercícios. A resolução deste problema visa nivelar o conhecimento base do aluno, fornecendo o  "andaime"  necessário para que ele consiga interagir com as práticas matemáticas sem depender exclusivamente da memória;
+    
+    \item \textbf{Ambiguidade e Deficiência Didática:} A interpretação das tarefas era prejudicada por textos confusos. A solução deste gargalo exige a reestruturação dos enunciados, com o intuito de garantir clareza, objetividade e a eliminação de duplas interpretações durante as atividades;
+    
+    \item \textbf{Rigidez na Progressão das Atividades:} A obrigatoriedade de acerto para avançar gerava bloqueios na trilha de aprendizado. A resolução deste obstáculo demanda a implementação de uma funcionalidade para pular questões, garantindo flexibilidade na navegação e evitando a frustração do estudante diante de dificuldades pontuais.
+\end{enumerate}
+
+A mitigação desses três problemas guiará o escopo de trabalho para a etapa de implementação, sob a perspectiva de que a aplicação dessas melhorias resultará em um ambiente de aprendizagem mais promissor, convertendo o sistema em uma ferramenta não apenas interativa, mas didaticamente fundamentada para resolver as dificuldades reais dos alunos.
+
+
+\section{Desenvolvimento e Implementação}
+
+Com base nas diretrizes estabelecidas no diagnóstico, a etapa de desenvolvimento concentrará na reestruturação da plataforma CG.lab. O objetivo principal desta fase é implementar os requisitos de interface e \textit{design} instrucional mapeados, convertendo o sistema em um ambiente de aprendizagem mais autônomo e flexível. Para fins de organização arquitetural as funcionalidades implementadas se dividirão em três frentes principais: suporte pedagógico, mecanismos de assistência e reestruturação de navegação.
+
+\begin{quadro}[H]
+    \caption{Mapeamento entre diagnóstico, fundamentação teórica e implementação}
+    \label{quadro:mapeamento_implementacao}
+    \centering
+    \begin{tabular}{|p{4cm}|p{4.5cm}|p{6cm}|}
+        \hline
+        \textbf{Problema Diagnosticado} & \textbf{Base Teórica Aplicada} & \textbf{Funcionalidade Implementada} \\ \hline
+        Ausência de base teórica prévia & \textit{Scaffolding} (Bruner) e Princípio da Contiguidade (Mayer) & Páginas de explicação prévia e setores de animação didática antes dos exercícios. \\ \hline
+        Frustração com erros repetitivos & Zona de Desenvolvimento Proximal (Vygotsky) & Sistema de dicas contextualizadas disparado após limite de tentativas. \\ \hline
+        Rigidez na trilha linear obrigatória & Teoria da Autodeterminação (Deci e Ryan) & Botões de pular questões e aba lateral de navegação direta. \\ \hline
+    \end{tabular} 
+    
+    \vspace{0.1cm}
+    \fonte{Elaborado pelo autor.}
+\end{quadro}
+
+\subsection{Suporte Pedagógico e Contiguidade}
+
+Para solucionar a ausência de base teórica prévia, a arquitetura da plataforma receberá uma nova camada informativa. Esta frente de desenvolvimento consolida a aplicação do \textit{scaffolding} no \textit{software} por meio de duas implementações centrais que respeitam a Teoria Cognitiva da Aprendizagem Multimídia:
+
+\subsubsection{Páginas de Explicação Prévia}
+A plataforma apresentará uma seção com explicações prévias disponível no início de cada módulo. Esta página funciona como um material de nivelamento recomendado, expondo de forma
+clara o conteúdo matemático abordado na respectiva etapa, e pode ser consultada a
+qualquer momento durante a resolução das questões.
+
+\subsubsection{Setores de Animação Didática}
+Em alinhamento ao Princípio da Contiguidade Temporal de Mayer, a página explicativa conta com setores gráficos que exibem exemplos animados. Estes elementos visuais demonstram a aplicação prática da teoria, sincronizando textos algébricos com transformações geométricas antes da etapa de experimentação.
+
+\textbf{Exemplo:} No módulo focado em matrizes e operações matriciais, o estudante acessa primeiramente a Página de Explicação Prévia. O sistema define a estrutura das matrizes e as regras para operações básicas. Nesta mesma tela, um setor animado ilustra a soma de duas matrizes passo a passo. Após a leitura e a interação com este material introdutório, o estudante segue para
+as questões práticas correspondentes.
+
+\subsection{Mecanismos de Assistência, Feedback e ZDP}
+
+A fim de reduzir a frustração durante a resolução dos problemas e fornecer um retorno mais claro, o sistema incorporará novas lógicas de auxílio direto, atuando como um mediador ativo na aprendizagem.
+
+\subsubsection{Mecânica de Progressão Assistida e Recapitulação}
+Além da divisão por conteúdos matemáticos, o ambiente de prática incorpora uma lógica de progressão assistida para gerenciar as dificuldades persistentes. O sistema monitorará continuamente a quantidade de tentativas do estudante em cada atividade. Ao atingir uma quantidade predefinida de erros, o sistema exibirá uma dica
+contextualizada, indicando o ponto do raciocínio que precisa ser revisto, sem
+revelar a resposta. Caso os erros persistam mesmo após a dica, a plataforma avançará automaticamente para a próxima etapa. Essa abordagem impede que o aluno fique bloqueado e perca a motivação em um único ponto do estudo. Para assegurar que o aprendizado não seja negligenciado, a questão não resolvida será movida internamente para uma fila de recapitulação. Ao finalizar as atividades regulares do módulo, o estudante será redirecionado para tentar solucionar novamente essas questões pendentes. Nesse momento de revisão, o aluno já teve contato com outros exemplos práticos ao longo da trilha, o que fornece uma nova perspectiva e maior repertório para superar a barreira inicial.
+
+\begin{figure}[H]
+    \centering
+    \begin{adjustbox}{max width=\textwidth, max height=0.75\textheight, keepaspectratio}
+        
+        \includegraphics{figuras/diagramaA.png}
+        
+    \end{adjustbox}
+    \caption{Fluxograma da Mecânica de Progressão Assistida}
+    \label{fig:fluxo_progressao}
+    \fonte{Elaborado pelo autor.}
+\end{figure}
+
+\subsubsection{Visualização Animada das Questões}
+A validação das atividades passará a contar com um retorno visual aprimorado após a submissão das respostas. A construção da solução gráfica é apresentada de forma animada na tela, com os elementos transitando gradativamente do seu estado inicial para o estado final. Isso reduz a carga cognitiva estranha, permitindo que o estudante compreenda de forma fluida o impacto da operação matemática realizada sobre a matriz geométrica.
+
+\subsection{Reestruturação de Navegação e Autodeterminação}
+
+Para solucionar a rigidez na progressão das atividades, a interface do usuário receberá novos componentes projetados para atender aos pressupostos da Teoria da Autodeterminação (SDT), garantindo o pilar da autonomia na exploração do conteúdo.
+
+\subsubsection{Controles de Progressão Flexível}
+A interface de resolução incorpora novos botões de controle que permitem ao aluno pular questões e voltar para atividades anteriores a qualquer momento. A remoção da obrigatoriedade linear devolverá ao estudante o poder de escolha, evitando que desafios matemáticos complexos sejam percebidos como obstáculos punitivos. Além disso, o ambiente contará com botões dedicados à navegação rápida entre os diferentes módulos da plataforma.
+
+\subsubsection{Aba Lateral de Navegação Direta}
+Para facilitar a localização das tarefas, o sistema disponibilizará uma aba lateral contendo uma matriz de questões. Este componente oferecerá uma visualização do progresso e atua como um atalho de navegação direta, permitindo que o usuário salte imediatamente para uma página específica e assuma o controle do seu próprio ritmo de estudo.
+
+\subsection{Estruturação dos Módulos e Atividades Práticas}
+
+A organização do ambiente de prática da plataforma será estruturada em módulos temáticos progressivos. Cada módulo possuirá um conjunto de questões projetadas para introduzir gradativamente o aluno ao raciocínio matemático, conectando a teoria à resolução prática de forma intuitiva. Em todas as etapas, o estudante será amparado pelo suporte pedagógico prévio e tem total autonomia para navegar entre os desafios. A divisão do conteúdo e a mecânica das atividades se organizarão da seguinte forma:
+
+\subsubsection{Módulo 1: Matrizes e Operações Matriciais}
+Neste módulo inicial, o foco recairá sobre a familiarização com a estrutura matemática. As questões introduzirão o estudante ao conceito de linhas e colunas de forma visual, quebrando a barreira inicial da notação algébrica. As atividades práticas iniciarão com operações fundamentais, como a adição e a subtração de matrizes, seguidas da multiplicação por escalar. Essa abordagem garantirá que o aluno compreenda a lógica de organização e a manipulação dos elementos individualmente, construindo uma base de confiança sólida antes de ser desafiado com a multiplicação entre matrizes e a compreensão da matriz inversa. A estrutura dos exercícios seguirá a seguinte dinâmica:
+
+\textbf{Exemplo (Completar espaço vazio):} A matriz $C$, resultante da soma das matrizes $A$ e $B$, está incompleta. Preencha o valor correto da posição $C_{21}$.
+
+O usuário visualizará as matrizes $A$ e $B$ totalmente preenchidas, seguidas da matriz $C$ apresentando uma lacuna. Ele deverá calcular mentalmente a soma dos elementos correspondentes e inserir o valor correto. Ao clicar no botão de confirmação, o sistema verificará a resposta e fornecerá um feedback imediato.
+
+\textbf{Exemplo (Manipulação de parâmetros):} Dada a matriz coluna, também referenciada geometricamente como vetor $v$, altere o valor do escalar $k$ para que a representação resultante alcance a coordenada (4, 6).
+
+Para resolver este exercício, o usuário interagirá com um painel contendo um multiplicador escalar. Ao ajustar o valor numérico desse parâmetro, o sistema atualizará a magnitude geométrica da matriz coluna na tela em tempo real. Quando o usuário identificar que o elemento atingiu o ponto exato no plano cartesiano, ele confirmará a resposta para a validação final.
+
+\textbf{Exemplo (Completar espaço vazio):} Determine qual matriz deve multiplicar a matriz $A$ para produzir a transformação geométrica desejada.
+
+O sistema exibirá um objeto geométrico na tela, representando a Matriz $A$, e uma silhueta de alvo em outra posição. O usuário deverá preencher os campos de uma matriz de transformação vazia. A cada valor inserido, a transformação gráfica será aplicada gradativamente, permitindo que o aluno correlacione as operações de multiplicação matricial com o movimento real do objeto.
+
+\textbf{Exemplo (Identificação Visual e Algébrica):} Escolha qual das matrizes apresentadas corresponde à inversa da matriz $A$ baseando-se na transformação desfeita.
+
+O sistema aplicará uma transformação em um objeto 3D utilizando a matriz $A$. O estudante receberá três opções de matrizes e deverá selecionar aquela que atua como a matriz inversa, ou seja, a matriz capaz de fazer o objeto retornar à sua posição e formato originais. Ao confirmar a escolha, o sistema animará a multiplicação e, em caso de acerto, o objeto retornará ao estado inicial.
+
+\subsubsection{Módulo 2: Determinantes}
+As atividades desta etapa desmistificarão o cálculo do determinante, apresentando-o de forma gradual e interativa. O módulo iniciará com matrizes de ordem menor, permitindo que o aluno assimile as regras básicas sem se sentir sobrecarregado por longos cálculos. As questões serão desenhadas para encorajar a observação das propriedades matemáticas na prática. O sistema orientará o estudante a perceber as regularidades numéricas, identificando de imediato o que ocorre, por exemplo, quando uma matriz possui linhas proporcionais ou nulas. O suporte da plataforma auxiliará na visualização do passo a passo, reduzindo a abstração típica deste assunto.
+
+\textbf{Exemplo (Desafio em cenário interativo):} Modifique um único elemento da matriz $3 \times 3$ apresentada para tornar duas linhas iguais ou proporcionais, fazendo com que o determinante seja igual a zero.
+
+O usuário visualizará uma matriz algébrica associada à representação gráfica de um paralelepípedo no espaço 3D. Ele deverá alterar um dos parâmetros numéricos da matriz de modo a forçar a dependência linear entre as linhas. Ao realizar a alteração correta, o sistema renderizará a transformação geométrica achatando o volume do objeto em um plano bidimensional, validando assim a propriedade de singularidade.
+
+\textbf{Exemplo (Completar espaço vazio):} Preencha a matriz de transformação de ordem 2 para que a área do objeto resultante atinja o valor exato de 8.
+
+Será apresentada uma matriz incompleta acompanhada de uma malha gráfica. O estudante deverá inserir os valores faltantes. A cada alteração realizada nos campos, a área do paralelogramo formado pelos vetores se ajustará na tela. Essa dinâmica permitirá que a intuição visual do estudante direcione o raciocínio algébrico até que o objetivo seja concluído.
+
+\subsubsection{Módulo 3: Sistemas Lineares e Escalonamento}
+O terceiro módulo abordará a resolução de equações simultâneas de maneira puramente sequencial. Em vez de apresentar o escalonamento como um algoritmo longo e suscetível a erros de sinal, as questões transformarão a Eliminação Gaussiana em um processo guiado. O estudante realizará as operações elementares nas linhas das matrizes de forma isolada, visualizando o impacto algébrico de cada alteração em tempo real. Essa fragmentação do cálculo prevenirá a confusão mental comum na manipulação de múltiplas variáveis, facilitando o entendimento sobre a consistência dos sistemas lineares e a identificação das suas soluções.
+
+\textbf{Exemplo (Reordenar operações):} Dadas as operações elementares disponíveis, organize a ordem de aplicação para que a variável $x_1$ seja eliminada da segunda linha da matriz aumentada.
+
+O usuário receberá um objetivo específico dentro do processo de escalonamento sem a necessidade de realizar cálculos manuais. Ele deverá organizar as etapas lógicas arrastando blocos de operações (como $L_2 \leftarrow L_2 - 2 \cdot L_1$) para a sequência correta. O sistema validará se a ordem das instruções atende às regras da Eliminação Gaussiana.
+
+\textbf{Exemplo (Manipulação de parâmetros):} Para zerar o primeiro elemento numérico da linha 3, determine por qual valor escalar a linha 1 deve ser multiplicada antes de ocorrer a soma entre as linhas.
+
+O sistema exibirá uma matriz aumentada no meio do processo de escalonamento. O usuário deverá preencher um campo interativo com o multiplicador adequado. Após a confirmação, o sistema animará a multiplicação da linha pivô e a consequente soma na linha alvo, demonstrando o resultado prático da eliminação da variável no espaço de renderização.
+
+
+\section{Validação e Avaliação da Plataforma}
+
+A avaliação da plataforma CG.lab será conduzida por meio de um estudo exploratório de
+caráter qualiquantitativo, realizado presencialmente em ambiente controlado. O processo
+consistirá na interação autônoma dos estudantes com a ferramenta, seguida pela aplicação
+de instrumentos de medição fundamentados em modelos teóricos de avaliação de tecnologias
+educacionais. O foco desta etapa será analisar o impacto das refatorações estruturais e
+pedagógicas do sistema, verificando a percepção dos estudantes quanto à contribuição da
+plataforma para a compreensão introdutória da Álgebra Linear.
+
+\subsection{Perfil dos Participantes e Ambiente de Teste}
+Os testes de validação serão executados no laboratório de informática da Universidade
+Federal do Ceará (UFC), Campus Russas. A amostra prevista será de 30 a 40 estudantes
+voluntários do terceiro semestre dos cursos de Ciência da Computação e Engenharia de
+Software, matriculados na disciplina de Álgebra Linear, recrutados por meio de convite
+realizado em sala de aula. Como critério de inclusão, será considerado estar regularmente matriculado na disciplina
+e concordar com o TCLE; serão excluídos da análise os participantes que não concluírem o
+questionário de avaliação. A escolha por este ambiente presencial e controlado garantirá que todos os participantes utilizem computadores com
+especificações de \textit{hardware} semelhantes e conexões de rede estáveis, minimizando
+variáveis técnicas externas que poderiam interferir negativamente na percepção de
+desempenho do \textit{software}.
+
+\subsection{Procedimento de Interação}
+A dinâmica do teste foi projetada para simular uma sessão de estudo autônoma, realizada no
+laboratório de informática em uma única sessão. Inicialmente, os participantes receberão
+uma breve explicação oral sobre os objetivos acadêmicos da pesquisa e sobre o
+funcionamento básico da interface, sem treinamento prático prévio na ferramenta. Em
+seguida, os estudantes disporão de 50 minutos para interagir com o sistema, percorrendo
+sequencialmente os três módulos temáticos: (1) Matrizes e Operações Matriciais,
+(2) Determinantes e (3) Sistemas Lineares e Escalonamento. Durante essa interação, os
+alunos utilizarão os recursos de suporte teórico prévio, os botões de navegação flexível e
+interagirão com o sistema de dicas e a recapitulação de erros após tentativas incorretas.
+Encerrado esse período, os participantes responderão ao questionário de avaliação.
+
+\subsection{Instrumentos de Coleta de Dados e Métricas Pedagógicas}
+Imediatamente após o encerramento da interação prática, os usuários responderão a um
+questionário on-line estruturado, aplicado por meio da técnica de \textit{survey}. O
+instrumento será composto por duas partes: seis afirmações fechadas, avaliadas em escala
+Likert de cinco pontos, variando de "Discordo totalmente" (1) a "Concordo totalmente"
+(5), e quatro perguntas abertas. As afirmações fechadas estarão organizadas em três
+dimensões, cada uma fundamentada em um modelo teórico consolidado na literatura de
+Informática na Educação: (i) carga cognitiva, baseada em Sweller; (ii) autonomia e
+aceitação tecnológica, que abrange a utilidade percebida e a facilidade de uso previstas
+no TAM, bem como a Teoria da Autodeterminação; e (iii) andaime pedagógico
+(\textit{scaffolding}), baseado em Vygotsky.
+
+O detalhamento das métricas avaliadas e as respectivas afirmações apresentadas aos estudantes estão formalizados no Quadro \ref{quadro:metricas_pedagogicas}.
+
+\begin{quadro}[htb]
+    \centering
+    \caption{Métricas Pedagógicas e Instrumento de Avaliação}
+    \label{quadro:metricas_pedagogicas}
+    \renewcommand{\arraystretch}{1.5}
+    \begin{tabular}{|p{5cm}|p{10cm}|}
+        \hline
+        \textbf{Modelo Teórico e Métrica} & \textbf{Afirmações (Escala Likert: 1 a 5)} \\
+        \hline
+        \textbf{Avaliação de Carga Cognitiva} \newline \textit{(Baseado em John Sweller)} 
+        & \textbf{Q1:} A divisão do conteúdo em módulos temáticos facilitou o acompanhamento da matéria e a resolução dos exercícios. \newline
+          \textbf{Q2:} Os recursos visuais e animações tornaram a resolução dos exercícios menos cansativa e ajudaram a entender melhor o conteúdo. \\
+        \hline
+        \textbf{Autonomia e Aceitação Tecnológica} \newline \textit{(Baseado no TAM e Teoria da Autodeterminação)} 
+        & \textbf{Q3:} A flexibilidade proporcionada pela opção de pular questões e pela navegação lateral permitiu maior controle sobre o ritmo individual de aprendizagem. \newline
+          \textbf{Q4:} A autonomia na navegação elevou a percepção de utilidade da ferramenta e estimulou a motivação para o prosseguimento das atividades. \\
+        \hline
+        \textbf{Andaime Pedagógico (\textit{Scaffolding})} \newline \textit{(Baseado em Vygotsky)} 
+        & \textbf{Q5:} O aumento gradual da dificuldade entre as questões serviu como um guia, preparando-me adequadamente para os desafios mais complexos de cada módulo. \newline
+          \textbf{Q6:} A mecânica de progressão assistida, com avanço após tentativas malsucedidas e posterior recapitulação, evitou bloqueios no fluxo de aprendizagem. \\
+        \hline
+    \end{tabular}
+    \vspace{0.1cm}
+    \flushleft \small{Fonte: Elaborado pelo autor.}
+\end{quadro}
+
+Além das métricas quantitativas, o questionário de avaliação inclui uma seção dedicada a perguntas abertas, com o intuito de coletar dados qualitativos sobre a experiência de uso. Essa abordagem complementar é essencial para capturar percepções subjetivas, mapear dificuldades de interação não previstas pelas afirmações fechadas e reunir sugestões orgânicas de aprimoramento por parte dos estudantes. 
+
+As questões abertas elaboradas para o instrumento de pesquisa são:
+
+\begin{quadro}[H]
+    \centering
+    \caption{Perguntas Abertas do Instrumento de Avaliação}
+    \label{quadro:perguntas_abertas}
+    \renewcommand{\arraystretch}{1.5}
+    \begin{tabular}{|p{4.5cm}|p{10.5cm}|}
+        \hline
+        \textbf{Foco da Avaliação} & \textbf{Pergunta Aberta} \\
+        \hline
+        Identificação de Pontos Fortes 
+        & Em sua opinião, qual foi o recurso mais útil da plataforma durante a resolução dos exercícios (ex.: dicas contextualizadas, animações, liberdade de navegação) e de que forma ele contribuiu para o seu aprendizado? \\
+        \hline
+        Carga Cognitiva e Atritos 
+        & Houve algum momento durante o uso em que você se sentiu confuso(a) ou sobrecarregado(a) com a interface, com as informações na tela ou com os cálculos apresentados? Se sim, descreva a situação. \\
+        \hline
+        Avaliação do \textit{Scaffolding} 
+        & Como você avalia a intervenção do sistema nos momentos de erro (fornecimento de dicas e recapitulação)? O suporte prestado foi claro e suficiente para que você conseguisse avançar no conteúdo? \\
+        \hline
+        Sugestões e Evolução 
+        & Se você tivesse a oportunidade de adicionar, remover ou modificar alguma funcionalidade na plataforma para tornar o estudo da Álgebra Linear ainda mais eficiente, qual seria a sua proposta? \\
+        \hline
+    \end{tabular}
+    \vspace{0.1cm}
+    \flushleft \small{Fonte: Elaborado pelo autor.}
+\end{quadro}
+
+\subsection{Análise dos Dados}
+Os dados quantitativos serão tratados por meio de estatística descritiva. Para cada
+afirmação do Quadro \ref{quadro:metricas_pedagogicas}, serão calculados a média, o
+desvio-padrão e a distribuição de frequências das respostas na escala Likert,
+considerando-se favorável a avaliação com média igual ou superior a 4. Os resultados serão
+também agrupados por dimensão (carga cognitiva, autonomia e aceitação tecnológica, e
+\textit{scaffolding}), permitindo comparar o desempenho de cada eixo de melhoria
+implementado.
+
+As respostas às perguntas abertas serão submetidas à análise temática, seguindo o mesmo
+processo de categorização adotado na etapa de diagnóstico: as respostas serão lidas,
+codificadas e agrupadas em categorias de pontos fortes, dificuldades e sugestões. Essas
+categorias serão, então, confrontadas com as quatro limitações identificadas no diagnóstico
+inicial (Seção 4.1), de modo a verificar se foram mitigadas pelas melhorias.
+
+Por fim, os resultados quantitativos e qualitativos serão analisados de forma integrada
+para responder à questão de pesquisa, isto é, verificar de que forma os novos módulos e
+os mecanismos de \textit{scaffolding} influenciaram a aceitação da ferramenta e a
+percepção de aprendizagem dos estudantes.
+
+\subsection{Considerações Éticas e Ameaças à Validade}
+A pesquisa seguirá diretrizes éticas rigorosas no tratamento de seres humanos. A participação será totalmente voluntária e exigirá a leitura e a concordância com um Termo de Consentimento Livre e Esclarecido antes do início das atividades. O anonimato dos usuários será preservado em todas as etapas, e os dados qualitativos e quantitativos coletados serão destinados exclusivamente à análise acadêmica e ao aprimoramento da ferramenta.
+
+Por fim, reconhece-se a existência de ameaças à validade do estudo, como o viés de reatividade, situação na qual o aluno pode alterar seu comportamento ou ser menos crítico nas respostas por estar em um ambiente acadêmico supervisionado. Para mitigar esse efeito, o facilitador do experimento instruirá claramente os alunos de que o objeto exclusivo sob avaliação é a usabilidade e a eficácia didática da plataforma, e não o conhecimento matemático individual de cada participante.

@@ -1,0 +1,45 @@
+\chapter{Introdução}
+\label{cap-introducao}
+
+A Álgebra Linear é reconhecida como a estrutura matemática essencial para o desenvolvimento das ciências exatas, fornecendo as ferramentas necessárias para a resolução de problemas complexos por meio de representações vetoriais e matriciais. No âmbito da Ciência da Computação, o domínio de tópicos iniciais, como operações matriciais, determinantes e sistemas lineares, é um pré-requisito indispensável, uma vez que essas estruturas permitem a manipulação e o processamento eficiente de grandes volumes de dados. Autores como \citeonline{anton2012} e \citeonline{strang2016} reforçam que o estudo de matrizes invertíveis e métodos de resolução não se limita a abstrações teóricas. Pelo contrário, esses conceitos constituem a base estrutural não apenas para a Computação Gráfica, mas também para o desenvolvimento de algoritmos de otimização, arquiteturas de Inteligência Artificial e fluxos de Ciência de Dados, áreas que dependem intrinsecamente do processamento matricial para operar de forma eficiente.
+
+A aprendizagem dessa disciplina, contudo, é frequentemente prejudicada pela enorme lacuna existente entre a execução mecânica de algoritmos matemáticos complexos e a percepção de seus efeitos geométricos reais. Esse cenário de dificuldade é agravado quando o ensino se apoia exclusivamente em materiais estáticos ou em softwares que falham na sincronia temporal e espacial da interface, impedindo que o estudante construa modelos mentais intuitivos sobre as transformações espaciais que está manipulando de forma algébrica.
+
+Para mitigar essas barreiras de abstração, a plataforma CG.lab foi criada inicialmente por \citeonline{damiano2025} com o intuito de auxiliar no aprendizado de conceitos de Álgebra Linear visualmente e de forma interativa. Em sua concepção original, a ferramenta ofereceu um ambiente de experimentação gráfica que permitiu aos alunos manipular coordenadas, pontos e vetores, recebendo validações visuais em tempo real, o que representou um passo importante para a unificação entre a teoria algébrica e a prática geométrica.
+
+Porém, assuntos essenciais e estruturais da disciplina, como matrizes e operações matriciais, determinantes e suas propriedades, bem como sistemas lineares e escalonamento, não estão presentes na plataforma atual. Estes assuntos são de grande importância para as áreas de computação avançada, pois funcionam como o verdadeiro alicerce matemático para a manipulação de espaços multidimensionais e mapeamento de projeções. Sem um ambiente prático dedicado a tais temas, o ensino desses tópicos fundamentais permanece restrito ao formalismo algébrico tradicional de caneta e papel, limitando o potencial da ferramenta e criando um gargalo no processo de visualização intuitiva por parte dos estudantes.
+
+Neste trabalho, busca-se fechar esta lacuna arquitetural e pedagógica por meio da expansão do sistema. A proposta central consiste no desenvolvimento de novos módulos e exercícios interativos voltados especificamente para estas três áreas omitidas (Matrizes, Determinantes e Sistemas Lineares). Além da ampliação do conteúdo programático, o projeto foca em aplicar melhorias profundas na interface de usuário (\textit{User Interface} - UI) e na experiência do usuário (\textit{User Experience} - UX). Com base nos princípios da Teoria da Carga Cognitiva de Richard Mayer, a interface será otimizada para garantir a contiguidade visual entre explicações e gráficos. Adicionalmente, o sistema passará a oferecer um suporte pedagógico baseado no conceito de \textit{scaffolding}, integrando mecânicas de progressão assistida, dicas contextualizadas e flexibilidade de navegação, permitindo que o estudante desenvolva sua autonomia de maneira autorregulada e livre de bloqueios motivacionais diante de erros persistentes.
+
+Diante desse cenário, este trabalho é orientado pela seguinte questão de pesquisa:
+\textit{de que forma a incorporação de módulos interativos de Matrizes, Determinantes
+e Sistemas Lineares, apoiados por mecanismos de \textit{scaffolding}, influencia a
+aceitação tecnológica e a percepção de aprendizagem dos estudantes no CG.lab?}
+Como contribuição, além da ampliação funcional da plataforma, o trabalho propõe e
+avalia empiricamente um modelo de mediação pedagógica, com progressão assistida e
+\textit{feedback} contextual, para ambientes interativos de Álgebra Linear. Os
+resultados obtidos poderão orientar o projeto de outros \textit{softwares}
+educacionais na área.
+
+\section{Objetivos}
+\label{sec-objetivos}
+
+Esta seção delimita o propósito central desta pesquisa, bem como os desdobramentos técnicos e metodológicos necessários para a sua plena execução.
+
+\subsection{Objetivo Geral}
+
+Avaliar o impacto de novos módulos interativos de Álgebra Linear, apoiados por
+mecanismos de \textit{scaffolding}, na aceitação da ferramenta e na percepção de
+aprendizagem dos estudantes que utilizam a plataforma CG.lab.
+
+\subsection{Objetivos Específicos}
+
+Para alcançar o objetivo geral proposto, foram estabelecidos os seguintes objetivos específicos:
+
+\begin{itemize}
+    \item Mapear e categorizar as limitações didáticas e os atritos de usabilidade da versão inicial da plataforma a partir do diagnóstico qualitativo de interações anteriores;
+    \item Projetar e implementar melhorias de interface (\textit{User Interface} - UI) e experiência do usuário (\textit{User Experience} - UX), com foco na criação de uma aba lateral de navegação direta e em controles flexíveis de progressão;
+    \item Desenvolver computacionalmente os módulos práticos correspondentes aos tópicos de Matrizes e operações matriciais, Determinantes e suas propriedades, e Sistemas Lineares com escalonamento;
+    \item Estruturar o instrumento de coleta de dados quantitativos e qualitativos baseado no Modelo de Aceitação Tecnológica (TAM) e na Teoria da Carga Cognitiva;
+    \item Validar empiricamente a eficácia pedagógica e a aceitação tecnológica da ferramenta refatorada junto aos estudantes matriculados na disciplina de Álgebra Linear.
+\end{itemize}
