@@ -63,7 +63,7 @@ Geometricamente, resolver um sistema de ordem 3 com solução única implica em 
 
 \section{Suporte Cognitivo e Feedback Mediado}
 
-Seguindo a linha de pensamento de autores como David Wood, Jerome S. Bruner e Gail Ross, o conceito de scaffolding (ou andaime) demonstra que o ensino deve oferecer suportes temporários e ajustáveis que permitam ao estudante realizar tarefas que, inicialmente, estariam além de sua capacidade individual. No contexto do CG.lab, a transição de um feedback meramente informativo para um feedback mediado é essencial para reduzir a frustração do usuário. Ao aplicar o scaffolding, a plataforma deixa de ser um avaliador passivo e passa a atuar na Zona de Desenvolvimento Proximal (ZDP) do aluno, conceito definido por Vygotsky como o espaço entre o nível de desenvolvimento real e o potencial. 
+Seguindo a linha de pensamento de \citeonline{wood1976}, o conceito de scaffolding (ou andaime) demonstra que o ensino deve oferecer suportes temporários e ajustáveis que permitam ao estudante realizar tarefas que, inicialmente, estariam além de sua capacidade individual. No contexto do CG.lab, a transição de um feedback meramente informativo para um feedback mediado é essencial para reduzir a frustração do usuário. Ao aplicar o scaffolding, a plataforma deixa de ser um avaliador passivo e passa a atuar na Zona de Desenvolvimento Proximal (ZDP) do aluno, conceito definido por \citeonline{vygotsky1978} como o espaço entre o nível de desenvolvimento real e o potencial. 
 
 O fluxo de interação entre o estudante e a plataforma, que detalha essa mediação e a posterior retirada dos suportes pedagógicos, é ilustrado na Figura \ref{fig:fluxo_feedback}.
 
@@ -83,7 +83,7 @@ No desenvolvimento do CG.lab, a adoção desses princípios reflete a priorizaç
 
 \section{Autonomia e Autorregulação na Navegação}
 
-Nesta seção, explora-se a flexibilização da trilha de aprendizagem baseada na Teoria da Autodeterminação de Deci e Ryan \cite{deciryan1985}. O objetivo é demonstrar como a promoção da autonomia e da autorregulação na navegação, permitindo ao usuário gerenciar seu próprio ritmo e fluxo de exercícios, fortalece a motivação intrínseca e o engajamento com o conteúdo acadêmico.
+Nesta seção, explora-se a flexibilização da trilha de aprendizagem baseada na Teoria da Autodeterminação de \citeonline{deciryan1985}. O objetivo é demonstrar como a promoção da autonomia e da autorregulação na navegação, permitindo ao usuário gerenciar seu próprio ritmo e fluxo de exercícios, fortalece a motivação intrínseca e o engajamento com o conteúdo acadêmico.
 
 Para a psicologia, existem três fatores determinantes para a motivação humana, que são a autonomia, a competência e o relacionamento, conceitos fundamentados na Teoria da Autodeterminação \cite{deciryan1985}. Quando esses três pilares são atendidos, pesquisas demonstram que as pessoas tendem a desenvolver uma automotivação em relação à atividade proposta, acompanhada de sentimentos de satisfação e bem-estar. Em contrapartida, quando a atividade é motivada por pressões externas ou pela necessidade de atender a expectativas de terceiros, os indivíduos tendem a apresentar um engajamento reduzido e menor persistência no aprendizado.
 
@@ -100,21 +100,21 @@ No desenvolvimento do CG.lab, a integração desses pilares constitui uma estrat
         Competência & A sensação de que você pode ser eficaz na atividade. \\ \hline
         Relacionamento & Um sentimento de conexão e pertencimento a outras pessoas. \\ \hline
     \end{tabular} 
-    \fonte{Adaptado de Ryan e Deci (2000).}
+    \fonte{Adaptado de \citeonline{ryan2000}.}
 \end{quadro} 
 
-\subsection{Design Instrucional e Carga Cognitiva: Otimização e Interface Visual}
+\section{Design Instrucional e Carga Cognitiva: Otimização e Interface Visual}
 
 Neste último eixo conceitual, aborda-se a relação entre o design instrucional e a carga cognitiva no desenvolvimento de Laboratórios Virtuais de Aprendizagem (\textbf{LVA}). Tais ambientes compreendem sistemas digitais que simulam fenômenos reais ou abstratos, permitindo ao estudante manipular variáveis e observar resultados em tempo real. A eficácia desses ambientes depende de uma arquitetura de interface que respeite as limitações do sistema cognitivo humano, garantindo que a tecnologia atue como um suporte, e não como uma distração, durante o processo de construção do conhecimento.
 
-O sucesso de um \textbf{LVA} é mensurado pela capacidade de promover a imersão e o engajamento sem negligenciar o rigor matemático do conteúdo. Segundo a Teoria Cognitiva da Aprendizagem Multimídia (\textbf{TCAM}) proposta por Mayer \cite{mayer2021}, o sistema cognitivo humano possui limitações de processamento, tanto na via visual quanto na auditiva. Consequentemente, quando uma interface apresenta falhas de design ou excesso de estímulos desnecessários, ocorre o que Sweller \cite{sweller1994} denomina Carga Cognitiva Estranha. Este fenômeno prejudica a aprendizagem, pois o esforço mental do aluno é desviado para a tentativa de compreender a interface confusa, em vez de ser direcionado para o domínio dos conceitos da disciplina.
+O sucesso de um \textbf{LVA} é mensurado pela capacidade de promover a imersão e o engajamento sem negligenciar o rigor matemático do conteúdo. Segundo a Teoria Cognitiva da Aprendizagem Multimídia (\textbf{TCAM}) proposta por \citeonline{mayer2021}, o sistema cognitivo humano possui limitações de processamento, tanto na via visual quanto na auditiva. Consequentemente, quando uma interface apresenta falhas de design ou excesso de estímulos desnecessários, ocorre o que \citeonline{sweller1994} denomina Carga Cognitiva Estranha. Este fenômeno prejudica a aprendizagem, pois o esforço mental do aluno é desviado para a tentativa de compreender a interface confusa, em vez de ser direcionado para o domínio dos conceitos da disciplina.
 
-Outro ponto fundamental a ser integrado ao design instrucional da plataforma é o Princípio da Contiguidade Temporal, também proposto por Mayer \cite{mayer2021}. Este princípio estabelece que a aprendizagem é significativamente mais eficaz quando dados numéricos e suas respectivas representações visuais são apresentados simultaneamente, em vez de sucessivamente. No contexto de simulações computacionais reativas, a sincronia entre a entrada de parâmetros algébricos e a resposta gráfica imediata impede a fragmentação da atenção. Ao eliminar o atraso temporal na renderização das transformações, reduz-se o esforço necessário para que o estudante correlacione a causa (operação matemática) ao efeito (mudança geométrica no espaço). Assim, a fundamentação da interface busca transformar a manipulação de matrizes e vetores em uma tarefa intuitiva, garantindo que o tempo de resposta tecnológico atue como um facilitador da visualização.
+Outro ponto fundamental a ser integrado ao design instrucional da plataforma é o Princípio da Contiguidade Temporal, também proposto por \citeonline{mayer2021}. Este princípio estabelece que a aprendizagem é significativamente mais eficaz quando dados numéricos e suas respectivas representações visuais são apresentados simultaneamente, em vez de sucessivamente. No contexto de simulações computacionais reativas, a sincronia entre a entrada de parâmetros algébricos e a resposta gráfica imediata impede a fragmentação da atenção. Ao eliminar o atraso temporal na renderização das transformações, reduz-se o esforço necessário para que o estudante correlacione a causa (operação matemática) ao efeito (mudança geométrica no espaço). Assim, a fundamentação da interface busca transformar a manipulação de matrizes e vetores em uma tarefa intuitiva, garantindo que o tempo de resposta tecnológico atue como um facilitador da visualização.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.7\textwidth]{figuras/lva.png}
     \caption{Representação de um laboratório virtual demonstrando o efeito de uma matriz de transformação singular.}
-    \fonte{\citeyear{wolfram_singular_matrix}}
+    \fonte{\citeonline{wolfram_singular_matrix}.}
     \label{fig:transformacao_singular}
 \end{figure}

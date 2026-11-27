@@ -1,16 +1,16 @@
 \chapter{Trabalhos Relacionados}
 \label{cap:trabalhos-relacionados}
 
-Esta seção apresenta uma revisão de trabalhos existentes com temáticas correlatas ao desenvolvimento de plataformas interativas e à aplicação de metodologias ativas de aprendizagem no ensino de conceitos matemáticos e de computação gráfica. O estudo tem como ponto de partida a pesquisa base de Damiano \cite{damiano2025}, que estabeleceu o CG.lab como um Laboratório Virtual de Aprendizagem, e expande a análise para ferramentas de referência como o PhET Interactive Simulations \cite{phet2008}, a obra Immersive Linear Algebra \cite{strom2016}, o GeoGebra \cite{hohenwarter2007} e o iGeom \cite{brandao2010}. A avaliação comparativa entre essas abordagens permite identificar as distinções metodológicas fundamentais entre os sistemas de livre exploração e a proposta de um ambiente estruturado por trilhas de aprendizagem e feedback mediado.
+Esta seção apresenta uma revisão de trabalhos existentes com temáticas correlatas ao desenvolvimento de plataformas interativas e à aplicação de metodologias ativas de aprendizagem no ensino de conceitos matemáticos e de computação gráfica. O estudo tem como ponto de partida a pesquisa base de \citeonline{damiano2025}, que estabeleceu o CG.lab como um Laboratório Virtual de Aprendizagem, e expande a análise para ferramentas de referência como o PhET Interactive Simulations \cite{phet2008}, a obra Immersive Linear Algebra \cite{strom2016}, o GeoGebra \cite{hohenwarter2007} e o iGeom \cite{brandao2010}. A avaliação comparativa entre essas abordagens permite identificar as distinções metodológicas fundamentais entre os sistemas de livre exploração e a proposta de um ambiente estruturado por trilhas de aprendizagem e feedback mediado.
 
 \section{CG.lab}
 \label{sec:trabalho-base}
 
-A primeira versão do CG.lab, desenvolvida por Damiano \cite{damiano2025}, estabeleceu as bases de uma plataforma web interativa voltada para o ensino de álgebra linear aplicada à computação gráfica. O projeto consolidou-se como um Laboratório Virtual de Aprendizagem (LVA), focado em tornar menos abstratos conceitos como vetores, matrizes e transformações geométricas através de manipulações 2D e 3D. A iniciativa buscou integrar o rigor matemático da álgebra linear com a visualização prática necessária para a compreensão dos fundamentos de renderização.
+A primeira versão do CG.lab, desenvolvida por \citeonline{damiano2025}, estabeleceu as bases de uma plataforma web interativa voltada para o ensino de álgebra linear aplicada à computação gráfica. O projeto consolidou-se como um Laboratório Virtual de Aprendizagem (LVA), focado em tornar menos abstratos conceitos como vetores, matrizes e transformações geométricas através de manipulações 2D e 3D. A iniciativa buscou integrar o rigor matemático da álgebra linear com a visualização prática necessária para a compreensão dos fundamentos de renderização.
 
 A metodologia adotada pelo autor incluiu o levantamento de requisitos via brainstorming, o desenvolvimento de um Mínimo Produto Viável (MVP) e um estudo de caso aplicado com estudantes da disciplina de Computação Gráfica na Universidade Federal do Ceará. A plataforma implementou exercícios com feedback imediato e recursos iniciais de gamificação, como missões diárias e sequência de dias, permitindo a validação prática da usabilidade e da eficácia pedagógica da ferramenta. Os resultados da pesquisa original indicaram que a visualização matemática e o feedback em tempo real foram os elementos de maior impacto positivo na percepção dos alunos.
 
-O presente trabalho assume a continuidade desta iniciativa, operando como uma expansão e refinamento da base estabelecida pelo projeto original. Enquanto o trabalho de Damiano \cite{damiano2025} concentrou-se na concepção, implementação e validação inicial do sistema, a pesquisa atual tem como objetivo a evolução da ferramenta. Este desenvolvimento não apenas herda as funcionalidades desenvolvidas anteriormente, mas também incorpora as sugestões de melhoria coletadas no estudo de caso original, como o refinamento da mediação cognitiva e a ampliação da complexidade dos exercícios, para consolidar a plataforma como uma ferramenta de ensino cada vez mais completa e robusta.
+O presente trabalho assume a continuidade desta iniciativa, operando como uma expansão e refinamento da base estabelecida pelo projeto original. Enquanto o trabalho de \citeonline{damiano2025} concentrou-se na concepção, implementação e validação inicial do sistema, a pesquisa atual tem como objetivo a evolução da ferramenta. Este desenvolvimento não apenas herda as funcionalidades desenvolvidas anteriormente, mas também incorpora as sugestões de melhoria coletadas no estudo de caso original, como o refinamento da mediação cognitiva e a ampliação da complexidade dos exercícios, para consolidar a plataforma como uma ferramenta de ensino cada vez mais completa e robusta.
 
 \begin{figure}[H]
     \centering
@@ -40,7 +40,7 @@ A distinção fundamental entre o ecossistema do PhET e a proposta do CG.lab res
 
 \section{Immersive Linear Algebra}
 
-Uma abordagem estritamente voltada à exploração visual e geométrica é encontrada no \textit{Immersive Linear Algebra}, desenvolvido por Strömbom e Akenine-Möller (2016) \cite{strom2016}. O projeto estruturou-se como o primeiro livro didático digital de Álgebra Linear a substituir completamente as tradicionais ilustrações estáticas por diagramas tridimensionais interativos. A intenção principal da obra é fazer com que o leitor manipule diretamente os componentes geométricos na tela, facilitando a compreensão da equivalência analítica e vetorial de maneira imediata.
+Uma abordagem estritamente voltada à exploração visual e geométrica é encontrada no \textit{Immersive Linear Algebra}, desenvolvido por \citeonline{strom2016}. O projeto estruturou-se como o primeiro livro didático digital de Álgebra Linear a substituir completamente as tradicionais ilustrações estáticas por diagramas tridimensionais interativos. A intenção principal da obra é fazer com que o leitor manipule diretamente os componentes geométricos na tela, facilitando a compreensão da equivalência analítica e vetorial de maneira imediata.
 
 Na prática, as páginas do livro incorporam gráficos em WebGL que operam em perfeita sincronia com o texto explicativo. Quando o usuário interage com os diagramas arrastando vetores, alterando orientações ou modificando vértices, o sistema recalcula instantaneamente os valores algébricos e atualiza tanto o cenário em três dimensões quanto as matrizes e equações que compõem o corpo do texto. Essa dinâmica reativa elimina qualquer latência ou quebra de contexto, permitindo que as transformações matriciais e operações como o produto vetorial sejam observadas no momento exato de sua execução.
 
@@ -51,7 +51,7 @@ Embora o \textit{Immersive Linear Algebra} e o CG.lab compartilhem o uso de grá
     \caption{Interface de demonstração vetorial interativa do Immersive Linear Algebra}
     \label{fig:immersive_interface}
     \includegraphics[width=0.8\textwidth]{3-pos-textuais/anexos/imerssive-algebra.png}
-    \fonte{Str{\"o}mbom e Akenine-M{\"o}ller \cite{strom2016}.}
+    \fonte{\citeonline{strom2016}.}
 \end{figure}
 
 \section{GeoGebra}
