@@ -133,48 +133,63 @@ Para facilitar a localização das tarefas, o sistema disponibilizará uma aba l
 
 \subsection{Estruturação dos Módulos e Atividades Práticas}
 
-A organização do ambiente de prática da plataforma será estruturada em módulos temáticos progressivos. Cada módulo possuirá um conjunto de questões projetadas para introduzir gradativamente o aluno ao raciocínio matemático, conectando a teoria à resolução prática de forma intuitiva. Em todas as etapas, o estudante será amparado pelo suporte pedagógico prévio e tem total autonomia para navegar entre os desafios. A divisão do conteúdo e a mecânica das atividades se organizarão da seguinte forma:
+O ambiente de prática da plataforma foi organizado em quatro módulos temáticos progressivos, que somam 119 exercícios. Dentro de cada módulo, as questões foram agrupadas em famílias, isto é, conjuntos de exercícios que compartilham o mesmo conceito e o mesmo formato de interação, dispostos em ordem crescente de dificuldade. Essa organização permite que o estudante encontre primeiro o caso mais simples de cada conceito e, em seguida, suas variações, conforme o princípio de aumento gradual do suporte exigido pelo \textit{scaffolding}. O Quadro \ref{quadro:modulos} sintetiza a distribuição dos exercícios.
 
-\subsubsection{Módulo 1: Matrizes e Operações Matriciais}
-Neste módulo inicial, o foco recairá sobre a familiarização com a estrutura matemática. As questões introduzirão o estudante ao conceito de linhas e colunas de forma visual, quebrando a barreira inicial da notação algébrica. As atividades práticas iniciarão com operações fundamentais, como a adição e a subtração de matrizes, seguidas da multiplicação por escalar. Essa abordagem garantirá que o aluno compreenda a lógica de organização e a manipulação dos elementos individualmente, construindo uma base de confiança sólida antes de ser desafiado com a multiplicação entre matrizes e a compreensão da matriz inversa. A estrutura dos exercícios seguirá a seguinte dinâmica:
+\begin{quadro}[H]
+    \caption{Distribuição dos exercícios por módulo e família}
+    \label{quadro:modulos}
+    \centering
+    \small
+    \begin{tabular}{|p{3.4cm}|p{8.6cm}|c|}
+        \hline
+        \textbf{Módulo} & \textbf{Famílias de exercícios} & \textbf{Qtd.} \\ \hline
+        Fundamentos de Matrizes & Identificação de elementos e estrutura (14); soma (6); subtração (6); multiplicação por escalar (6); multiplicação entre matrizes (6) & 38 \\ \hline
+        Determinantes & Cálculo do determinante (8); sentido de rotação e sinal do determinante (10); área-alvo (6); troca de linhas e colunas (7); multiplicação de uma linha por escalar (5); singularidade e existência da inversa (10) & 46 \\ \hline
+        Sistemas Lineares e Escalonamento & Classificação gráfica (5); leitura da solução (5); multiplicador do pivô (5); retrossubstituição (15) & 30 \\ \hline
+        Sistemas Lineares em 3D & Classificação de sistemas de três variáveis (5) & 5 \\ \hline
+        \multicolumn{2}{|r|}{\textbf{Total}} & \textbf{119} \\ \hline
+    \end{tabular}
+    \vspace{0.1cm}
+    \fonte{Elaborado pelo autor.}
+\end{quadro}
 
-\textbf{Exemplo (Completar espaço vazio):} A matriz $C$, resultante da soma das matrizes $A$ e $B$, está incompleta. Preencha o valor correto da posição $C_{21}$.
+Quanto ao formato de interação, os exercícios foram construídos sobre quatro mecânicas: (i) a seleção de uma alternativa para completar uma lacuna em uma frase-resposta (por exemplo, ``O valor de $a_{11}$ é \_\_''), presente em 93 exercícios; (ii) o preenchimento direto das células de uma matriz, em 19 exercícios; (iii) o preenchimento das coordenadas de um ponto, em 5 exercícios; e (iv) a seleção ordenada de valores para posições destacadas de uma matriz, em 2 exercícios. A frase-resposta foi adotada para mitigar a ambiguidade apontada no diagnóstico, pois delimita o formato esperado e explicita o que está sendo perguntado. Pelo mesmo motivo, sempre que um termo técnico é cobrado pela primeira vez, ele é definido no próprio enunciado, como em ``a diagonal principal é formada pelos elementos $a_{ij}$ em que $i = j$''. Nos módulos de Determinantes e de Sistemas Lineares, os exercícios são acompanhados de um plano cartesiano interativo, no qual os vetores, retas ou planos correspondentes aos dados algébricos são desenhados. Todos os exercícios possuem uma dica contextualizada, exibida após uma resposta incorreta. A seguir, descreve-se cada módulo.
 
-O usuário visualizará as matrizes $A$ e $B$ totalmente preenchidas, seguidas da matriz $C$ apresentando uma lacuna. Ele deverá calcular mentalmente a soma dos elementos correspondentes e inserir o valor correto. Ao clicar no botão de confirmação, o sistema verificará a resposta e fornecerá um feedback imediato.
+\subsubsection{Módulo 1: Fundamentos de Matrizes}
 
-\textbf{Exemplo (Manipulação de parâmetros):} Dada a matriz coluna, também referenciada geometricamente como vetor $v$, altere o valor do escalar $k$ para que a representação resultante alcance a coordenada (4, 6).
+O primeiro módulo concentrou-se na familiarização com a estrutura matricial. A família de identificação de elementos e estrutura introduz a leitura de índices: o estudante localiza o valor do elemento $a_{ij}$ em matrizes quadradas, retangulares e com valores negativos, conta linhas e colunas, determina a ordem $m \times n$, identifica em que linha ou coluna está um valor, reconhece os elementos da diagonal principal e relaciona um elemento ao seu simétrico em relação a essa diagonal. Nas últimas questões da família, o estudante passa a editar a matriz, alterando o valor de uma posição indicada ou trocando dois elementos de lugar.
 
-Para resolver este exercício, o usuário interagirá com um painel contendo um multiplicador escalar. Ao ajustar o valor numérico desse parâmetro, o sistema atualizará a magnitude geométrica da matriz coluna na tela em tempo real. Quando o usuário identificar que o elemento atingiu o ponto exato no plano cartesiano, ele confirmará a resposta para a validação final.
+Em seguida, as famílias de soma, subtração e multiplicação por escalar seguem uma mesma progressão: completar um único elemento faltante da matriz resultado, preencher a matriz resultado inteira, identificar o valor de um elemento específico e, por fim, preencher posições destacadas de matrizes maiores, que incluem valores decimais. A essa progressão somam-se questões conceituais próprias de cada operação, como reconhecer que $A + B = B + A$ e que $A - B \neq B - A$, encontrar o elemento incorreto em uma matriz $C$ que deveria ser $A - B$ e descobrir o escalar $k$ tal que $B = k \cdot A$.
 
-\textbf{Exemplo (Completar espaço vazio):} Determine qual matriz deve multiplicar a matriz $A$ para produzir a transformação geométrica desejada.
+\textbf{Exemplo (Completar espaço vazio):} Complete o elemento que falta em $C = A + B$. O estudante visualiza as matrizes $A$ e $B$ totalmente preenchidas e a matriz $C$ com uma lacuna, na qual digita o valor resultante da soma dos elementos correspondentes.
 
-O sistema exibirá um objeto geométrico na tela, representando a Matriz $A$, e uma silhueta de alvo em outra posição. O usuário deverá preencher os campos de uma matriz de transformação vazia. A cada valor inserido, a transformação gráfica será aplicada gradativamente, permitindo que o aluno correlacione as operações de multiplicação matricial com o movimento real do objeto.
+A família de multiplicação entre matrizes foi construída para evitar o erro comum de multiplicar elemento a elemento. Ela parte do produto de uma matriz $1 \times 2$ por uma $2 \times 1$, passa pela verificação da compatibilidade de ordens e pelo cálculo de um único elemento como produto de linha por coluna, até o preenchimento completo de um produto $2 \times 2$ e a identificação de um elemento incorreto no resultado.
 
-\textbf{Exemplo (Identificação Visual e Algébrica):} Escolha qual das matrizes apresentadas corresponde à inversa da matriz $A$ baseando-se na transformação desfeita.
-
-O sistema aplicará uma transformação em um objeto 3D utilizando a matriz $A$. O estudante receberá três opções de matrizes e deverá selecionar aquela que atua como a matriz inversa, ou seja, a matriz capaz de fazer o objeto retornar à sua posição e formato originais. Ao confirmar a escolha, o sistema animará a multiplicação e, em caso de acerto, o objeto retornará ao estado inicial.
+\textbf{Exemplo (Identificação visual e algébrica):} Para calcular $A \cdot B$, o número de colunas de $A$ precisa ser igual ao número de linhas de $B$. Sendo $A$ de ordem $2 \times 3$ e $B$ de ordem $3 \times 2$, o produto é possível? Se sim, qual é a ordem do resultado? O estudante escolhe entre as alternativas ``não é possível'', $2 \times 2$, $3 \times 3$ e $2 \times 3$.
 
 \subsubsection{Módulo 2: Determinantes}
-As atividades desta etapa desmistificarão o cálculo do determinante, apresentando-o de forma gradual e interativa. O módulo iniciará com matrizes de ordem menor, permitindo que o aluno assimile as regras básicas sem se sentir sobrecarregado por longos cálculos. As questões serão desenhadas para encorajar a observação das propriedades matemáticas na prática. O sistema orientará o estudante a perceber as regularidades numéricas, identificando de imediato o que ocorre, por exemplo, quando uma matriz possui linhas proporcionais ou nulas. O suporte da plataforma auxiliará na visualização do passo a passo, reduzindo a abstração típica deste assunto.
 
-\textbf{Exemplo (Desafio em cenário interativo):} Modifique um único elemento da matriz $3 \times 3$ apresentada para tornar duas linhas iguais ou proporcionais, fazendo com que o determinante seja igual a zero.
+O segundo módulo apresentou o determinante de forma gradual, partindo do cálculo e avançando para sua interpretação geométrica como área orientada. A família de cálculo inicia com matrizes $2 \times 2$ de valores inteiros, negativos e decimais, avança para uma matriz $3 \times 3$ triangular e termina com questões que podem ser resolvidas sem cálculo, pela observação de uma linha nula ou de linhas e colunas proporcionais.
 
-O usuário visualizará uma matriz algébrica associada à representação gráfica de um paralelepípedo no espaço 3D. Ele deverá alterar um dos parâmetros numéricos da matriz de modo a forçar a dependência linear entre as linhas. Ao realizar a alteração correta, o sistema renderizará a transformação geométrica achatando o volume do objeto em um plano bidimensional, validando assim a propriedade de singularidade.
+A interpretação geométrica é trabalhada em pares de questões. Na primeira, o estudante observa no plano cartesiano os vetores-linha $L_1$ e $L_2$ e indica o sentido da rotação de $L_1$ para $L_2$ (anti-horário, horário ou vetores colineares). Na segunda, a partir do sentido identificado, prevê se o determinante é positivo, negativo ou nulo, sem calculá-lo. Na família de área-alvo, a relação entre determinante e área é explorada de forma inversa: o estudante preenche uma matriz $2 \times 2$ e observa, em tempo real, o quadrado unitário ser transformado no paralelogramo correspondente, com a área atual exibida ao lado da área desejada.
 
-\textbf{Exemplo (Completar espaço vazio):} Preencha a matriz de transformação de ordem 2 para que a área do objeto resultante atinja o valor exato de 8.
+\textbf{Exemplo (Manipulação de parâmetros):} Preencha a matriz $A$ para que a área do quadrado azul dobre. A cada valor digitado, o paralelogramo e o valor de sua área são atualizados na tela, permitindo que a intuição visual oriente o raciocínio algébrico. Uma das questões dessa família pede área nula sem que a figura se reduza a um ponto, o que exige do estudante distinguir uma transformação que colapsa o plano em uma reta daquela que o colapsa em um ponto.
 
-Será apresentada uma matriz incompleta acompanhada de uma malha gráfica. O estudante deverá inserir os valores faltantes. A cada alteração realizada nos campos, a área do paralelogramo formado pelos vetores se ajustará na tela. Essa dinâmica permitirá que a intuição visual do estudante direcione o raciocínio algébrico até que o objetivo seja concluído.
+As famílias seguintes tratam das propriedades do determinante. O estudante recebe o valor de $\det(A)$ e deve prever o novo determinante após a troca de duas linhas ou colunas, ou após a multiplicação de uma única linha por um escalar $k$, com os vetores correspondentes desenhados no plano. Por fim, o módulo relaciona o determinante à existência da matriz inversa, inicialmente pela observação visual do paralelogramo formado pelas linhas de $A$ (que pode ter área ou estar achatado em uma reta) e, em seguida, pelo cálculo de $\det(A)$, incluindo uma matriz $3 \times 3$ resolvida por expansão em cofatores.
 
 \subsubsection{Módulo 3: Sistemas Lineares e Escalonamento}
-O terceiro módulo abordará a resolução de equações simultâneas de maneira puramente sequencial. Em vez de apresentar o escalonamento como um algoritmo longo e suscetível a erros de sinal, as questões transformarão a Eliminação Gaussiana em um processo guiado. O estudante realizará as operações elementares nas linhas das matrizes de forma isolada, visualizando o impacto algébrico de cada alteração em tempo real. Essa fragmentação do cálculo prevenirá a confusão mental comum na manipulação de múltiplas variáveis, facilitando o entendimento sobre a consistência dos sistemas lineares e a identificação das suas soluções.
 
-\textbf{Exemplo (Reordenar operações):} Dadas as operações elementares disponíveis, organize a ordem de aplicação para que a variável $x_1$ seja eliminada da segunda linha da matriz aumentada.
+O terceiro módulo fragmentou a resolução de sistemas lineares em etapas isoladas, de modo a evitar a sobrecarga de manipular simultaneamente várias equações. Nas famílias iniciais, cada equação de um sistema $2 \times 2$ é desenhada como uma reta no plano cartesiano. O estudante classifica o sistema como possível e determinado, possível e indeterminado ou impossível, a partir da posição relativa das retas, e lê as coordenadas do ponto de interseção, que corresponde à solução do sistema.
 
-O usuário receberá um objetivo específico dentro do processo de escalonamento sem a necessidade de realizar cálculos manuais. Ele deverá organizar as etapas lógicas arrastando blocos de operações (como $L_2 \leftarrow L_2 - 2 \cdot L_1$) para a sequência correta. O sistema validará se a ordem das instruções atende às regras da Eliminação Gaussiana.
+A família de multiplicador do pivô isola a operação elementar central da Eliminação Gaussiana.
 
-\textbf{Exemplo (Manipulação de parâmetros):} Para zerar o primeiro elemento numérico da linha 3, determine por qual valor escalar a linha 1 deve ser multiplicada antes de ocorrer a soma entre as linhas.
+\textbf{Exemplo (Completar espaço vazio):} Para zerar o primeiro elemento da linha 2 (valor 6) usando a linha 1 como pivô (valor 2), por qual número multiplicamos a linha 1 antes de somar? O estudante escolhe o valor de $k$ entre alternativas que incluem os erros mais comuns, como o sinal invertido e a razão invertida entre pivô e alvo.
 
-O sistema exibirá uma matriz aumentada no meio do processo de escalonamento. O usuário deverá preencher um campo interativo com o multiplicador adequado. Após a confirmação, o sistema animará a multiplicação da linha pivô e a consequente soma na linha alvo, demonstrando o resultado prático da eliminação da variável no espaço de renderização.
+A família de retrossubstituição apresenta cinco sistemas $3 \times 3$ já na forma triangular, cada um dividido em três questões consecutivas. O estudante determina primeiro $x_3$ a partir da última equação; na questão seguinte, o enunciado retoma o valor encontrado e solicita $x_2$; na última, solicita $x_1$. Dessa forma, o algoritmo de substituição retroativa é percorrido passo a passo, com cada etapa apoiada no resultado da anterior.
+
+\subsubsection{Módulo 4: Sistemas Lineares em 3D}
+
+O quarto módulo estendeu a classificação de sistemas lineares para três variáveis. Cada equação do sistema é representada como um plano em uma cena tridimensional, e o estudante classifica o sistema observando se os três planos se encontram em um único ponto, ao longo de uma reta ou em nenhum ponto comum. Os casos foram escolhidos para cobrir as três classificações, incluindo um sistema de equações que não envolvem a variável $z$, no qual os planos se intersectam ao longo de uma reta paralela ao eixo $z$, e sistemas com planos paralelos, que não possuem solução.
 
 
 \section{Validação e Avaliação da Plataforma}
