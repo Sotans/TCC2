@@ -7,18 +7,18 @@ A aprendizagem dessa disciplina, contudo, é frequentemente prejudicada pela eno
 
 Para mitigar essas barreiras de abstração, a plataforma CG.lab foi criada inicialmente por \citeonline{damiano2025} com o intuito de auxiliar no aprendizado de conceitos de Álgebra Linear visualmente e de forma interativa. Em sua concepção original, a ferramenta ofereceu um ambiente de experimentação gráfica que permitiu aos alunos manipular coordenadas, pontos e vetores, recebendo validações visuais em tempo real, o que representou um passo importante para a unificação entre a teoria algébrica e a prática geométrica.
 
-Porém, assuntos essenciais e estruturais da disciplina, como matrizes e operações matriciais, determinantes e suas propriedades, bem como sistemas lineares e escalonamento, não estão presentes na plataforma atual. Estes assuntos são de grande importância para as áreas de computação avançada, pois funcionam como o verdadeiro alicerce matemático para a manipulação de espaços multidimensionais e mapeamento de projeções. Sem um ambiente prático dedicado a tais temas, o ensino desses tópicos fundamentais permanece restrito ao formalismo algébrico tradicional de caneta e papel, limitando o potencial da ferramenta e criando um gargalo no processo de visualização intuitiva por parte dos estudantes.
+Porém, assuntos essenciais e estruturais da disciplina, como matrizes e operações matriciais, determinantes e suas propriedades, bem como sistemas lineares e escalonamento, não estavam presentes na versão original da plataforma. Esses assuntos são de grande importância para as áreas de computação avançada, pois funcionam como alicerce matemático para a manipulação de espaços multidimensionais e o mapeamento de projeções. Sem um ambiente prático dedicado a tais temas, o ensino desses tópicos permanecia restrito ao formalismo algébrico tradicional de caneta e papel. Além disso, um diagnóstico de usabilidade conduzido com 33 estudantes revelou que a versão original carecia de suporte teórico prévio, apresentava enunciados ambíguos e impunha uma progressão rígida, na qual o erro persistente bloqueava o avanço do aluno.
 
-Neste trabalho, busca-se fechar esta lacuna arquitetural e pedagógica por meio da expansão do sistema. A proposta central consiste no desenvolvimento de novos módulos e exercícios interativos voltados especificamente para estas três áreas omitidas (Matrizes, Determinantes e Sistemas Lineares). Além da ampliação do conteúdo programático, o projeto foca em aplicar melhorias profundas na interface de usuário (\textit{User Interface} - UI) e na experiência do usuário (\textit{User Experience} - UX). Com base nos princípios da Teoria da Carga Cognitiva de Richard Mayer, a interface será otimizada para garantir a contiguidade visual entre explicações e gráficos. Adicionalmente, o sistema passará a oferecer um suporte pedagógico baseado no conceito de \textit{scaffolding}, integrando mecânicas de progressão assistida, dicas contextualizadas e flexibilidade de navegação, permitindo que o estudante desenvolva sua autonomia de maneira autorregulada e livre de bloqueios motivacionais diante de erros persistentes.
+Neste trabalho, buscou-se fechar essa lacuna arquitetural e pedagógica por meio da expansão do sistema. Foram desenvolvidos novos módulos e exercícios interativos voltados especificamente para as três áreas ausentes (Matrizes, Determinantes e Sistemas Lineares), acompanhados de melhorias na interface de usuário (\textit{User Interface} -- UI) e na experiência do usuário (\textit{User Experience} -- UX). Com base na Teoria da Carga Cognitiva \cite{sweller1994} e na Teoria Cognitiva da Aprendizagem Multimídia \cite{mayer2021}, os enunciados foram reestruturados para reduzir ambiguidades e a resposta gráfica foi mantida sincronizada com a manipulação algébrica. Adicionalmente, a plataforma passou a oferecer um suporte pedagógico baseado no conceito de \textit{scaffolding}, com dicas contextualizadas exibidas após o erro e navegação flexível entre as questões, permitindo que o estudante avance de maneira autorregulada, sem bloqueios diante de dificuldades pontuais.
 
-Diante desse cenário, este trabalho é orientado pela seguinte questão de pesquisa:
+Diante desse cenário, este trabalho foi orientado pela seguinte questão de pesquisa:
 \textit{de que forma a incorporação de módulos interativos de Matrizes, Determinantes
 e Sistemas Lineares, apoiados por mecanismos de \textit{scaffolding}, influencia a
 aceitação tecnológica e a percepção de aprendizagem dos estudantes no CG.lab?}
-Como contribuição, além da ampliação funcional da plataforma, o trabalho propõe e
-avalia empiricamente um modelo de mediação pedagógica, com progressão assistida e
-\textit{feedback} contextual, para ambientes interativos de Álgebra Linear. Os
-resultados obtidos poderão orientar o projeto de outros \textit{softwares}
+Como contribuição, além da ampliação funcional da plataforma, o trabalho propôs e
+avaliou empiricamente um modelo de mediação pedagógica, com dicas contextualizadas e
+navegação flexível, para ambientes interativos de Álgebra Linear. Os
+resultados obtidos podem orientar o projeto de outros \textit{softwares}
 educacionais na área.
 
 \section{Objetivos}
@@ -38,8 +38,8 @@ Para alcançar o objetivo geral proposto, foram estabelecidos os seguintes objet
 
 \begin{itemize}
     \item Mapear e categorizar as limitações didáticas e os atritos de usabilidade da versão inicial da plataforma a partir do diagnóstico qualitativo de interações anteriores;
-    \item Projetar e implementar melhorias de interface (\textit{User Interface} - UI) e experiência do usuário (\textit{User Experience} - UX), com foco na criação de uma aba lateral de navegação direta e em controles flexíveis de progressão;
+    \item Projetar e implementar melhorias de interface (\textit{User Interface} -- UI) e experiência do usuário (\textit{User Experience} -- UX), com foco na criação de uma aba lateral de navegação direta e em controles flexíveis de progressão;
     \item Desenvolver computacionalmente os módulos práticos correspondentes aos tópicos de Matrizes e operações matriciais, Determinantes e suas propriedades, e Sistemas Lineares com escalonamento;
-    \item Estruturar o instrumento de coleta de dados quantitativos e qualitativos baseado no Modelo de Aceitação Tecnológica (TAM) e na Teoria da Carga Cognitiva;
-    \item Validar empiricamente a eficácia pedagógica e a aceitação tecnológica da ferramenta refatorada junto aos estudantes matriculados na disciplina de Álgebra Linear.
+    \item Estruturar o instrumento de coleta de dados quantitativos e qualitativos baseado no Modelo de Aceitação de Tecnologia (TAM) \cite{davis1989} e na Teoria da Carga Cognitiva;
+    \item Avaliar a aceitação tecnológica e a percepção de aprendizagem proporcionadas pela ferramenta junto aos estudantes matriculados na disciplina de Álgebra Linear.
 \end{itemize}
