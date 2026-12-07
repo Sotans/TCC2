@@ -65,21 +65,42 @@ Geometricamente, resolver um sistema de ordem 3 com solução única implica em 
 
 Seguindo a linha de pensamento de \citeonline{wood1976}, o conceito de scaffolding (ou andaime) demonstra que o ensino deve oferecer suportes temporários e ajustáveis que permitam ao estudante realizar tarefas que, inicialmente, estariam além de sua capacidade individual. No contexto do CG.lab, a transição de um feedback meramente informativo para um feedback mediado é essencial para reduzir a frustração do usuário. Ao aplicar o scaffolding, a plataforma deixa de ser um avaliador passivo e passa a atuar na Zona de Desenvolvimento Proximal (ZDP) do aluno, conceito definido por \citeonline{vygotsky1978} como o espaço entre o nível de desenvolvimento real e o potencial. 
 
-O fluxo de interação entre o estudante e a plataforma, que detalha essa mediação e a posterior retirada dos suportes pedagógicos, é ilustrado na Figura \ref{fig:fluxo_feedback}.
+O fluxo de interação entre o estudante e a plataforma, que detalha essa mediação, é ilustrado na Figura \ref{fig:fluxo_feedback}.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\textwidth]{figuras/diagrama3.png}
-    \caption{Fluxograma do processo de feedback mediado e redução gradual de suportes no CG.lab.}
+    \caption{Fluxograma do processo de \textit{feedback} mediado no CG.lab.}
     \label{fig:fluxo_feedback}
+    \begin{tikzpicture}[
+        font=\footnotesize, >=Stealth, node distance=6mm and 7mm,
+        caixa/.style={draw, rectangle, minimum height=9mm, text width=24mm, align=center},
+        terminal/.style={draw, rounded rectangle, minimum height=9mm, text width=20mm, align=center, fill=gray!10},
+        decisao/.style={draw, diamond, aspect=1.6, inner sep=1pt, text width=15mm, align=center},
+        plataforma/.style={caixa, draw=blue!60!black, thick, fill=blue!8},
+        sucesso/.style={caixa, draw=green!45!black, thick, fill=green!8}]
+        \node[terminal]                         (est)  {Estudante};
+        \node[caixa, right=of est]              (res)  {Resolve o exercício};
+        \node[decisao, right=of res]            (cor)  {Resposta correta?};
+        \node[sucesso, right=10mm of cor]       (ok)   {Mensagem de acerto};
+        \node[terminal, right=of ok]            (prox) {Próximo exercício};
+        \node[plataforma, below=12mm of cor]    (dica) {Mensagem de erro e dica contextualizada};
+        \node[caixa] at (res |- dica)            (rev)  {Revisa o raciocínio};
+        \draw[->] (est) -- (res);
+        \draw[->] (res) -- (cor);
+        \draw[->] (cor) -- node[above]{Sim} (ok);
+        \draw[->] (ok) -- (prox);
+        \draw[->] (cor) -- node[right]{Não} (dica);
+        \draw[->] (dica) -- (rev);
+        \draw[->] (rev) -- node[left]{Tenta novamente} (res);
+    \end{tikzpicture}
     \fonte{Elaborado pelo autor (2026).}
 \end{figure}
 
-Na prática, esse processo ocorre quando um sistema de álgebra linear, ao detectar um erro no cálculo de um determinante, opta por não bloquear o progresso do aluno com uma simples indicação de falha. Em vez disso, o sistema destaca a operação específica onde o sinal foi invertido na diagonal secundária, oferecendo um lembrete conceitual sobre a regra de sinais. Esse suporte permite que o estudante identifique o erro procedimental e corrija o raciocínio por conta própria, funcionando como um andaime que sustenta a construção do conhecimento matemático, sendo retirado à medida que a proficiência é alcançada.
+Na prática, esse processo ocorre quando um sistema de álgebra linear, ao detectar um erro no cálculo de um determinante, opta por não bloquear o progresso do aluno com uma simples indicação de falha. Em vez disso, o sistema destaca a operação específica onde o sinal foi invertido na diagonal secundária, oferecendo um lembrete conceitual sobre a regra de sinais. Esse suporte permite que o estudante identifique o erro procedimental e corrija o raciocínio por conta própria, funcionando como um andaime que sustenta a construção do conhecimento matemático.
 
-A visualização dinâmica atua como outro suporte fundamental para a mediação cognitiva. Quando um sistema permite que o usuário altere valores em uma matriz de transformação e observe o efeito geométrico imediato sobre um objeto 3D, ocorre uma conexão entre o dado abstrato e sua representação espacial. O usuário percebe, na prática, como uma mudança no determinante afeta o volume do objeto no espaço, permitindo que a intuição geométrica valide a operação algébrica realizada. A ferramenta deixa de ser uma calculadora estática e torna-se um ambiente de experimentação onde o erro é transformado em uma oportunidade de reflexão orientada.
+A visualização dinâmica atua como outro suporte fundamental para a mediação cognitiva. Quando um sistema permite que o usuário altere valores em uma matriz de transformação e observe o efeito geométrico imediato sobre uma figura no plano, ocorre uma conexão entre o dado abstrato e sua representação espacial. O usuário percebe, na prática, como uma mudança no determinante afeta a área da figura, permitindo que a intuição geométrica valide a operação algébrica realizada. A ferramenta deixa de ser uma calculadora estática e torna-se um ambiente de experimentação onde o erro é transformado em uma oportunidade de reflexão orientada.
 
-No desenvolvimento do CG.lab, a adoção desses princípios reflete a priorização de um ambiente onde as dicas contextuais e o detalhamento dos processos de cálculo atuam como estruturas de auxílio. Esse suporte pedagógico é gradualmente retirado conforme o usuário demonstra domínio, promovendo uma aprendizagem autorregulada e consolidando a autonomia sobre os conceitos de transformações geométricas e operações matriciais.
+No desenvolvimento do CG.lab, a adoção desses princípios reflete a priorização de um ambiente onde as dicas contextuais atuam como estruturas de auxílio: exibidas a partir do primeiro erro, elas apontam o ponto específico do raciocínio que precisa ser revisto, promovendo uma aprendizagem autorregulada e consolidando a autonomia sobre os conceitos de transformações geométricas e operações matriciais.
 
 \section{Autonomia e Autorregulação na Navegação}
 
