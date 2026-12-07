@@ -59,7 +59,7 @@ O diagnóstico evidenciou que a refatoração do sistema exigia ir além de simp
     \item \textbf{Rigidez na Progressão das Atividades:} A obrigatoriedade de acerto para avançar gerava bloqueios na trilha de aprendizado. A resolução deste obstáculo demanda a implementação de uma funcionalidade para pular questões, garantindo flexibilidade na navegação e evitando a frustração do estudante diante de dificuldades pontuais.
 \end{enumerate}
 
-A mitigação desses três problemas guiará o escopo de trabalho para a etapa de implementação, sob a perspectiva de que a aplicação dessas melhorias resultará em um ambiente de aprendizagem mais promissor, convertendo o sistema em uma ferramenta não apenas interativa, mas didaticamente fundamentada para resolver as dificuldades reais dos alunos.
+Esses problemas orientaram o escopo da etapa de implementação, sob a perspectiva de que a aplicação de melhorias direcionadas resultaria em um ambiente de aprendizagem mais promissor, convertendo o sistema em uma ferramenta não apenas interativa, mas didaticamente fundamentada para resolver as dificuldades reais dos alunos.
 
 
 \section{Desenvolvimento e Implementação}
@@ -73,9 +73,8 @@ Com base nas diretrizes estabelecidas no diagnóstico, a etapa de desenvolviment
     \begin{tabular}{|p{4cm}|p{4.5cm}|p{6cm}|}
         \hline
         \textbf{Problema Diagnosticado} & \textbf{Base Teórica Aplicada} & \textbf{Funcionalidade Implementada} \\ \hline
-        Ausência de base teórica prévia & \textit{Scaffolding} (Bruner) e Princípio da Contiguidade (Mayer) & Páginas de explicação prévia e setores de animação didática antes dos exercícios. \\ \hline
-        Frustração com erros repetitivos & Zona de Desenvolvimento Proximal (Vygotsky) & Sistema de dicas contextualizadas disparado após limite de tentativas. \\ \hline
-        Rigidez na trilha linear obrigatória & Teoria da Autodeterminação (Deci e Ryan) & Botões de pular questões e aba lateral de navegação direta. \\ \hline
+        Ambiguidade dos enunciados & Carga Cognitiva Estranha \cite{sweller1994} & Reestruturação dos enunciados, com frase-resposta e definição dos termos técnicos no próprio enunciado. \\ \hline
+        Frustração com erros repetitivos & Zona de Desenvolvimento Proximal \cite{vygotsky1978} & Dicas contextualizadas exibidas a partir do primeiro erro, específicas para a alternativa escolhida. \\ \hline
     \end{tabular} 
     
     \vspace{0.1cm}
