@@ -64,7 +64,7 @@ Esses problemas orientaram o escopo da etapa de implementação, sob a perspecti
 
 \section{Desenvolvimento e Implementação}
 
-Com base nas diretrizes estabelecidas no diagnóstico, a etapa de desenvolvimento concentrará na reestruturação da plataforma CG.lab. O objetivo principal desta fase é implementar os requisitos de interface e \textit{design} instrucional mapeados, convertendo o sistema em um ambiente de aprendizagem mais autônomo e flexível. Para fins de organização arquitetural as funcionalidades implementadas se dividirão em três frentes principais: suporte pedagógico, mecanismos de assistência e reestruturação de navegação.
+Com base nas diretrizes estabelecidas no diagnóstico, a etapa de desenvolvimento deu continuidade à base de código do trabalho original de \citeonline{damiano2025}, concentrando-se na ampliação do conteúdo e na mediação pedagógica da plataforma CG.lab. As implementações deste trabalho dividem-se em duas frentes: os mecanismos de assistência ao estudante, descritos na Subseção \ref{subsec:mecanismos}, e a estruturação de novos módulos e atividades práticas, descrita na Subseção \ref{subsec:modulos}. O Quadro \ref{quadro:mapeamento_implementacao} relaciona os problemas diagnosticados à base teórica e à funcionalidade implementada para cada um.
 
 \begin{quadro}[H]
     \caption{Mapeamento entre diagnóstico, fundamentação teórica e implementação}
@@ -81,56 +81,15 @@ Com base nas diretrizes estabelecidas no diagnóstico, a etapa de desenvolviment
     \fonte{Elaborado pelo autor.}
 \end{quadro}
 
-\subsection{Suporte Pedagógico e Contiguidade}
+\subsection{Mecanismos de Assistência e \textit{Feedback} Mediado}
+\label{subsec:mecanismos}
 
-Para solucionar a ausência de base teórica prévia, a arquitetura da plataforma receberá uma nova camada informativa. Esta frente de desenvolvimento consolida a aplicação do \textit{scaffolding} no \textit{software} por meio de duas implementações centrais que respeitam a Teoria Cognitiva da Aprendizagem Multimídia:
+A fim de reduzir a frustração durante a resolução dos problemas e fornecer um retorno mais claro, a plataforma passou a atuar como mediadora ativa da aprendizagem, conforme o fluxo apresentado na Figura \ref{fig:fluxo_feedback}. Ao confirmar uma resposta, o estudante recebe um \textit{feedback} imediato: em caso de acerto, uma mensagem de confirmação e a opção de seguir para o próximo exercício; em caso de erro, a mensagem ``Resposta incorreta. Tente novamente'', acompanhada da opção de refazer a questão.
 
-\subsubsection{Páginas de Explicação Prévia}
-A plataforma apresentará uma seção com explicações prévias disponível no início de cada módulo. Esta página funciona como um material de nivelamento recomendado, expondo de forma
-clara o conteúdo matemático abordado na respectiva etapa, e pode ser consultada a
-qualquer momento durante a resolução das questões.
-
-\subsubsection{Setores de Animação Didática}
-Em alinhamento ao Princípio da Contiguidade Temporal de Mayer, a página explicativa conta com setores gráficos que exibem exemplos animados. Estes elementos visuais demonstram a aplicação prática da teoria, sincronizando textos algébricos com transformações geométricas antes da etapa de experimentação.
-
-\textbf{Exemplo:} No módulo focado em matrizes e operações matriciais, o estudante acessa primeiramente a Página de Explicação Prévia. O sistema define a estrutura das matrizes e as regras para operações básicas. Nesta mesma tela, um setor animado ilustra a soma de duas matrizes passo a passo. Após a leitura e a interação com este material introdutório, o estudante segue para
-as questões práticas correspondentes.
-
-\subsection{Mecanismos de Assistência, Feedback e ZDP}
-
-A fim de reduzir a frustração durante a resolução dos problemas e fornecer um retorno mais claro, o sistema incorporará novas lógicas de auxílio direto, atuando como um mediador ativo na aprendizagem.
-
-\subsubsection{Mecânica de Progressão Assistida e Recapitulação}
-Além da divisão por conteúdos matemáticos, o ambiente de prática incorpora uma lógica de progressão assistida para gerenciar as dificuldades persistentes. O sistema monitorará continuamente a quantidade de tentativas do estudante em cada atividade. Ao atingir uma quantidade predefinida de erros, o sistema exibirá uma dica
-contextualizada, indicando o ponto do raciocínio que precisa ser revisto, sem
-revelar a resposta. Caso os erros persistam mesmo após a dica, a plataforma avançará automaticamente para a próxima etapa. Essa abordagem impede que o aluno fique bloqueado e perca a motivação em um único ponto do estudo. Para assegurar que o aprendizado não seja negligenciado, a questão não resolvida será movida internamente para uma fila de recapitulação. Ao finalizar as atividades regulares do módulo, o estudante será redirecionado para tentar solucionar novamente essas questões pendentes. Nesse momento de revisão, o aluno já teve contato com outros exemplos práticos ao longo da trilha, o que fornece uma nova perspectiva e maior repertório para superar a barreira inicial.
-
-\begin{figure}[H]
-    \centering
-    \begin{adjustbox}{max width=\textwidth, max height=0.75\textheight, keepaspectratio}
-        
-        \includegraphics{figuras/diagramaA.png}
-        
-    \end{adjustbox}
-    \caption{Fluxograma da Mecânica de Progressão Assistida}
-    \label{fig:fluxo_progressao}
-    \fonte{Elaborado pelo autor.}
-\end{figure}
-
-\subsubsection{Visualização Animada das Questões}
-A validação das atividades passará a contar com um retorno visual aprimorado após a submissão das respostas. A construção da solução gráfica é apresentada de forma animada na tela, com os elementos transitando gradativamente do seu estado inicial para o estado final. Isso reduz a carga cognitiva estranha, permitindo que o estudante compreenda de forma fluida o impacto da operação matemática realizada sobre a matriz geométrica.
-
-\subsection{Reestruturação de Navegação e Autodeterminação}
-
-Para solucionar a rigidez na progressão das atividades, a interface do usuário receberá novos componentes projetados para atender aos pressupostos da Teoria da Autodeterminação (SDT), garantindo o pilar da autonomia na exploração do conteúdo.
-
-\subsubsection{Controles de Progressão Flexível}
-A interface de resolução incorpora novos botões de controle que permitem ao aluno pular questões e voltar para atividades anteriores a qualquer momento. A remoção da obrigatoriedade linear devolverá ao estudante o poder de escolha, evitando que desafios matemáticos complexos sejam percebidos como obstáculos punitivos. Além disso, o ambiente contará com botões dedicados à navegação rápida entre os diferentes módulos da plataforma.
-
-\subsubsection{Aba Lateral de Navegação Direta}
-Para facilitar a localização das tarefas, o sistema disponibilizará uma aba lateral contendo uma matriz de questões. Este componente oferecerá uma visualização do progresso e atua como um atalho de navegação direta, permitindo que o usuário salte imediatamente para uma página específica e assuma o controle do seu próprio ritmo de estudo.
+A partir do primeiro erro, torna-se disponível um botão de dica, que exibe uma orientação contextualizada para a questão. Em consonância com a Zona de Desenvolvimento Proximal \cite{vygotsky1978}, a dica não apresenta diretamente a resposta, mas indica o ponto do raciocínio que precisa ser revisto. Em diversas questões de múltipla escolha, o conteúdo da dica varia conforme a alternativa incorreta selecionada, de modo a endereçar o equívoco específico cometido. No cálculo do determinante de uma matriz $2 \times 2$, por exemplo, o estudante que soma os produtos das diagonais recebe a orientação de que a fórmula envolve uma subtração, enquanto aquele que inverte a ordem dos produtos é lembrado de que o produto da diagonal principal vem primeiro. A consulta à dica é opcional, o que preserva a autonomia do estudante sobre o grau de auxílio recebido, conforme discutido no Capítulo \ref{cap:fundamentacao-teorica}.
 
 \subsection{Estruturação dos Módulos e Atividades Práticas}
+\label{subsec:modulos}
 
 O ambiente de prática da plataforma foi organizado em quatro módulos temáticos progressivos, que somam 119 exercícios. Dentro de cada módulo, as questões foram agrupadas em famílias, isto é, conjuntos de exercícios que compartilham o mesmo conceito e o mesmo formato de interação, dispostos em ordem crescente de dificuldade. Essa organização permite que o estudante encontre primeiro o caso mais simples de cada conceito e, em seguida, suas variações, conforme o princípio de aumento gradual do suporte exigido pelo \textit{scaffolding}. O Quadro \ref{quadro:modulos} sintetiza a distribuição dos exercícios.
 
