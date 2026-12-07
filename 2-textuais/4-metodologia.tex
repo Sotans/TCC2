@@ -14,6 +14,7 @@ Neste capítulo, estão descritas as etapas para realização deste trabalho, de
 \end{figure}
 
 \section{Análise e Diagnóstico}
+\label{sec:diagnostico}
 
 A primeira fase do ciclo metodológico consistiu em uma avaliação crítica da versão
 inicial da plataforma CG.lab. Para que o levantamento de requisitos de melhoria não se
@@ -152,49 +153,48 @@ O quarto módulo estendeu a classificação de sistemas lineares para três vari
 
 \section{Validação e Avaliação da Plataforma}
 
-A avaliação da plataforma CG.lab será conduzida por meio de um estudo exploratório de
+A avaliação da plataforma CG.lab foi conduzida por meio de um estudo exploratório de
 caráter qualiquantitativo, realizado presencialmente em ambiente controlado. O processo
-consistirá na interação autônoma dos estudantes com a ferramenta, seguida pela aplicação
+consistiu na interação autônoma dos estudantes com a ferramenta, seguida pela aplicação
 de instrumentos de medição fundamentados em modelos teóricos de avaliação de tecnologias
-educacionais. O foco desta etapa será analisar o impacto das refatorações estruturais e
+educacionais. O foco desta etapa foi analisar o impacto das refatorações estruturais e
 pedagógicas do sistema, verificando a percepção dos estudantes quanto à contribuição da
 plataforma para a compreensão introdutória da Álgebra Linear.
 
 \subsection{Perfil dos Participantes e Ambiente de Teste}
-Os testes de validação serão executados no laboratório de informática da Universidade
-Federal do Ceará (UFC), Campus Russas. A amostra prevista será de 30 a 40 estudantes
-voluntários do terceiro semestre dos cursos de Ciência da Computação e Engenharia de
-Software, matriculados na disciplina de Álgebra Linear, recrutados por meio de convite
-realizado em sala de aula. Como critério de inclusão, será considerado estar regularmente matriculado na disciplina
-e concordar com o TCLE; serão excluídos da análise os participantes que não concluírem o
-questionário de avaliação. A escolha por este ambiente presencial e controlado garantirá que todos os participantes utilizem computadores com
+A avaliação foi realizada no laboratório de informática da Universidade Federal do
+Ceará (UFC), Campus Russas, em \textcolor{red}{\textbf{[PREENCHER: data]}}. Participaram \textcolor{red}{\textbf{[PREENCHER: número]}} estudantes
+voluntários \textcolor{red}{\textbf{[PREENCHER: semestre e cursos, p.\,ex. do terceiro semestre dos cursos de Ciência da Computação e Engenharia de Software]}},
+matriculados na disciplina de Álgebra Linear, recrutados por meio de convite realizado em
+sala de aula. Como critério de inclusão, considerou-se estar regularmente matriculado na
+disciplina e concordar com o TCLE; foram excluídos da análise os participantes que não
+concluíram o questionário de avaliação \textcolor{red}{\textbf{[PREENCHER: quantos foram excluídos, se algum]}}. A escolha por este ambiente presencial e controlado garantiu que todos os participantes utilizassem computadores com
 especificações de \textit{hardware} semelhantes e conexões de rede estáveis, minimizando
 variáveis técnicas externas que poderiam interferir negativamente na percepção de
 desempenho do \textit{software}.
 
 \subsection{Procedimento de Interação}
 A dinâmica do teste foi projetada para simular uma sessão de estudo autônoma, realizada no
-laboratório de informática em uma única sessão. Inicialmente, os participantes receberão
+laboratório de informática em uma única sessão. Inicialmente, os participantes receberam
 uma breve explicação oral sobre os objetivos acadêmicos da pesquisa e sobre o
 funcionamento básico da interface, sem treinamento prático prévio na ferramenta. Em
-seguida, os estudantes disporão de 50 minutos para interagir com o sistema, percorrendo
-sequencialmente os três módulos temáticos: (1) Matrizes e Operações Matriciais,
-(2) Determinantes e (3) Sistemas Lineares e Escalonamento. Durante essa interação, os
-alunos utilizarão os recursos de suporte teórico prévio, os botões de navegação flexível e
-interagirão com o sistema de dicas e a recapitulação de erros após tentativas incorretas.
-Encerrado esse período, os participantes responderão ao questionário de avaliação.
+seguida, os estudantes dispuseram de \textcolor{red}{\textbf{[PREENCHER: 50]}} minutos para interagir com o sistema, percorrendo
+sequencialmente os módulos temáticos \textcolor{red}{\textbf{[PREENCHER: confirmar quais: (1) Fundamentos de Matrizes, (2) Determinantes, (3) Sistemas Lineares e Escalonamento e (4) Sistemas Lineares em 3D]}}. Durante essa interação, os
+alunos puderam navegar entre as questões e consultar as dicas contextualizadas após
+respostas incorretas. Encerrado esse período, os participantes responderam ao questionário
+de avaliação.
 
 \subsection{Instrumentos de Coleta de Dados e Métricas Pedagógicas}
-Imediatamente após o encerramento da interação prática, os usuários responderão a um
+Imediatamente após o encerramento da interação prática, os usuários responderam a um
 questionário on-line estruturado, aplicado por meio da técnica de \textit{survey}. O
-instrumento será composto por duas partes: seis afirmações fechadas, avaliadas em escala
+instrumento foi composto por duas partes: seis afirmações fechadas, avaliadas em escala
 Likert de cinco pontos, variando de "Discordo totalmente" (1) a "Concordo totalmente"
-(5), e quatro perguntas abertas. As afirmações fechadas estarão organizadas em três
+(5), e quatro perguntas abertas. As afirmações fechadas foram organizadas em três
 dimensões, cada uma fundamentada em um modelo teórico consolidado na literatura de
-Informática na Educação: (i) carga cognitiva, baseada em Sweller; (ii) autonomia e
+Informática na Educação: (i) carga cognitiva \cite{sweller1994}; (ii) autonomia e
 aceitação tecnológica, que abrange a utilidade percebida e a facilidade de uso previstas
-no TAM, bem como a Teoria da Autodeterminação; e (iii) andaime pedagógico
-(\textit{scaffolding}), baseado em Vygotsky.
+no TAM \cite{davis1989}, bem como a Teoria da Autodeterminação \cite{deciryan1985}; e (iii) andaime pedagógico
+(\textit{scaffolding}) \cite{wood1976, vygotsky1978}.
 
 O detalhamento das métricas avaliadas e as respectivas afirmações apresentadas aos estudantes estão formalizados no Quadro \ref{quadro:metricas_pedagogicas}.
 
@@ -255,26 +255,28 @@ As questões abertas elaboradas para o instrumento de pesquisa são:
 \end{quadro}
 
 \subsection{Análise dos Dados}
-Os dados quantitativos serão tratados por meio de estatística descritiva. Para cada
-afirmação do Quadro \ref{quadro:metricas_pedagogicas}, serão calculados a média, o
+Os dados quantitativos foram tratados por meio de estatística descritiva. Para cada
+afirmação do Quadro \ref{quadro:metricas_pedagogicas}, foram calculados a média, o
 desvio-padrão e a distribuição de frequências das respostas na escala Likert,
-considerando-se favorável a avaliação com média igual ou superior a 4. Os resultados serão
+considerando-se favorável a avaliação com média igual ou superior a 4. Os resultados foram
 também agrupados por dimensão (carga cognitiva, autonomia e aceitação tecnológica, e
 \textit{scaffolding}), permitindo comparar o desempenho de cada eixo de melhoria
 implementado.
 
-As respostas às perguntas abertas serão submetidas à análise temática, seguindo o mesmo
-processo de categorização adotado na etapa de diagnóstico: as respostas serão lidas,
+As respostas às perguntas abertas foram submetidas à análise temática, seguindo o mesmo
+processo de categorização adotado na etapa de diagnóstico: as respostas foram lidas,
 codificadas e agrupadas em categorias de pontos fortes, dificuldades e sugestões. Essas
-categorias serão, então, confrontadas com as quatro limitações identificadas no diagnóstico
-inicial (Seção 4.1), de modo a verificar se foram mitigadas pelas melhorias.
+categorias foram, então, confrontadas com as quatro limitações identificadas no diagnóstico
+inicial (Seção \ref{sec:diagnostico}), de modo a verificar se foram mitigadas pelas melhorias.
 
-Por fim, os resultados quantitativos e qualitativos serão analisados de forma integrada
+Por fim, os resultados quantitativos e qualitativos foram analisados de forma integrada
 para responder à questão de pesquisa, isto é, verificar de que forma os novos módulos e
 os mecanismos de \textit{scaffolding} influenciaram a aceitação da ferramenta e a
 percepção de aprendizagem dos estudantes.
 
 \subsection{Considerações Éticas e Ameaças à Validade}
-A pesquisa seguirá diretrizes éticas rigorosas no tratamento de seres humanos. A participação será totalmente voluntária e exigirá a leitura e a concordância com um Termo de Consentimento Livre e Esclarecido antes do início das atividades. O anonimato dos usuários será preservado em todas as etapas, e os dados qualitativos e quantitativos coletados serão destinados exclusivamente à análise acadêmica e ao aprimoramento da ferramenta.
+A pesquisa seguiu diretrizes éticas no tratamento de seres humanos. A participação foi totalmente voluntária e exigiu a leitura e a concordância com um Termo de Consentimento Livre e Esclarecido antes do início das atividades. O anonimato dos usuários foi preservado em todas as etapas, e os dados qualitativos e quantitativos coletados foram destinados exclusivamente à análise acadêmica e ao aprimoramento da ferramenta.
 
-Por fim, reconhece-se a existência de ameaças à validade do estudo, como o viés de reatividade, situação na qual o aluno pode alterar seu comportamento ou ser menos crítico nas respostas por estar em um ambiente acadêmico supervisionado. Para mitigar esse efeito, o facilitador do experimento instruirá claramente os alunos de que o objeto exclusivo sob avaliação é a usabilidade e a eficácia didática da plataforma, e não o conhecimento matemático individual de cada participante.
+Por fim, reconhece-se a existência de ameaças à validade do estudo, como o viés de reatividade, situação na qual o aluno pode alterar seu comportamento ou ser menos crítico nas respostas por estar em um ambiente acadêmico supervisionado. Para mitigar esse efeito, o facilitador do experimento instruiu claramente os alunos de que o objeto exclusivo sob avaliação era a usabilidade e a eficácia didática da plataforma, e não o conhecimento matemático individual de cada participante.
+
+Outra ameaça decorre do descompasso entre o instrumento e a versão avaliada. O questionário foi elaborado durante o planejamento deste trabalho e aplicado na forma apresentada nos Quadros \ref{quadro:metricas_pedagogicas} e \ref{quadro:perguntas_abertas}. Algumas de suas formulações fazem referência a recursos previstos naquele planejamento que não foram implementados na versão utilizada pelos participantes: as animações, mencionadas na afirmação Q2 e na primeira pergunta aberta; a progressão assistida com recapitulação, objeto da afirmação Q6; e a recapitulação, mencionada na terceira pergunta aberta. As respostas a esses itens são, portanto, interpretadas com cautela no Capítulo \ref{cap-resultados}.
