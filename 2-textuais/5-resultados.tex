@@ -1,4 +1,121 @@
 \chapter{Resultados}
 \label{cap-resultados}
 
-% Conteúdo a ser escrito nos próximos passos.
+Este capítulo apresenta os resultados obtidos neste trabalho. Inicialmente, a Seção \ref{sec:plataforma} apresenta a versão aprimorada da plataforma CG.lab, ilustrando o fluxo de \textit{feedback} e os módulos descritos no Capítulo \ref{cap-metodologia}. Em seguida, a Seção \ref{sec:avaliacao-estudantes} expõe os resultados da avaliação com estudantes. Por fim, a Seção \ref{sec:resposta-qp} responde à questão de pesquisa e a Seção \ref{sec:discussao} discute os resultados à luz da fundamentação teórica.
+
+\section{A Plataforma CG.lab Aprimorada}
+\label{sec:plataforma}
+
+A versão aprimorada da plataforma está disponível publicamente em \url{https://cg-lab-lovat.vercel.app}. Os quatro módulos desenvolvidos neste trabalho são acessados a partir da página inicial, ao lado dos módulos da versão original. Ao selecionar um módulo, o estudante visualiza a lista de exercícios, com o título e o enunciado resumido de cada questão, conforme ilustra a Figura \ref{fig:res-modulo}.
+
+\begin{figure}[H]
+    \centering
+    \caption{Página do módulo Fundamentos de Matrizes com a lista de exercícios.}
+    \label{fig:res-modulo}
+    \includegraphics[width=0.9\textwidth]{figuras/cap5-modulo-matrizes.png}
+    \fonte{Elaborado pelo autor (2026).}
+\end{figure}
+
+\subsection{Fluxo de \textit{Feedback} e Dicas Contextualizadas}
+
+A Figura \ref{fig:res-dica} ilustra o mecanismo de assistência descrito na Subseção \ref{subsec:mecanismos}. Após uma resposta incorreta, a plataforma exibe a mensagem de erro e a opção de tentar novamente; ao acionar o botão de dica, no canto inferior direito, o estudante recebe uma orientação específica para o equívoco cometido. No exemplo, o estudante que escolheu o valor $a \cdot d + b \cdot c$ para o determinante de uma matriz $2 \times 2$ é lembrado de que a fórmula envolve uma subtração, sem que a resposta correta seja apresentada.
+
+\begin{figure}[H]
+    \centering
+    \caption{Mensagem de erro e dica contextualizada no cálculo do determinante.}
+    \label{fig:res-dica}
+    \includegraphics[width=0.8\textwidth]{figuras/cap5-feedback-dica.png}
+    \fonte{Elaborado pelo autor (2026).}
+\end{figure}
+
+\subsection{Módulo 1: Fundamentos de Matrizes}
+
+As Figuras \ref{fig:res-soma} e \ref{fig:res-multiplicacao} ilustram as duas mecânicas de interação predominantes no módulo. Na Figura \ref{fig:res-soma}, o estudante preenche diretamente as células da matriz $C = A + B$. Na Figura \ref{fig:res-multiplicacao}, a resposta é dada pela seleção de uma alternativa que completa a frase-resposta ``Resultado de $A \cdot B$: \_\_'', recurso adotado para delimitar o formato esperado e reduzir a ambiguidade do enunciado.
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[t]{0.47\textwidth}
+        \centering
+        \caption{Preenchimento da matriz resultado de uma soma.}
+        \label{fig:res-soma}
+        \includegraphics[width=\textwidth]{figuras/cap5-matriz-soma.png}
+        \fonte{Elaborado pelo autor (2026).}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.47\textwidth}
+        \centering
+        \caption{Verificação da compatibilidade de ordens no produto de matrizes.}
+        \label{fig:res-multiplicacao}
+        \includegraphics[width=\textwidth]{figuras/cap5-matriz-multiplicacao.png}
+        \fonte{Elaborado pelo autor (2026).}
+    \end{minipage}
+\end{figure}
+
+\subsection{Módulo 2: Determinantes}
+
+No módulo de Determinantes, os exercícios são acompanhados de um plano cartesiano interativo. A Figura \ref{fig:res-rotacao} apresenta uma questão da família de sentido de rotação, na qual os vetores-linha $L_1$ e $L_2$ são desenhados no plano e o estudante identifica o sentido da rotação entre eles, etapa que antecede a previsão do sinal do determinante.
+
+\begin{figure}[H]
+    \centering
+    \caption{Identificação do sentido de rotação entre os vetores-linha $L_1$ e $L_2$.}
+    \label{fig:res-rotacao}
+    \includegraphics[width=0.9\textwidth]{figuras/cap5-det-rotacao.png}
+    \fonte{Elaborado pelo autor (2026).}
+\end{figure}
+
+A Figura \ref{fig:res-area} apresenta a família de área-alvo. À medida que o estudante preenche a matriz $A$, o quadrado unitário é transformado no paralelogramo correspondente e a área atual é exibida ao lado da área desejada, o que permite verificar visualmente que o módulo do determinante corresponde ao fator de escala da área.
+
+\begin{figure}[H]
+    \centering
+    \caption{Exercício de área-alvo com a área do paralelogramo atualizada em tempo real.}
+    \label{fig:res-area}
+    \includegraphics[width=0.9\textwidth]{figuras/cap5-det-area.png}
+    \fonte{Elaborado pelo autor (2026).}
+\end{figure}
+
+\subsection{Módulo 3: Sistemas Lineares e Escalonamento}
+
+A Figura \ref{fig:res-intersecao} apresenta a família de leitura da solução, em que as duas equações de um sistema $2 \times 2$ são desenhadas como retas e o estudante informa as coordenadas do ponto de interseção. A Figura \ref{fig:res-retro} apresenta a família de retrossubstituição, na qual o sistema triangular é exibido como matriz aumentada e o enunciado retoma o valor de $x_3$ obtido na questão anterior para solicitar $x_2$.
+
+\begin{figure}[H]
+    \centering
+    \caption{Leitura das coordenadas do ponto de interseção entre as retas do sistema.}
+    \label{fig:res-intersecao}
+    \includegraphics[width=0.9\textwidth]{figuras/cap5-sis-intersecao.png}
+    \fonte{Elaborado pelo autor (2026).}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \caption{Etapa de retrossubstituição para o cálculo de $x_2$.}
+    \label{fig:res-retro}
+    \includegraphics[width=0.55\textwidth]{figuras/cap5-sis-retro.png}
+    \fonte{Elaborado pelo autor (2026).}
+\end{figure}
+
+\subsection{Módulo 4: Sistemas Lineares em 3D}
+
+A Figura \ref{fig:res-3d} apresenta o módulo de sistemas lineares em três dimensões. Cada equação do sistema é representada como um plano em uma cena tridimensional, e o estudante classifica o sistema a partir da posição relativa dos três planos.
+
+\begin{figure}[H]
+    \centering
+    \caption{Classificação de um sistema linear de três variáveis pela posição relativa dos planos.}
+    \label{fig:res-3d}
+    \includegraphics[width=0.9\textwidth]{figuras/cap5-sis3d.png}
+    \fonte{Elaborado pelo autor (2026).}
+\end{figure}
+
+\section{Avaliação com Estudantes}
+\label{sec:avaliacao-estudantes}
+
+\textcolor{red}{\textbf{[PREENCHER: aguardando os resultados do questionário. Prevê-se: perfil dos participantes; resultados quantitativos por afirmação e por dimensão (média, desvio-padrão e distribuição de frequências); resultados qualitativos da análise temática, confrontados com o diagnóstico inicial.]}}
+
+\section{Resposta à Questão de Pesquisa}
+\label{sec:resposta-qp}
+
+\textcolor{red}{\textbf{[PREENCHER: após os resultados.]}}
+
+\section{Discussão}
+\label{sec:discussao}
+
+\textcolor{red}{\textbf{[PREENCHER: após os resultados.]}}
