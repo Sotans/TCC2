@@ -154,25 +154,26 @@ O quarto módulo estendeu a classificação de sistemas lineares para três vari
 \section{Validação e Avaliação da Plataforma}
 
 A avaliação da plataforma CG.lab foi conduzida por meio de um estudo exploratório de
-caráter qualiquantitativo, realizado de forma remota. O processo
-consistiu na interação autônoma dos estudantes com a ferramenta, seguida pela aplicação
-de instrumentos de medição fundamentados em modelos teóricos de avaliação de tecnologias
-educacionais. O foco desta etapa foi analisar o impacto das refatorações estruturais e
-pedagógicas do sistema, verificando a percepção dos estudantes quanto à contribuição da
-plataforma para a compreensão introdutória da Álgebra Linear.
+caráter qualiquantitativo, realizado de forma remota. O processo consistiu na interação
+autônoma dos estudantes com a ferramenta, seguida pela aplicação de um questionário de
+avaliação. O instrumento utilizado foi o mesmo aplicado na etapa de diagnóstico
+(Seção \ref{sec:diagnostico}), sobre a versão original da plataforma, o que permitiu
+comparar as percepções dos estudantes sobre as duas versões. O foco desta etapa foi
+analisar o impacto das reestruturações pedagógicas do sistema, verificando a percepção dos
+estudantes quanto à contribuição da plataforma para a compreensão introdutória da
+Álgebra Linear.
 
 \subsection{Perfil dos Participantes e Condições de Aplicação}
 A avaliação foi realizada de forma remota, entre os dias 7 e 9 de dezembro de 2026.
-Participaram \textcolor{red}{\textbf{[PREENCHER: número]}} estudantes voluntários \textcolor{red}{\textbf{[PREENCHER: semestre e cursos, p.\,ex. do terceiro semestre dos cursos de Ciência da Computação e Engenharia de Software]}},
-matriculados na disciplina de Álgebra Linear da Universidade Federal do Ceará (UFC),
-Campus Russas. O convite foi enviado por meio do Sistema Integrado de Gestão de
-Atividades Acadêmicas (SIGAA), pelo qual também foram disponibilizados os endereços da
-plataforma e do questionário. Como critério de inclusão, considerou-se estar regularmente
-matriculado na disciplina e concordar com o TCLE; foram excluídos da análise os
-participantes que não concluíram o questionário de avaliação \textcolor{red}{\textbf{[PREENCHER: quantos foram excluídos, se algum]}}.
-Os participantes utilizaram seus próprios equipamentos e conexões, com a orientação de
-realizar as atividades em um computador, uma vez que as questões acompanhadas de
-representação gráfica exigem telas com largura mínima de 1024 pixels.
+Participaram 11 estudantes voluntários do curso de Ciência da Computação, matriculados na
+disciplina de Álgebra Linear da Universidade Federal do Ceará (UFC), Campus Russas. O
+convite foi enviado por meio do Sistema Integrado de Gestão de Atividades Acadêmicas
+(SIGAA), pelo qual também foram disponibilizados os endereços da plataforma e do
+questionário. Foram recebidas 13 respostas; nos dois casos em que um mesmo participante
+respondeu duas vezes, considerou-se apenas a primeira resposta. Os participantes
+utilizaram seus próprios equipamentos e conexões, com a orientação de realizar as
+atividades em um computador, uma vez que as questões acompanhadas de representação
+gráfica exigem telas com largura mínima de 1024 pixels.
 
 \subsection{Procedimento de Interação}
 A dinâmica do teste consistiu em uma sessão de estudo autônomo, realizada de forma remota.
@@ -185,70 +186,74 @@ Durante essa interação, os alunos puderam navegar entre as questões e consult
 contextualizadas após respostas incorretas. Concluída a interação, o questionário de
 avaliação foi disponibilizado aos participantes para preenchimento on-line.
 
-\subsection{Instrumentos de Coleta de Dados e Métricas Pedagógicas}
-Após a interação com a plataforma, os usuários responderam a um
-questionário on-line estruturado, aplicado por meio da técnica de \textit{survey}. O
-instrumento foi composto por duas partes: seis afirmações fechadas, avaliadas em escala
-Likert de cinco pontos, variando de "Discordo totalmente" (1) a "Concordo totalmente"
-(5), e quatro perguntas abertas. As afirmações fechadas foram organizadas em três
-dimensões, cada uma fundamentada em um modelo teórico consolidado na literatura de
-Informática na Educação: (i) carga cognitiva \cite{sweller1994}; (ii) autonomia e
-aceitação tecnológica, que abrange a utilidade percebida e a facilidade de uso previstas
-no TAM \cite{davis1989}, bem como a Teoria da Autodeterminação \cite{deciryan1985}; e (iii) andaime pedagógico
-(\textit{scaffolding}) \cite{wood1976, vygotsky1978}.
+\subsection{Instrumento de Coleta de Dados}
+Após a interação com a plataforma, os participantes responderam a um questionário on-line
+estruturado, aplicado por meio da técnica de \textit{survey}. Em relação ao instrumento
+previsto no planejamento deste trabalho, optou-se por reaplicar o questionário utilizado
+no diagnóstico, de modo a permitir a comparação direta entre as percepções sobre a versão
+original e a versão aprimorada da plataforma. O instrumento é composto por duas partes:
+nove afirmações fechadas, avaliadas em escala Likert de cinco pontos, variando de
+``Discordo totalmente'' (1) a ``Concordo totalmente'' (5), e três perguntas abertas.
 
-O detalhamento das métricas avaliadas e as respectivas afirmações apresentadas aos estudantes estão formalizados no Quadro \ref{quadro:metricas_pedagogicas}.
+Para fins de análise, as afirmações fechadas foram agrupadas em quatro dimensões,
+apresentadas no Quadro \ref{quadro:metricas_pedagogicas}: (i) percepção de aprendizagem,
+associada à utilidade percebida prevista no TAM \cite{davis1989}; (ii) recursos visuais e
+carga cognitiva \cite{sweller1994, mayer2021}; (iii) organização e progressão do conteúdo,
+relacionada ao andaime pedagógico \cite{wood1976}; e (iv) interação no plano cartesiano.
+As afirmações desta última dimensão referem-se a recursos dos módulos da versão original
+da plataforma, como a manipulação de pontos e vetores. A afirmação L9 possui redação
+negativa, de modo que, para ela, a concordância indica uma percepção desfavorável.
 
 \begin{quadro}[htb]
     \centering
-    \caption{Métricas Pedagógicas e Instrumento de Avaliação}
+    \caption{Afirmações do instrumento de avaliação agrupadas por dimensão}
     \label{quadro:metricas_pedagogicas}
-    \renewcommand{\arraystretch}{1.5}
-    \begin{tabular}{|p{5cm}|p{10cm}|}
+    \renewcommand{\arraystretch}{1.4}
+    \begin{tabular}{|p{4.2cm}|p{10.8cm}|}
         \hline
-        \textbf{Modelo Teórico e Métrica} & \textbf{Afirmações (Escala Likert: 1 a 5)} \\
+        \textbf{Dimensão} & \textbf{Afirmações (Escala Likert: 1 a 5)} \\
         \hline
-        \textbf{Avaliação de Carga Cognitiva} \newline \textit{(Baseado em John Sweller)} 
-        & \textbf{Q1:} A divisão do conteúdo em módulos temáticos facilitou o acompanhamento da matéria e a resolução dos exercícios. \newline
-          \textbf{Q2:} Os recursos visuais e animações tornaram a resolução dos exercícios menos cansativa e ajudaram a entender melhor o conteúdo. \\
+        \textbf{Percepção de aprendizagem} 
+        & \textbf{L1:} Os exercícios propostos contribuíram para fixar o conteúdo estudado. \newline
+          \textbf{L4:} Após utilizar a plataforma, sinto maior confiança sobre o conteúdo estudado. \\
         \hline
-        \textbf{Autonomia e Aceitação Tecnológica} \newline \textit{(Baseado no TAM e Teoria da Autodeterminação)} 
-        & \textbf{Q3:} A flexibilidade proporcionada pela opção de pular questões e pela navegação lateral permitiu maior controle sobre o ritmo individual de aprendizagem. \newline
-          \textbf{Q4:} A autonomia na navegação elevou a percepção de utilidade da ferramenta e estimulou a motivação para o prosseguimento das atividades. \\
+        \textbf{Recursos visuais e carga cognitiva} 
+        & \textbf{L2:} Os materiais visuais (imagens, gráficos) ajudaram no entendimento do conteúdo. \newline
+          \textbf{L9:} Tive dificuldade em compreender algumas transformações matriciais apenas pela visualização gráfica. \\
         \hline
-        \textbf{Andaime Pedagógico (\textit{Scaffolding})} \newline \textit{(Baseado em Vygotsky)} 
-        & \textbf{Q5:} O aumento gradual da dificuldade entre as questões serviu como um guia, preparando-me adequadamente para os desafios mais complexos de cada módulo. \newline
-          \textbf{Q6:} A mecânica de progressão assistida, com avanço após tentativas malsucedidas e posterior recapitulação, evitou bloqueios no fluxo de aprendizagem. \\
+        \textbf{Organização e progressão do conteúdo} 
+        & \textbf{L3:} A sequência em que os assuntos foram apresentados fez sentido para meu aprendizado. \newline
+          \textbf{L5:} O ritmo de apresentação do conteúdo foi adequado. \\
+        \hline
+        \textbf{Interação no plano cartesiano} 
+        & \textbf{L6:} A interação no plano cartesiano ajudou a compreender a posição de pontos em 2D. \newline
+          \textbf{L7:} A representação visual dos vetores ajudou a compreender direção e sentido. \newline
+          \textbf{L8:} Arrastar os elementos com o mouse facilitou o entendimento das coordenadas no plano cartesiano. \\
         \hline
     \end{tabular}
     \vspace{0.1cm}
     \flushleft \small{Fonte: Elaborado pelo autor.}
 \end{quadro}
 
-Além das métricas quantitativas, o questionário de avaliação inclui uma seção dedicada a perguntas abertas, com o intuito de coletar dados qualitativos sobre a experiência de uso. Essa abordagem complementar é essencial para capturar percepções subjetivas, mapear dificuldades de interação não previstas pelas afirmações fechadas e reunir sugestões orgânicas de aprimoramento por parte dos estudantes. 
-
-As questões abertas elaboradas para o instrumento de pesquisa são:
+As perguntas abertas, apresentadas no Quadro \ref{quadro:perguntas_abertas}, buscaram coletar dados qualitativos sobre a experiência de uso, capturando percepções subjetivas, dificuldades de interação não previstas pelas afirmações fechadas e sugestões de aprimoramento.
 
 \begin{quadro}[H]
     \centering
-    \caption{Perguntas Abertas do Instrumento de Avaliação}
+    \caption{Perguntas abertas do instrumento de avaliação}
     \label{quadro:perguntas_abertas}
-    \renewcommand{\arraystretch}{1.5}
-    \begin{tabular}{|p{4.5cm}|p{10.5cm}|}
+    \renewcommand{\arraystretch}{1.4}
+    \begin{tabular}{|p{4.2cm}|p{10.8cm}|}
         \hline
         \textbf{Foco da Avaliação} & \textbf{Pergunta Aberta} \\
         \hline
-        Identificação de Pontos Fortes 
-        & Em sua opinião, qual foi o recurso mais útil da plataforma durante a resolução dos exercícios (ex.: dicas contextualizadas, animações, liberdade de navegação) e de que forma ele contribuiu para o seu aprendizado? \\
+        Pontos fortes 
+        & Qual conteúdo da plataforma mais contribuiu para o seu entendimento de álgebra linear? Explique o motivo. \\
         \hline
-        Carga Cognitiva e Atritos 
-        & Houve algum momento durante o uso em que você se sentiu confuso(a) ou sobrecarregado(a) com a interface, com as informações na tela ou com os cálculos apresentados? Se sim, descreva a situação. \\
+        Dificuldades 
+        & Quais dificuldades você encontrou durante a utilização da plataforma ou na compreensão das atividades propostas? \\
         \hline
-        Avaliação do \textit{Scaffolding} 
-        & Como você avalia a intervenção do sistema nos momentos de erro (fornecimento de dicas e recapitulação)? O suporte prestado foi claro e suficiente para que você conseguisse avançar no conteúdo? \\
-        \hline
-        Sugestões e Evolução 
-        & Se você tivesse a oportunidade de adicionar, remover ou modificar alguma funcionalidade na plataforma para tornar o estudo da Álgebra Linear ainda mais eficiente, qual seria a sua proposta? \\
+        Sugestões de melhoria 
+        & Na sua opinião, o que poderia ser melhorado na interface, nas interações ou na forma de apresentação dos conteúdos da plataforma? \\
         \hline
     \end{tabular}
     \vspace{0.1cm}
@@ -257,18 +262,24 @@ As questões abertas elaboradas para o instrumento de pesquisa são:
 
 \subsection{Análise dos Dados}
 Os dados quantitativos foram tratados por meio de estatística descritiva. Para cada
-afirmação do Quadro \ref{quadro:metricas_pedagogicas}, foram calculados a média, o
-desvio-padrão e a distribuição de frequências das respostas na escala Likert,
-considerando-se favorável a avaliação com média igual ou superior a 4. Os resultados foram
-também agrupados por dimensão (carga cognitiva, autonomia e aceitação tecnológica, e
-\textit{scaffolding}), permitindo comparar o desempenho de cada eixo de melhoria
-implementado.
+afirmação do Quadro \ref{quadro:metricas_pedagogicas}, foram calculados a distribuição de
+frequências, a mediana, a média, o desvio-padrão e o percentual de concordância, isto é,
+a proporção de respostas 4 ou 5. Considerou-se favorável a avaliação com média igual ou
+superior a 4 nas afirmações de redação positiva; para a afirmação L9, de redação negativa,
+valores menores indicam percepção mais favorável. Os resultados da versão aprimorada foram
+comparados aos obtidos no diagnóstico da versão original, aplicando-se a mesma regra de
+tratamento de respostas duplicadas às duas aplicações. Para verificar se as diferenças
+entre as duas aplicações eram estatisticamente significativas, empregou-se o teste não
+paramétrico de Mann-Whitney \cite{mann1947}, adequado a dados ordinais e a amostras
+independentes, com nível de significância de 5\%.
 
 As respostas às perguntas abertas foram submetidas à análise temática, seguindo o mesmo
 processo de categorização adotado na etapa de diagnóstico: as respostas foram lidas,
-codificadas e agrupadas em categorias de pontos fortes, dificuldades e sugestões. Essas
-categorias foram, então, confrontadas com as quatro limitações identificadas no diagnóstico
-inicial (Seção \ref{sec:diagnostico}), de modo a verificar se foram mitigadas pelas melhorias.
+codificadas e agrupadas nos quatro eixos de limitações identificados no diagnóstico
+inicial (Seção \ref{sec:diagnostico}). Como as duas aplicações tiveram números distintos de
+participantes, a frequência de cada eixo foi comparada pela razão entre o número de
+menções e o número de participantes, de modo a verificar se as limitações foram mitigadas
+pelas melhorias.
 
 Por fim, os resultados quantitativos e qualitativos foram analisados de forma integrada
 para responder à questão de pesquisa, isto é, verificar de que forma os novos módulos e
@@ -276,8 +287,13 @@ os mecanismos de \textit{scaffolding} influenciaram a aceitação da ferramenta 
 percepção de aprendizagem dos estudantes.
 
 \subsection{Considerações Éticas e Ameaças à Validade}
-A pesquisa seguiu diretrizes éticas no tratamento de seres humanos. A participação foi totalmente voluntária e exigiu a leitura e a concordância com um Termo de Consentimento Livre e Esclarecido antes do início das atividades. O anonimato dos usuários foi preservado em todas as etapas, e os dados qualitativos e quantitativos coletados foram destinados exclusivamente à análise acadêmica e ao aprimoramento da ferramenta.
+A pesquisa seguiu diretrizes éticas no tratamento de seres humanos. A participação foi
+voluntária, e a descrição inicial do formulário informava que o seu preenchimento
+implicava a concordância com a participação na pesquisa. Embora o formulário solicitasse
+o nome do participante, as respostas foram anonimizadas na análise, e nenhum participante
+é identificado neste trabalho. Os dados coletados foram destinados exclusivamente à
+análise acadêmica e ao aprimoramento da ferramenta.
 
 Por fim, reconhece-se a existência de ameaças à validade do estudo. A aplicação remota, sem supervisão, reduziu o viés de reatividade, situação na qual o aluno altera seu comportamento ou se torna menos crítico nas respostas por se sentir observado. Em contrapartida, introduziu outras limitações. Primeiro, as condições de uso não foram controladas: os participantes utilizaram equipamentos, conexões e ambientes distintos e, embora orientados a usar um computador, não é possível assegurar que todos o fizeram; em telas com largura inferior a 1024 pixels, as questões com representação gráfica não são exibidas. Segundo, como o tempo foi livre e não houve acompanhamento, não houve controle sobre o tempo dedicado por cada participante à plataforma nem sobre quais módulos foram efetivamente percorridos. Terceiro, a participação voluntária pode ter atraído os estudantes mais engajados com a disciplina, o que tende a favorecer avaliações positivas.
 
-Outra ameaça decorre do descompasso entre o instrumento e a versão avaliada. O questionário foi elaborado durante o planejamento deste trabalho e aplicado na forma apresentada nos Quadros \ref{quadro:metricas_pedagogicas} e \ref{quadro:perguntas_abertas}. Algumas de suas formulações fazem referência a recursos previstos naquele planejamento que não foram implementados na versão utilizada pelos participantes: as animações, mencionadas na afirmação Q2 e na primeira pergunta aberta; a progressão assistida com recapitulação, objeto da afirmação Q6; e a recapitulação, mencionada na terceira pergunta aberta. As respostas a esses itens são, portanto, interpretadas com cautela no Capítulo \ref{cap-resultados}.
+Quanto à comparação com o diagnóstico, as duas aplicações diferiram em aspectos além da versão da plataforma: o diagnóstico foi realizado presencialmente e sob supervisão, com 33 estudantes da disciplina de Computação Gráfica, que avaliaram os módulos de pontos e vetores, enquanto a avaliação da versão aprimorada foi realizada remotamente, com 11 estudantes da disciplina de Álgebra Linear, que avaliaram módulos de conteúdo mais denso. Além disso, as afirmações L6 a L8 referem-se a recursos da versão original e, por isso, não avaliam diretamente os módulos desenvolvidos neste trabalho. Por essas razões, a comparação entre as duas aplicações tem caráter descritivo e não permite atribuir as diferenças observadas exclusivamente às alterações realizadas na plataforma.
