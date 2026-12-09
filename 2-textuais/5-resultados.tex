@@ -108,7 +108,122 @@ A Figura \ref{fig:res-3d} apresenta o módulo de sistemas lineares em três dime
 \section{Avaliação com Estudantes}
 \label{sec:avaliacao-estudantes}
 
-\textcolor{red}{\textbf{[PREENCHER: aguardando os resultados do questionário. Prevê-se: perfil dos participantes; resultados quantitativos por afirmação e por dimensão (média, desvio-padrão e distribuição de frequências); resultados qualitativos da análise temática, confrontados com o diagnóstico inicial.]}}
+Esta seção apresenta os resultados da avaliação da versão aprimorada, realizada com 11 estudantes, e os compara com os obtidos no diagnóstico da versão original, realizado com 33 estudantes por meio do mesmo instrumento. Para preservar o anonimato, os participantes da avaliação da versão aprimorada são identificados por códigos de P1 a P11.
+
+\subsection{Evolução das Dificuldades Relatadas}
+
+A comparação das respostas abertas entre as duas aplicações evidencia a principal melhoria observada. A Tabela \ref{tab:eixos} apresenta o número de menções a cada um dos quatro eixos de limitações identificados no diagnóstico (Seção \ref{sec:diagnostico}) e a razão entre menções e participantes, que permite comparar aplicações com amostras de tamanhos distintos. A Figura \ref{fig:eixos} ilustra essa razão.
+
+\begin{table}[H]
+    \centering
+    \caption{Menções aos eixos de limitações do diagnóstico nas duas aplicações}
+    \label{tab:eixos}
+    \begin{tabular}{lcccc}
+        \toprule
+        \multirow{2}{*}{\textbf{Eixo de limitação}} & \multicolumn{2}{c}{\textbf{Versão original (n = 33)}} & \multicolumn{2}{c}{\textbf{Versão aprimorada (n = 11)}} \\
+        \cmidrule(lr){2-3} \cmidrule(lr){4-5}
+         & Menções & Por participante & Menções & Por participante \\
+        \midrule
+        Ambiguidade dos enunciados          & 16 & 0,48 & 2  & 0,18 \\
+        Ausência de suporte teórico prévio  & 11 & 0,33 & 2  & 0,18 \\
+        Usabilidade e interface             & 10 & 0,30 & 11 & 1,00 \\
+        Lacuna de conhecimento prévio       & 3  & 0,09 & 1  & 0,09 \\
+        \bottomrule
+    \end{tabular}
+    \fonte{Elaborado pelo autor.}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \caption{Menções por participante a cada eixo de limitação nas duas aplicações.}
+    \label{fig:eixos}
+    \begin{tikzpicture}
+        \begin{axis}[
+            ybar=2pt, bar width=17pt, width=0.95\textwidth, height=6.5cm,
+            ymin=0, ymax=1.15, ylabel={Menções por participante},
+            symbolic x coords={Ambiguidade, Suporte teórico, Usabilidade, Conhecimento prévio},
+            xtick=data, xticklabel style={font=\footnotesize},
+            yticklabel style={/pgf/number format/use comma},
+            nodes near coords, nodes near coords style={font=\tiny, /pgf/number format/fixed, /pgf/number format/fixed zerofill, /pgf/number format/precision=2, /pgf/number format/use comma},
+            legend style={at={(0.5,1.03)}, anchor=south, legend columns=2, font=\footnotesize, draw=none},
+            enlarge x limits=0.18]
+            \addplot[fill=gray!45, draw=gray!70!black] coordinates {(Ambiguidade,0.48) (Suporte teórico,0.33) (Usabilidade,0.30) (Conhecimento prévio,0.09)};
+            \addplot[fill=blue!45, draw=blue!60!black] coordinates {(Ambiguidade,0.18) (Suporte teórico,0.18) (Usabilidade,1.00) (Conhecimento prévio,0.09)};
+            \legend{Versão original, Versão aprimorada}
+        \end{axis}
+    \end{tikzpicture}
+    \fonte{Elaborado pelo autor.}
+\end{figure}
+
+A ambiguidade dos enunciados, principal limitação apontada no diagnóstico, apresentou a redução mais expressiva: a frequência de menções caiu de 0,48 para 0,18 por participante, uma redução de aproximadamente 60\%. Enquanto, na versão original, os estudantes relatavam que ``algumas questões tinham enunciados ambíguos'' e que ``as perguntas não estavam tão bem formuladas'', na versão aprimorada as duas menções registradas referem-se a um erro de redação em um exercício de um módulo da versão original (P5) e a uma dificuldade inicial de interpretação de atividades gráficas, superada ao longo dos exercícios (P3). Esse resultado é coerente com a reestruturação dos enunciados descrita na Subseção \ref{subsec:modulos}, que introduziu a frase-resposta e a definição dos termos técnicos no próprio enunciado.
+
+A ausência de suporte teórico prévio também foi menos mencionada, caindo de 0,33 para 0,18 menções por participante. Ainda assim, os pedidos por ``mais exemplos resolvidos antes das atividades'' (P3) e por ``um tutorial de cada coisa mostrando um exemplo'' (P8) indicam que essa lacuna, não abordada pelas implementações deste trabalho, permanece como oportunidade de melhoria.
+
+Por outro lado, as menções relacionadas à usabilidade e à interface aumentaram. A análise dessas respostas, contudo, revela uma mudança na natureza das demandas: em vez de dificuldades para compreender o que as atividades pediam, os participantes sugeriram refinamentos de conveniência, como atalhos de teclado para preencher as matrizes (P9), um contador de questões na própria página do exercício (P6), cores na barra de progresso para distinguir as atividades concluídas (P4) e uma forma de contabilizar os erros (P7). Três participantes (P5, P10 e P11) relataram a impossibilidade de utilizar a plataforma no celular, limitação associada à aplicação remota e já discutida na Subseção \ref{subsec:ameacas}. Esse deslocamento indica que, superadas as barreiras de compreensão das tarefas, a atenção dos estudantes passou a recair sobre aspectos de conforto e eficiência no uso da ferramenta.
+
+\subsection{Compreensão Visual e Aceitação da Plataforma}
+
+A Tabela \ref{tab:likert} apresenta os resultados das afirmações fechadas na avaliação da versão aprimorada.
+
+\begin{table}[H]
+    \centering
+    \caption{Distribuição das respostas e estatísticas descritivas por afirmação (versão aprimorada, n = 11)}
+    \label{tab:likert}
+    \begin{tabular}{lccccccccc}
+        \toprule
+        \multirow{2}{*}{\textbf{Item}} & \multicolumn{5}{c}{\textbf{Respostas}} & \multirow{2}{*}{\textbf{Média}} & \multirow{2}{*}{\textbf{DP}} & \multirow{2}{*}{\textbf{Mediana}} & \multirow{2}{*}{\textbf{Concordância}} \\
+        \cmidrule(lr){2-6}
+         & 1 & 2 & 3 & 4 & 5 & & & & \\
+        \midrule
+        L1 & 0 & 0 & 1 & 3 & 7 & 4,55 & 0,69 & 5 & 91\% \\
+        L2 & 0 & 0 & 0 & 4 & 7 & 4,64 & 0,50 & 5 & 100\% \\
+        L3 & 0 & 0 & 3 & 2 & 6 & 4,27 & 0,90 & 5 & 73\% \\
+        L4 & 0 & 2 & 0 & 4 & 5 & 4,09 & 1,14 & 4 & 82\% \\
+        L5 & 0 & 1 & 1 & 5 & 4 & 4,09 & 0,94 & 4 & 82\% \\
+        L6 & 0 & 0 & 0 & 3 & 8 & 4,73 & 0,47 & 5 & 100\% \\
+        L7 & 0 & 0 & 0 & 3 & 8 & 4,73 & 0,47 & 5 & 100\% \\
+        L8 & 0 & 0 & 0 & 2 & 9 & 4,82 & 0,40 & 5 & 100\% \\
+        L9\textsuperscript{*} & 2 & 3 & 2 & 2 & 2 & 2,91 & 1,45 & 3 & 36\% \\
+        \bottomrule
+    \end{tabular}
+    \fonte{Elaborado pelo autor. \textsuperscript{*}Afirmação de redação negativa: valores menores indicam percepção mais favorável.}
+\end{table}
+
+O resultado de maior destaque refere-se à afirmação L9, que mede a dificuldade de compreender transformações matriciais apenas pela visualização gráfica. Na versão aprimorada, a concordância com essa afirmação foi de 36\%, contra 56\% no diagnóstico da versão original, e a média caiu de 3,59 para 2,91. Trata-se da única afirmação que avalia diretamente a compreensão de transformações por meio da representação visual, e o resultado indica que os estudantes encontraram menos dificuldade nessa tarefa na versão aprimorada.
+
+Todas as afirmações de redação positiva obtiveram média igual ou superior a 4, atingindo o critério de avaliação favorável definido na Subseção \ref{subsec:analise}, com concordância entre 73\% e 100\%. Destacam-se a afirmação L2, sobre a contribuição dos materiais visuais, com concordância unânime, e a afirmação L1, segundo a qual os exercícios contribuíram para fixar o conteúdo, com 91\% de concordância. Esses resultados foram obtidos em condições mais exigentes que as do diagnóstico, uma vez que os estudantes utilizaram a plataforma sozinhos, sem supervisão, e com conteúdos de maior densidade, como determinantes e sistemas lineares.
+
+As respostas abertas reforçam esse quadro. Dos dez participantes que utilizaram os novos módulos, nove citaram ao menos um deles como o conteúdo que mais contribuiu para o seu entendimento: os sistemas lineares em três dimensões e os determinantes foram citados por três participantes cada; os sistemas lineares com representação por retas, por três; e os fundamentos de matrizes, por dois. Os participantes destacaram que ``a representação gráfica das retas facilitou a compreensão das soluções dos sistemas'' e que a plataforma mostrou ``na prática como as matrizes podem alterar a área de uma figura'' (P3), que ``a forma como o espaço tridimensional foi implementado permitindo a navegação facilitou muito a compreensão'' (P4) e que ``as dicas também são bem interessantes'' (P6). Uma participante relatou que, tendo tido dificuldades com matrizes em sala de aula, ``o app me ajudou a entender'' (P10).
+
+\subsection{Comparação entre as Aplicações}
+
+A Tabela \ref{tab:comparacao} compara as médias e os percentuais de concordância das duas aplicações, acompanhados do valor-$p$ do teste de Mann-Whitney.
+
+\begin{table}[H]
+    \centering
+    \caption{Comparação entre o diagnóstico da versão original e a avaliação da versão aprimorada}
+    \label{tab:comparacao}
+    \begin{tabular}{lccccc}
+        \toprule
+        \multirow{2}{*}{\textbf{Item}} & \multicolumn{2}{c}{\textbf{Versão original (n = 32)}} & \multicolumn{2}{c}{\textbf{Versão aprimorada (n = 11)}} & \multirow{2}{*}{\textbf{Valor-$p$}} \\
+        \cmidrule(lr){2-3} \cmidrule(lr){4-5}
+         & Média (DP) & Concordância & Média (DP) & Concordância & \\
+        \midrule
+        L1 & 4,72 (0,52) & 97\%  & 4,55 (0,69) & 91\%  & 0,445 \\
+        L2 & 4,84 (0,45) & 97\%  & 4,64 (0,50) & 100\% & 0,104 \\
+        L3 & 4,75 (0,51) & 97\%  & 4,27 (0,90) & 73\%  & 0,083 \\
+        L4 & 4,53 (0,72) & 94\%  & 4,09 (1,14) & 82\%  & 0,247 \\
+        L5 & 4,53 (0,62) & 94\%  & 4,09 (0,94) & 82\%  & 0,142 \\
+        L6 & 4,91 (0,30) & 100\% & 4,73 (0,47) & 100\% & 0,151 \\
+        L7 & 4,91 (0,30) & 100\% & 4,73 (0,47) & 100\% & 0,151 \\
+        L8 & 4,91 (0,30) & 100\% & 4,82 (0,40) & 100\% & 0,452 \\
+        L9\textsuperscript{*} & 3,59 (1,29) & 56\% & 2,91 (1,45) & 36\% & 0,162 \\
+        \bottomrule
+    \end{tabular}
+    \fonte{Elaborado pelo autor. Na versão original, 33 estudantes enviaram 33 respostas; uma delas foi preenchida em conjunto por dois estudantes e outra foi descartada por duplicidade, resultando em 32 respostas analisadas. \textsuperscript{*}Afirmação de redação negativa.}
+\end{table}
+
+Nenhuma das diferenças entre as duas aplicações foi estatisticamente significativa ao nível de 5\%. Nas afirmações de L1 a L8, as médias da versão aprimorada foram ligeiramente inferiores às do diagnóstico, enquanto a afirmação L9 apresentou a variação mais favorável. A leve redução nas afirmações de L1 a L5 deve ser interpretada à luz das diferenças entre as aplicações descritas na Subseção \ref{subsec:ameacas}. O diagnóstico foi realizado de forma presencial e supervisionada, condição sujeita ao viés de reatividade, e apresentou concentração de respostas no valor máximo da escala, o que deixava pouca margem para aumento. A avaliação da versão aprimorada, por sua vez, foi realizada remotamente e sem supervisão, com conteúdos de maior complexidade. Nesse contexto, a ausência de diferenças significativas indica que a plataforma manteve um nível elevado de aceitação mesmo ao incorporar conteúdos mais densos, enquanto as melhorias se manifestaram de forma mais clara na redução das dificuldades de compreensão, tanto nas respostas abertas quanto na afirmação L9.
 
 \section{Resposta à Questão de Pesquisa}
 \label{sec:resposta-qp}
