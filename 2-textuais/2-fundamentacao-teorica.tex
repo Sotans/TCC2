@@ -15,7 +15,7 @@ Por fim, o conceito de matriz inversa representa a reversibilidade de uma transf
 
 \subsection{Determinantes}
 
-O determinante é um valor escalar associado a uma matriz quadrada que fornece informações críticas sobre suas propriedades geométricas e algébricas. Segundo \citeonline{strang2016}, o determinante mede o "fator de escala" de uma transformação geométrica: se o determinante é zero, a matriz é singular (não invertível), o que significa que ela colapsa o espaço em uma dimensão inferior. Para uma matriz de ordem 2, seu cálculo é dado pela diferença entre o produto da diagonal principal e o da diagonal secundária:
+O determinante é um valor escalar associado a uma matriz quadrada que fornece informações críticas sobre suas propriedades geométricas e algébricas. Segundo \citeonline{strang2016}, o módulo do determinante mede o fator de escala de áreas, no plano, ou de volumes, no espaço, produzido pela transformação geométrica, enquanto o seu sinal indica se a orientação é preservada ou invertida. Se o determinante é zero, a matriz é singular (não invertível), o que significa que ela colapsa o espaço em uma dimensão inferior. Para uma matriz de ordem 2, seu cálculo é dado pela diferença entre o produto da diagonal principal e o da diagonal secundária:
 
 \begin{equation*}
 \det(A) = \det \begin{bmatrix} a & b \\ c & d \end{bmatrix} = (a \cdot d) - (b \cdot c)
@@ -51,7 +51,7 @@ Para matrizes de ordem 3, a Regra de Sarrus destaca-se como o método clássico 
 
 Os sistemas lineares representam conjuntos de equações que devem ser satisfeitas simultaneamente. Na computação gráfica, a resolução desses sistemas é o que permite encontrar interseções de retas e planos ou converter coordenadas entre diferentes espaços. O método mais robusto e utilizado para tal fim é a Eliminação Gaussiana, ou escalonamento. Conforme \citeonline{strang2016}, este algoritmo transforma a matriz aumentada do sistema em uma forma escalonada por linhas através de operações elementares: troca de linhas, multiplicação por escalar não nulo e substituição de uma linha pela soma de si mesma com o múltiplo de outra. A partir da forma triangular obtida, o sistema é resolvido por \textbf{substituição retroativa}, determinando-se as incógnitas de baixo para cima. Este processo não apenas resolve o sistema, mas também revela a consistência e a dependência linear das equações envolvidas.
 
-Geometricamente, resolver um sistema de ordem 3 com solução única implica em encontrar o ponto exato de interseção entre os planos no espaço tridimensional ($\mathbb{R}^3$), conforme ilustrado na Figura \ref{fig:intersecao_planos}.
+Geometricamente, resolver um sistema de ordem 3 com solução única implica encontrar o ponto exato de interseção entre os planos no espaço tridimensional ($\mathbb{R}^3$), conforme ilustrado na Figura \ref{fig:intersecao_planos}.
 
 \begin{figure}[H]
     \centering
