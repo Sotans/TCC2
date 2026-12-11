@@ -77,26 +77,26 @@ O fluxo de interação entre o estudante e a plataforma, que detalha essa media�
     \caption{Fluxograma do processo de \textit{feedback} mediado no CG.lab.}
     \label{fig:fluxo_feedback}
     \begin{tikzpicture}[
-        font=\footnotesize, >=Stealth, node distance=6mm and 7mm,
-        caixa/.style={draw, rectangle, minimum height=9mm, text width=24mm, align=center},
-        terminal/.style={draw, rounded rectangle, minimum height=9mm, text width=20mm, align=center, fill=gray!10},
-        decisao/.style={draw, diamond, aspect=1.6, inner sep=1pt, text width=15mm, align=center},
+        font=\normalsize, >=Stealth, node distance=9mm and 30mm,
+        caixa/.style={draw, rectangle, minimum height=12mm, text width=42mm, align=center},
+        terminal/.style={draw, rounded rectangle, minimum height=11mm, text width=40mm, align=center, fill=gray!10},
+        decisao/.style={draw, diamond, aspect=2, inner sep=2pt, text width=30mm, align=center},
         plataforma/.style={caixa, draw=blue!60!black, thick, fill=blue!8},
         sucesso/.style={caixa, draw=green!45!black, thick, fill=green!8}]
-        \node[terminal]                         (est)  {Estudante};
-        \node[caixa, right=of est]              (res)  {Resolve o exercício};
-        \node[decisao, right=of res]            (cor)  {Resposta correta?};
-        \node[sucesso, right=10mm of cor]       (ok)   {Mensagem de acerto};
-        \node[terminal, right=of ok]            (prox) {Próximo exercício};
-        \node[plataforma, below=12mm of cor]    (dica) {Mensagem de erro e dica contextualizada};
-        \node[caixa] at (res |- dica)            (rev)  {Revisa o raciocínio};
-        \draw[->] (est) -- (res);
-        \draw[->] (res) -- (cor);
-        \draw[->] (cor) -- node[above]{Sim} (ok);
-        \draw[->] (ok) -- (prox);
-        \draw[->] (cor) -- node[right]{Não} (dica);
-        \draw[->] (dica) -- (rev);
-        \draw[->] (rev) -- node[left]{Tenta novamente} (res);
+        \node[terminal]                        (est)  {Estudante};
+        \node[caixa, below=of est]             (res)  {Resolve o exercício};
+        \node[decisao, below=of res]           (cor)  {Resposta correta?};
+        \node[sucesso, below=of cor]           (ok)   {Mensagem de acerto};
+        \node[terminal, below=of ok]           (prox) {Próximo exercício};
+        \node[plataforma, right=of cor]        (dica) {Mensagem de erro e dica contextualizada};
+        \node[caixa] at (dica |- res)          (rev)  {Revisa o raciocínio};
+        \draw[->, thick] (est) -- (res);
+        \draw[->, thick] (res) -- (cor);
+        \draw[->, thick] (cor) -- node[right]{Sim} (ok);
+        \draw[->, thick] (ok) -- (prox);
+        \draw[->, thick] (cor) -- node[above]{Não} (dica);
+        \draw[->, thick] (dica) -- (rev);
+        \draw[->, thick] (rev) -- node[above]{Tenta novamente} (res);
     \end{tikzpicture}
     \fonte{Elaborado pelo autor (2026).}
 \end{figure}
