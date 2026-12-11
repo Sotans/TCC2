@@ -20,15 +20,15 @@ A primeira fase do ciclo metodológico consistiu em uma avaliação crítica da 
 inicial da plataforma CG.lab. Para que o levantamento de requisitos de melhoria não se
 baseasse apenas em heurísticas teóricas de design, foi conduzida uma pesquisa de
 usabilidade diagnóstica de caráter exploratório no laboratório de informática da
-instituição. O experimento preliminar contou com a participação de 33 alunos da
-disciplina de Computação Gráfica, que utilizaram a plataforma sob condições controladas
-de hardware e tempo. A participação foi voluntária e condicionada à concordância com um
+instituição, no início do semestre letivo, em 13 de maio de 2026. A atividade contou com
+a participação de 33 alunos das turmas de Álgebra Linear, que utilizaram a versão original
+da plataforma sob condições controladas de hardware e tempo. A participação foi voluntária e condicionada à concordância com um
 Termo de Consentimento Livre e Esclarecido (TCLE), que informou os objetivos da pesquisa,
 o caráter anônimo das respostas e a possibilidade de desistência a qualquer momento.
 
 Adicionalmente, o levantamento de requisitos fundamentou-se na análise documental do trabalho original de \citeonline{damiano2025}. A revisão da documentação e da arquitetura da versão precursora permitiu extrair uma série de funcionalidades que haviam sido mapeadas inicialmente no escopo do projeto, mas que não foram implementadas na versão final por restrições de prazo ou escopo da época. Esses requisitos, agora classificados como prioritários, foram integrados ao novo conjunto de demandas, permitindo dar continuidade ao projeto original com foco no que ainda restava ser desenvolvido.
 
-Imediatamente após a interação, os usuários responderam a um questionário estruturado. A extração de dados qualitativos focou-se nas perguntas abertas que solicitavam o mapeamento das dificuldades enfrentadas e das melhorias desejadas. As respostas foram submetidas a um processo de categorização temática, o que permitiu agrupar o \textit{feedback} empírico em quatro grandes eixos de limitações estruturais, conforme ilustra a Figura \ref{fig:diagnostico_limitacoes}.
+Imediatamente após a interação, os usuários responderam a um questionário estruturado, composto por nove afirmações em escala Likert e três perguntas abertas, o mesmo instrumento posteriormente reaplicado na validação da versão aprimorada (Subseção \ref{subsec:instrumento}). A extração de dados qualitativos focou-se nas perguntas abertas que solicitavam o mapeamento das dificuldades enfrentadas e das melhorias desejadas. As respostas foram submetidas a um processo de categorização temática, o que permitiu agrupar o \textit{feedback} empírico em quatro grandes eixos de limitações estruturais, conforme ilustra a Figura \ref{fig:diagnostico_limitacoes}.
 
 \begin{figure}[!ht]
     \centering
@@ -156,8 +156,9 @@ O quarto módulo estendeu a classificação de sistemas lineares para três vari
 A avaliação da plataforma CG.lab foi conduzida por meio de um estudo exploratório de
 caráter qualiquantitativo, realizado de forma remota. O processo consistiu na interação
 autônoma dos estudantes com a ferramenta, seguida pela aplicação de um questionário de
-avaliação. O instrumento utilizado foi o mesmo aplicado na etapa de diagnóstico
-(Seção \ref{sec:diagnostico}), sobre a versão original da plataforma, o que permitiu
+avaliação. A avaliação foi realizada com as mesmas turmas de Álgebra Linear que
+participaram da etapa de diagnóstico (Seção \ref{sec:diagnostico}), por meio do mesmo
+instrumento então aplicado sobre a versão original da plataforma, o que permitiu
 comparar as percepções dos estudantes sobre as duas versões. O foco desta etapa foi
 analisar o impacto das reestruturações pedagógicas do sistema, verificando a percepção dos
 estudantes quanto à contribuição da plataforma para a compreensão introdutória da
@@ -166,8 +167,9 @@ estudantes quanto à contribuição da plataforma para a compreensão introdutó
 \subsection{Perfil dos Participantes e Condições de Aplicação}
 A avaliação foi realizada de forma remota, entre os dias 7 e 9 de dezembro de 2026.
 Participaram 11 estudantes voluntários do curso de Ciência da Computação, matriculados na
-disciplina de Álgebra Linear da Universidade Federal do Ceará (UFC), Campus Russas. O
-convite foi enviado por meio do Sistema Integrado de Gestão de Atividades Acadêmicas
+disciplina de Álgebra Linear da Universidade Federal do Ceará (UFC), Campus Russas. As
+mesmas turmas que realizaram a atividade de diagnóstico no início do semestre foram
+convidadas a participar da validação. O convite foi enviado por meio do Sistema Integrado de Gestão de Atividades Acadêmicas
 (SIGAA), pelo qual também foram disponibilizados os endereços da plataforma e do
 questionário. Foram recebidas 13 respostas; nos dois casos em que um mesmo participante
 respondeu duas vezes, considerou-se apenas a primeira resposta. Os participantes
@@ -187,6 +189,7 @@ contextualizadas após respostas incorretas. Concluída a interação, o questio
 avaliação foi disponibilizado aos participantes para preenchimento on-line.
 
 \subsection{Instrumento de Coleta de Dados}
+\label{subsec:instrumento}
 Após a interação com a plataforma, os participantes responderam a um questionário on-line
 estruturado, aplicado por meio da técnica de \textit{survey}. Em relação ao instrumento
 previsto no planejamento deste trabalho, optou-se por reaplicar o questionário utilizado
@@ -298,4 +301,4 @@ análise acadêmica e ao aprimoramento da ferramenta.
 
 Por fim, reconhece-se a existência de ameaças à validade do estudo. A aplicação remota, sem supervisão, reduziu o viés de reatividade, situação na qual o aluno altera seu comportamento ou se torna menos crítico nas respostas por se sentir observado. Em contrapartida, introduziu outras limitações. Primeiro, as condições de uso não foram controladas: os participantes utilizaram equipamentos, conexões e ambientes distintos e, embora orientados a usar um computador, não é possível assegurar que todos o fizeram; em telas com largura inferior a 1024 pixels, as questões com representação gráfica não são exibidas. Segundo, como o tempo foi livre e não houve acompanhamento, não houve controle sobre o tempo dedicado por cada participante à plataforma nem sobre quais módulos foram efetivamente percorridos. Terceiro, a participação voluntária pode ter atraído os estudantes mais engajados com a disciplina, o que tende a favorecer avaliações positivas.
 
-Quanto à comparação com o diagnóstico, as duas aplicações diferiram em aspectos além da versão da plataforma: o diagnóstico foi realizado presencialmente e sob supervisão, com 33 estudantes da disciplina de Computação Gráfica, que avaliaram os módulos de pontos e vetores, enquanto a avaliação da versão aprimorada foi realizada remotamente, com 11 estudantes da disciplina de Álgebra Linear, que avaliaram módulos de conteúdo mais denso. Além disso, as afirmações L6 a L8 referem-se a recursos da versão original e, por isso, não avaliam diretamente os módulos desenvolvidos neste trabalho. Por essas razões, a comparação entre as duas aplicações tem caráter descritivo e não permite atribuir as diferenças observadas exclusivamente às alterações realizadas na plataforma.
+Quanto à comparação com o diagnóstico, embora as duas aplicações tenham envolvido as mesmas turmas de Álgebra Linear e o mesmo instrumento, elas diferiram em aspectos além da versão da plataforma: o diagnóstico foi realizado presencialmente e sob supervisão, com 33 estudantes que avaliaram os módulos de pontos e vetores, enquanto a avaliação da versão aprimorada foi realizada remotamente, com 11 estudantes que avaliaram módulos de conteúdo mais denso. Como as respostas não foram pareadas por participante, as duas amostras foram tratadas como independentes. Além disso, as afirmações L6 a L8 referem-se a recursos da versão original e, por isso, não avaliam diretamente os módulos desenvolvidos neste trabalho. Por essas razões, a comparação entre as duas aplicações tem caráter descritivo e não permite atribuir as diferenças observadas exclusivamente às alterações realizadas na plataforma.
