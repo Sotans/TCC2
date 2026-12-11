@@ -46,13 +46,13 @@ O desenvolvimento manteve a pilha tecnológica adotada na versão original da pl
 
 \subsection{Fluxo de \textit{Feedback} e Dicas Contextualizadas}
 
-A Figura \ref{fig:res-dica} ilustra o mecanismo de assistência descrito na Subseção \ref{subsec:mecanismos}. Após uma resposta incorreta, a plataforma exibe a mensagem de erro e a opção de tentar novamente; ao acionar o botão de dica, no canto inferior direito, o estudante recebe uma orientação específica para o equívoco cometido. No exemplo, o estudante que escolheu o valor $a \cdot d + b \cdot c$ para o determinante de uma matriz $2 \times 2$ é lembrado de que a fórmula envolve uma subtração, sem que a resposta correta seja apresentada.
+A Figura \ref{fig:res-dica} ilustra o mecanismo de assistência descrito na Subseção \ref{subsec:mecanismos}. Após uma resposta incorreta, a plataforma exibe a mensagem de erro e a opção de tentar novamente; ao acionar o botão de dica, exibido no canto inferior direito da tela, o estudante recebe uma orientação específica para o equívoco cometido. No exemplo, o estudante que escolheu o valor $a \cdot d + b \cdot c$ para o determinante de uma matriz $2 \times 2$ é lembrado de que a fórmula envolve uma subtração, sem que a resposta correta seja apresentada.
 
 \begin{figure}[H]
     \centering
-    \caption{Mensagem de erro e dica contextualizada no cálculo do determinante.}
+    \caption{Mensagem de erro (à esquerda) e dica contextualizada (à direita) no cálculo do determinante.}
     \label{fig:res-dica}
-    \includegraphics[width=0.8\textwidth]{figuras/cap5-feedback-dica.png}
+    \includegraphics[width=\textwidth]{figuras/cap5-feedback-dica.png}
     \fonte{Elaborado pelo autor (2026).}
 \end{figure}
 
@@ -62,21 +62,18 @@ As Figuras \ref{fig:res-soma} e \ref{fig:res-multiplicacao} ilustram as duas mec
 
 \begin{figure}[H]
     \centering
-    \begin{minipage}[t]{0.47\textwidth}
-        \centering
-        \caption{Preenchimento da matriz resultado de uma soma.}
-        \label{fig:res-soma}
-        \includegraphics[width=\textwidth]{figuras/cap5-matriz-soma.png}
-        \fonte{Elaborado pelo autor (2026).}
-    \end{minipage}
-    \hfill
-    \begin{minipage}[t]{0.47\textwidth}
-        \centering
-        \caption{Verificação da compatibilidade de ordens no produto de matrizes.}
-        \label{fig:res-multiplicacao}
-        \includegraphics[width=\textwidth]{figuras/cap5-matriz-multiplicacao.png}
-        \fonte{Elaborado pelo autor (2026).}
-    \end{minipage}
+    \caption{Preenchimento da matriz resultante de uma soma.}
+    \label{fig:res-soma}
+    \includegraphics[width=0.6\textwidth]{figuras/cap5-matriz-soma.png}
+    \fonte{Elaborado pelo autor (2026).}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \caption{Verificação da compatibilidade de ordens no produto de matrizes.}
+    \label{fig:res-multiplicacao}
+    \includegraphics[width=0.6\textwidth]{figuras/cap5-matriz-multiplicacao.png}
+    \fonte{Elaborado pelo autor (2026).}
 \end{figure}
 
 \subsection{Módulo 2: Determinantes}
@@ -185,11 +182,11 @@ A comparação das respostas abertas entre as duas aplicações evidencia a prin
     \fonte{Elaborado pelo autor.}
 \end{figure}
 
-A ambiguidade dos enunciados, principal limitação apontada no diagnóstico, apresentou a redução mais expressiva: a frequência de menções caiu de 0,48 para 0,18 por participante, uma redução de aproximadamente 60\%. Enquanto, na versão original, os estudantes relatavam que ``algumas questões tinham enunciados ambíguos'' e que ``as perguntas não estavam tão bem formuladas'', na versão aprimorada as duas menções registradas referem-se a um erro de redação em um exercício de um módulo da versão original (P5) e a uma dificuldade inicial de interpretação de atividades gráficas, superada ao longo dos exercícios (P3). Esse resultado é coerente com a reestruturação dos enunciados descrita na Subseção \ref{subsec:modulos}, que introduziu a frase-resposta e a definição dos termos técnicos no próprio enunciado.
+A ambiguidade dos enunciados, principal limitação apontada no diagnóstico, apresentou a redução mais expressiva: a frequência de menções caiu de 0,48 para 0,18 por participante, uma redução de 62,5\%. Enquanto, na versão original, os estudantes relatavam que ``algumas questões tinham enunciados ambíguos'' e que ``as perguntas não estavam tão bem formuladas'', na versão aprimorada as duas menções registradas referem-se a um erro de redação em um exercício de um módulo da versão original (P5) e a uma dificuldade inicial de interpretação de atividades gráficas, superada ao longo dos exercícios (P3). Esse resultado é coerente com a reestruturação dos enunciados descrita na Subseção \ref{subsec:modulos}, que introduziu a frase-resposta e a definição dos termos técnicos no próprio enunciado.
 
 A ausência de suporte teórico prévio também foi menos mencionada, caindo de 0,33 para 0,18 menções por participante. Ainda assim, os pedidos por ``mais exemplos resolvidos antes das atividades'' (P3) e por ``um tutorial de cada coisa mostrando um exemplo'' (P8) indicam que essa lacuna, não abordada pelas implementações deste trabalho, permanece como oportunidade de melhoria.
 
-Por outro lado, as menções relacionadas à usabilidade e à interface aumentaram. A análise dessas respostas, contudo, revela uma mudança na natureza das demandas: em vez de dificuldades para compreender o que as atividades pediam, os participantes sugeriram refinamentos de conveniência, como atalhos de teclado para preencher as matrizes (P9), um contador de questões na própria página do exercício (P6), cores na barra de progresso para distinguir as atividades concluídas (P4) e uma forma de contabilizar os erros (P7). Três participantes (P5, P10 e P11) relataram a impossibilidade de utilizar a plataforma no celular, limitação associada à aplicação remota e já discutida na Subseção \ref{subsec:ameacas}. Esse deslocamento indica que, superadas as barreiras de compreensão das tarefas, a atenção dos estudantes passou a recair sobre aspectos de conforto e eficiência no uso da ferramenta.
+Por outro lado, as menções relacionadas à usabilidade e à interface aumentaram: todos os 11 participantes registraram ao menos uma dificuldade ou sugestão desse tipo. A análise dessas respostas, contudo, revela uma mudança na natureza das demandas: em vez de dificuldades para compreender o que as atividades pediam, os participantes sugeriram refinamentos de conveniência, como atalhos de teclado para preencher as matrizes (P9), um contador de questões na própria página do exercício (P6), cores na barra de progresso para distinguir as atividades concluídas (P4) e uma forma de contabilizar os erros (P7). Três participantes (P5, P10 e P11) relataram a impossibilidade de utilizar a plataforma no celular, limitação associada à aplicação remota e já discutida na Subseção \ref{subsec:ameacas}. As respostas sugerem uma mudança no perfil das demandas relatadas, com maior presença de sugestões de interface e de dificuldades de acesso por dispositivos móveis. Essa diferença deve ser interpretada considerando as condições distintas das aplicações.
 
 \subsection{Compreensão Visual e Aceitação da Plataforma}
 
@@ -219,11 +216,11 @@ A Tabela \ref{tab:likert} apresenta os resultados das afirmações fechadas na a
     \fonte{Elaborado pelo autor. \textsuperscript{*}Afirmação de redação negativa: valores menores indicam percepção mais favorável.}
 \end{table}
 
-O resultado de maior destaque refere-se à afirmação L9, que mede a dificuldade de compreender transformações matriciais apenas pela visualização gráfica. Na versão aprimorada, a concordância com essa afirmação foi de 36\%, contra 56\% no diagnóstico da versão original, e a média caiu de 3,59 para 2,91. Trata-se da única afirmação que avalia diretamente a compreensão de transformações por meio da representação visual, e o resultado indica que os estudantes encontraram menos dificuldade nessa tarefa na versão aprimorada.
+O resultado de maior destaque refere-se à afirmação L9, que mede a dificuldade de compreender transformações matriciais apenas pela visualização gráfica. Na versão aprimorada, a concordância com essa afirmação foi de 36\%, contra 56\% no diagnóstico da versão original, e a média caiu de 3,59 para 2,91. Trata-se da única afirmação que avalia diretamente a compreensão de transformações por meio da representação visual, e o resultado sugere que os participantes da validação relataram menos dificuldade nessa tarefa.
 
-Todas as afirmações de redação positiva obtiveram média igual ou superior a 4, atingindo o critério de avaliação favorável definido na Subseção \ref{subsec:analise}, com concordância entre 73\% e 100\%. Destacam-se a afirmação L2, sobre a contribuição dos materiais visuais, com concordância unânime, e a afirmação L1, segundo a qual os exercícios contribuíram para fixar o conteúdo, com 91\% de concordância. Esses resultados foram obtidos em condições mais exigentes que as do diagnóstico, uma vez que os estudantes utilizaram a plataforma sozinhos, sem supervisão, e com conteúdos de maior densidade, como determinantes e sistemas lineares.
+Todas as afirmações de redação positiva obtiveram média igual ou superior a 4, atingindo o critério de avaliação favorável definido na Subseção \ref{subsec:analise}, com concordância entre 73\% e 100\%. Destacam-se a afirmação L2, sobre a contribuição dos materiais visuais, com concordância unânime, e a afirmação L1, segundo a qual os exercícios contribuíram para fixar o conteúdo, com 91\% de concordância. Esses resultados foram obtidos com uso remoto, sem supervisão, e com conteúdos de maior densidade, como determinantes e sistemas lineares.
 
-As respostas abertas reforçam esse quadro. Dos dez participantes que utilizaram os novos módulos, nove citaram ao menos um deles como o conteúdo que mais contribuiu para o seu entendimento: os sistemas lineares em três dimensões e os determinantes foram citados por três participantes cada; os sistemas lineares com representação por retas, por três; e os fundamentos de matrizes, por dois. Os participantes destacaram que ``a representação gráfica das retas facilitou a compreensão das soluções dos sistemas'' e que a plataforma mostrou ``na prática como as matrizes podem alterar a área de uma figura'' (P3), que ``a forma como o espaço tridimensional foi implementado permitindo a navegação facilitou muito a compreensão'' (P4) e que ``as dicas também são bem interessantes'' (P6). Uma participante relatou que, tendo tido dificuldades com matrizes em sala de aula, ``o app me ajudou a entender'' (P10).
+As respostas abertas reforçam esse quadro. Dos dez participantes que utilizaram os novos módulos --- um dos 11 declarou ter utilizado apenas módulos da versão original ---, nove citaram ao menos um deles como o conteúdo que mais contribuiu para o seu entendimento: os sistemas lineares em três dimensões e os determinantes foram citados por três participantes cada; os sistemas lineares com representação por retas, por três; e os fundamentos de matrizes, por dois. Os participantes destacaram que ``a representação gráfica das retas facilitou a compreensão das soluções dos sistemas'' e que a plataforma mostrou ``na prática como as matrizes podem alterar a área de uma figura'' (P3), que ``a forma como o espaço tridimensional foi implementado permitindo a navegação facilitou muito a compreensão'' (P4) e que ``as dicas também são bem interessantes'' (P6). Uma participante relatou que, tendo tido dificuldades com matrizes em sala de aula, ``o app me ajudou a entender'' (P10).
 
 \subsection{Comparação entre as Aplicações}
 
@@ -250,7 +247,7 @@ A Tabela \ref{tab:comparacao} compara as médias e os percentuais de concordânc
         L9\textsuperscript{*} & 3,59 (1,29) & 56\% & 2,91 (1,45) & 36\% & 0,162 \\
         \bottomrule
     \end{tabular}
-    \fonte{Elaborado pelo autor. Na versão original, 33 estudantes enviaram 33 respostas; uma delas foi preenchida em conjunto por dois estudantes e outra foi descartada por duplicidade, resultando em 32 respostas analisadas. \textsuperscript{*}Afirmação de redação negativa.}
+    \fonte{Elaborado pelo autor. Na versão original, 33 estudantes enviaram 33 submissões: uma delas foi preenchida em conjunto por dois estudantes e mantida como uma única resposta, e outra foi descartada por duplicidade, resultando em 32 respostas analisadas. \textsuperscript{*}Afirmação de redação negativa.}
 \end{table}
 
-Nenhuma das diferenças entre as duas aplicações foi estatisticamente significativa ao nível de 5\%. Nas afirmações de L1 a L8, as médias da versão aprimorada foram ligeiramente inferiores às do diagnóstico, enquanto a afirmação L9 apresentou a variação mais favorável. A leve redução nas afirmações de L1 a L5 deve ser interpretada à luz das diferenças entre as aplicações descritas na Subseção \ref{subsec:ameacas}. O diagnóstico foi realizado de forma presencial e supervisionada, condição sujeita ao viés de reatividade, e apresentou concentração de respostas no valor máximo da escala, o que deixava pouca margem para aumento. A avaliação da versão aprimorada, por sua vez, foi realizada remotamente e sem supervisão, com conteúdos de maior complexidade. Nesse contexto, a ausência de diferenças significativas indica que a plataforma manteve um nível elevado de aceitação mesmo ao incorporar conteúdos mais densos, enquanto as melhorias se manifestaram de forma mais clara na redução das dificuldades de compreensão, tanto nas respostas abertas quanto na afirmação L9.
+Nenhuma das diferenças entre as duas aplicações foi estatisticamente significativa ao nível de 5\%. Nas afirmações de L1 a L8, as médias da versão aprimorada foram ligeiramente inferiores às do diagnóstico, enquanto a afirmação L9 apresentou a variação mais favorável. Esses resultados devem ser interpretados à luz das diferenças entre as aplicações descritas na Subseção \ref{subsec:ameacas}: o diagnóstico foi realizado presencialmente e sob supervisão e apresentou concentração de respostas no valor máximo da escala, enquanto a avaliação da versão aprimorada foi realizada remotamente, com outros participantes e com conteúdos de maior densidade. A versão aprimorada apresentou avaliações favoráveis nas afirmações positivas, com médias iguais ou superiores a 4. Embora tenham sido observadas diferenças descritivas entre as aplicações, os resultados não permitem concluir pela equivalência entre as versões nem atribuir as variações exclusivamente às modificações realizadas.
