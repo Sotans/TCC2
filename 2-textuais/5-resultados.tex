@@ -6,7 +6,7 @@ Este capítulo apresenta os resultados obtidos neste trabalho. Inicialmente, a S
 \section{A Plataforma CG.lab Aprimorada}
 \label{sec:plataforma}
 
-A versão aprimorada da plataforma está disponível publicamente em \url{https://cg-lab-lovat.vercel.app}. Os quatro módulos desenvolvidos neste trabalho são acessados a partir da página inicial, ao lado dos módulos da versão original. Ao selecionar um módulo, o estudante visualiza a lista de exercícios, com o título e o enunciado resumido de cada questão, conforme ilustra a Figura \ref{fig:res-modulo}.
+Como resultado do desenvolvimento, foram produzidos quatro módulos, que somam 119 exercícios distribuídos em 16 famílias (Quadro \ref{quadro:modulos}), todos com dicas contextualizadas e construídos sobre quatro formatos de interação. A versão aprimorada da plataforma está disponível publicamente em \url{https://cg-lab-lovat.vercel.app}. Os quatro módulos desenvolvidos neste trabalho são acessados a partir da página inicial, ao lado dos módulos da versão original. Ao selecionar um módulo, o estudante visualiza a lista de exercícios, com o título e o enunciado resumido de cada questão, conforme ilustra a Figura \ref{fig:res-modulo}.
 
 \begin{figure}[H]
     \centering
@@ -15,6 +15,34 @@ A versão aprimorada da plataforma está disponível publicamente em \url{https:
     \includegraphics[width=0.9\textwidth]{figuras/cap5-modulo-matrizes.png}
     \fonte{Elaborado pelo autor (2026).}
 \end{figure}
+
+\subsection{Tecnologias Utilizadas}
+\label{subsec:tecnologias}
+
+O desenvolvimento manteve a pilha tecnológica adotada na versão original da plataforma \cite{damiano2025}, o que permitiu reaproveitar a arquitetura existente e concentrar o esforço na criação dos novos módulos e mecanismos de apoio. O Quadro \ref{quadro:tecnologias} apresenta as tecnologias e ferramentas utilizadas e o papel de cada uma no projeto.
+
+\begin{quadro}[H]
+    \centering
+    \caption{Tecnologias e ferramentas utilizadas no desenvolvimento}
+    \label{quadro:tecnologias}
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular}{|p{3.6cm}|p{3.6cm}|p{7.4cm}|}
+        \hline
+        \textbf{Categoria} & \textbf{Tecnologia} & \textbf{Papel no projeto} \\ \hline
+        Linguagem & TypeScript & Linguagem de programação, com tipagem estática para aumentar a confiabilidade do código \\ \hline
+        \textit{Framework} web & Next.js & Estrutura da aplicação, rotas das páginas de módulos e exercícios \\ \hline
+        Visualização 2D & Mafs & Planos cartesianos interativos com vetores e retas \\ \hline
+        Visualização 3D & React Three Fiber & Cena tridimensional dos planos no módulo de Sistemas Lineares em 3D \\ \hline
+        Interface & shadcn-ui & Componentes visuais padronizados, como botões e cartões \\ \hline
+        Estado da aplicação & Zustand & Gerenciamento do estado das cenas e dos exercícios \\ \hline
+        \textit{Backend} & Convex & Banco de dados e autenticação de usuários \\ \hline
+        Hospedagem & Vercel & Publicação da aplicação na web \\ \hline
+        Ambiente de desenvolvimento & Visual Studio Code & Editor de código utilizado na implementação \\ \hline
+        Controle de versão & Git e GitHub & Versionamento do código-fonte e hospedagem do repositório \\ \hline
+    \end{tabular}
+    \vspace{0.1cm}
+    \fonte{Elaborado pelo autor.}
+\end{quadro}
 
 \subsection{Fluxo de \textit{Feedback} e Dicas Contextualizadas}
 
