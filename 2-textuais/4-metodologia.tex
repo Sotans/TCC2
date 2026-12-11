@@ -46,11 +46,11 @@ Adicionalmente, as limitações de usabilidade e interface (10 menções), como 
 
 \subsection{Síntese do Diagnóstico}
 
-A avaliação da versão inicial do CG.lab demonstrou que, embora a ferramenta cumprisse bem o seu papel de experimentação gráfica, ela apresentava limitações para funcionar como um ambiente de aprendizagem autônomo. O problema central relatado pelos usuários não estava na representação visual da matemática em si, mas na ausência de uma estrutura de apoio conceito conhecido na literatura educacional como \textit{scaffolding} (andaime pedagógico) capaz de preparar e guiar o aluno durante a resolução das atividades.
+A avaliação da versão inicial do CG.lab demonstrou que, embora a ferramenta cumprisse bem o seu papel de experimentação gráfica, ela apresentava limitações para funcionar como um ambiente de aprendizagem autônomo. O problema central relatado pelos usuários não estava na representação visual da matemática em si, mas na ausência de uma estrutura de apoio --- conceito conhecido na literatura educacional como \textit{scaffolding} (andaime pedagógico) --- capaz de preparar e guiar o aluno durante a resolução das atividades.
 
 A dependência exclusiva do conhecimento prévio do estudante, somada à falta de materiais de revisão e à utilização de enunciados ambíguos, acabava transformando o uso do \textit{software} em um processo frustrante de tentativa e erro. Além disso, as limitações de navegação e a falta de opções na interface exigiam um esforço técnico extra do usuário, desviando o seu foco do aprendizado principal.
 
-O diagnóstico evidenciou que a refatoração do sistema exigia ir além de simples ajustes estéticos. O desenvolvimento exige a melhoria nessas três falhas na jornada de aprendizagem do usuário:
+O diagnóstico evidenciou que a refatoração do sistema exigia ir além de simples ajustes estéticos. O diagnóstico indicou três aspectos da jornada de aprendizagem do usuário que demandavam aprimoramento:
 
 \begin{enumerate}[label=\Roman*.]
     \item \textbf{Ausência de Suporte Teórico Prévio (\textit{Scaffolding}):} A plataforma carecia de tutoriais rápidos, resumos de fórmulas e exemplos visuais que antecedessem os exercícios. A resolução deste problema visa nivelar o conhecimento base do aluno, fornecendo o  "andaime"  necessário para que ele consiga interagir com as práticas matemáticas sem depender exclusivamente da memória;
@@ -60,7 +60,7 @@ O diagnóstico evidenciou que a refatoração do sistema exigia ir além de simp
     \item \textbf{Rigidez na Progressão das Atividades:} A obrigatoriedade de acerto para avançar gerava bloqueios na trilha de aprendizado. A resolução deste obstáculo demanda a implementação de uma funcionalidade para pular questões, garantindo flexibilidade na navegação e evitando a frustração do estudante diante de dificuldades pontuais.
 \end{enumerate}
 
-Esses problemas orientaram o escopo da etapa de implementação, sob a perspectiva de que a aplicação de melhorias direcionadas resultaria em um ambiente de aprendizagem mais promissor, convertendo o sistema em uma ferramenta não apenas interativa, mas didaticamente fundamentada para resolver as dificuldades reais dos alunos.
+O diagnóstico identificou, portanto, demandas de suporte teórico prévio, de clareza dos enunciados e de flexibilidade de progressão. Neste trabalho, foram priorizadas a reestruturação dos enunciados, a implementação de dicas contextualizadas e a expansão dos módulos. A flexibilidade de progressão foi atendida na plataforma por controles que permitem navegar entre as questões sem a obrigatoriedade de acerto, desenvolvidos por outro colaborador do projeto e, por isso, não incluídos entre as contribuições deste trabalho. O suporte teórico prévio foi mantido como trabalho futuro.
 
 
 \section{Desenvolvimento e Implementação}
@@ -87,7 +87,7 @@ Com base nas diretrizes estabelecidas no diagnóstico, a etapa de desenvolviment
 
 A fim de reduzir a frustração durante a resolução dos problemas e fornecer um retorno mais claro, a plataforma passou a atuar como mediadora ativa da aprendizagem, conforme o fluxo apresentado na Figura \ref{fig:fluxo_feedback}. Ao confirmar uma resposta, o estudante recebe um \textit{feedback} imediato: em caso de acerto, uma mensagem de confirmação e a opção de seguir para o próximo exercício; em caso de erro, a mensagem ``Resposta incorreta. Tente novamente'', acompanhada da opção de refazer a questão.
 
-A partir do primeiro erro, torna-se disponível um botão de dica, que exibe uma orientação contextualizada para a questão. Em consonância com a Zona de Desenvolvimento Proximal \cite{vygotsky1978}, a dica não apresenta diretamente a resposta, mas indica o ponto do raciocínio que precisa ser revisto. Em diversas questões de múltipla escolha, o conteúdo da dica varia conforme a alternativa incorreta selecionada, de modo a endereçar o equívoco específico cometido. No cálculo do determinante de uma matriz $2 \times 2$, por exemplo, o estudante que soma os produtos das diagonais recebe a orientação de que a fórmula envolve uma subtração, enquanto aquele que inverte a ordem dos produtos é lembrado de que o produto da diagonal principal vem primeiro. A consulta à dica é opcional, o que preserva a autonomia do estudante sobre o grau de auxílio recebido, conforme discutido no Capítulo \ref{cap:fundamentacao-teorica}.
+A partir do primeiro erro, torna-se disponível um botão de dica, que exibe uma orientação contextualizada para a questão. Em consonância com a Zona de Desenvolvimento Proximal \cite{vygotsky1978}, a dica não apresenta diretamente a resposta, mas indica o ponto do raciocínio que precisa ser revisto. Em diversas questões de múltipla escolha, o conteúdo da dica varia conforme a alternativa incorreta selecionada, de modo a endereçar o equívoco específico cometido. No cálculo do determinante de uma matriz $2 \times 2$, por exemplo, o estudante que soma os produtos das diagonais recebe a orientação de que a fórmula envolve uma subtração, enquanto aquele que inverte a ordem dos produtos é lembrado de que o produto da diagonal principal vem primeiro. A consulta à dica é opcional, o que preserva a autonomia do estudante sobre o grau de auxílio recebido, conforme discutido no Capítulo \ref{cap:fundamentacao-teorica}. Ressalta-se que a versão implementada oferece dicas contextualizadas, mas não um mecanismo adaptativo de retirada gradual do suporte conforme o desempenho do estudante.
 
 \subsection{Estruturação dos Módulos e Atividades Práticas}
 \label{subsec:modulos}
@@ -118,7 +118,7 @@ Quanto ao formato de interação, os exercícios foram construídos sobre quatro
 
 O primeiro módulo concentrou-se na familiarização com a estrutura matricial. A família de identificação de elementos e estrutura introduz a leitura de índices: o estudante localiza o valor do elemento $a_{ij}$ em matrizes quadradas, retangulares e com valores negativos, conta linhas e colunas, determina a ordem $m \times n$, identifica em que linha ou coluna está um valor, reconhece os elementos da diagonal principal e relaciona um elemento ao seu simétrico em relação a essa diagonal. Nas últimas questões da família, o estudante passa a editar a matriz, alterando o valor de uma posição indicada ou trocando dois elementos de lugar.
 
-Em seguida, as famílias de soma, subtração e multiplicação por escalar seguem uma mesma progressão: completar um único elemento faltante da matriz resultado, preencher a matriz resultado inteira, identificar o valor de um elemento específico e, por fim, preencher posições destacadas de matrizes maiores, que incluem valores decimais. A essa progressão somam-se questões conceituais próprias de cada operação, como reconhecer que $A + B = B + A$ e que $A - B \neq B - A$, encontrar o elemento incorreto em uma matriz $C$ que deveria ser $A - B$ e descobrir o escalar $k$ tal que $B = k \cdot A$.
+Em seguida, as famílias de soma, subtração e multiplicação por escalar seguem uma mesma progressão: completar um único elemento faltante da matriz resultante, preencher a matriz resultante inteira, identificar o valor de um elemento específico e, por fim, preencher posições destacadas de matrizes maiores, que incluem valores decimais. A essa progressão somam-se questões conceituais próprias de cada operação, como reconhecer que a adição de matrizes é comutativa e que a subtração, em geral, não é, encontrar o elemento incorreto em uma matriz $C$ que deveria ser $A - B$ e descobrir o escalar $k$ tal que $B = k \cdot A$.
 
 \textbf{Exemplo (Completar espaço vazio):} Complete o elemento que falta em $C = A + B$. O estudante visualiza as matrizes $A$ e $B$ totalmente preenchidas e a matriz $C$ com uma lacuna, na qual digita o valor resultante da soma dos elementos correspondentes.
 
@@ -204,7 +204,8 @@ associada à utilidade percebida prevista no TAM \cite{davis1989}; (ii) recursos
 carga cognitiva \cite{sweller1994, mayer2021}; (iii) organização e progressão do conteúdo,
 relacionada ao andaime pedagógico \cite{wood1976}; e (iv) interação no plano cartesiano.
 As afirmações desta última dimensão referem-se a recursos dos módulos da versão original
-da plataforma, como a manipulação de pontos e vetores. A afirmação L9 possui redação
+da plataforma, como a manipulação de pontos e vetores, que permaneceram disponíveis aos
+participantes durante a validação. A afirmação L9 possui redação
 negativa, de modo que, para ela, a concordância indica uma percepção desfavorável.
 
 \begin{quadro}[htb]
@@ -282,8 +283,18 @@ processo de categorização adotado na etapa de diagnóstico: as respostas foram
 codificadas e agrupadas nos quatro eixos de limitações identificados no diagnóstico
 inicial (Seção \ref{sec:diagnostico}). Como as duas aplicações tiveram números distintos de
 participantes, a frequência de cada eixo foi comparada pela razão entre o número de
-menções e o número de participantes, de modo a verificar se as limitações foram mitigadas
-pelas melhorias.
+menções e o número de participantes. A codificação foi realizada pelo autor, considerando
+em conjunto as três perguntas abertas de cada participante. Na validação, a unidade de
+contagem foi a presença de cada eixo na resposta de um participante: cada participante foi
+contabilizado no máximo uma vez por eixo, e uma mesma resposta pôde ser associada a mais de
+um eixo quando relatava demandas distintas. Para o diagnóstico, foram mantidas as contagens
+da categorização original, realizada sobre os 33 participantes daquela aplicação; por essa
+razão, a análise qualitativa do diagnóstico adota 33 como denominador, enquanto a análise
+quantitativa considera as 32 respostas válidas, uma vez que uma das submissões foi
+preenchida conjuntamente por dois estudantes e mantida como uma única resposta. Por fim,
+um dos participantes da validação declarou, nas respostas abertas, ter utilizado apenas
+módulos da versão original; sua resposta foi mantida na análise quantitativa, mas não foi
+considerada na contagem dos participantes que citaram os novos módulos.
 
 Por fim, os resultados quantitativos e qualitativos foram analisados de forma integrada
 para responder à questão de pesquisa, isto é, verificar de que forma os novos módulos e
@@ -294,11 +305,11 @@ percepção de aprendizagem dos estudantes.
 \label{subsec:ameacas}
 A pesquisa seguiu diretrizes éticas no tratamento de seres humanos. A participação foi
 voluntária, e a descrição inicial do formulário informava que o seu preenchimento
-implicava a concordância com a participação na pesquisa. Embora o formulário solicitasse
-o nome do participante, as respostas foram anonimizadas na análise, e nenhum participante
-é identificado neste trabalho. Os dados coletados foram destinados exclusivamente à
+implicava a concordância com a participação na pesquisa. A coleta não foi anônima: o
+formulário solicitava o nome do participante, e as respostas foram posteriormente
+anonimizadas na análise, de modo que nenhum participante é identificado neste trabalho. Os dados coletados foram destinados exclusivamente à
 análise acadêmica e ao aprimoramento da ferramenta.
 
-Por fim, reconhece-se a existência de ameaças à validade do estudo. A aplicação remota, sem supervisão, reduziu o viés de reatividade, situação na qual o aluno altera seu comportamento ou se torna menos crítico nas respostas por se sentir observado. Em contrapartida, introduziu outras limitações. Primeiro, as condições de uso não foram controladas: os participantes utilizaram equipamentos, conexões e ambientes distintos e, embora orientados a usar um computador, não é possível assegurar que todos o fizeram; em telas com largura inferior a 1024 pixels, as questões com representação gráfica não são exibidas. Segundo, como o tempo foi livre e não houve acompanhamento, não houve controle sobre o tempo dedicado por cada participante à plataforma nem sobre quais módulos foram efetivamente percorridos. Terceiro, a participação voluntária pode ter atraído os estudantes mais engajados com a disciplina, o que tende a favorecer avaliações positivas.
+Por fim, reconhece-se a existência de ameaças à validade do estudo. A aplicação remota, sem supervisão, pode ter reduzido o viés de reatividade, situação na qual o aluno altera seu comportamento ou se torna menos crítico nas respostas por se sentir observado. Em contrapartida, introduziu outras limitações. Primeiro, as condições de uso não foram controladas: os participantes utilizaram equipamentos, conexões e ambientes distintos e, embora orientados a usar um computador, não é possível assegurar que todos o fizeram; em telas com largura inferior a 1024 pixels, as questões com representação gráfica não são exibidas. Segundo, como o tempo foi livre e não houve acompanhamento, não houve controle sobre o tempo dedicado por cada participante à plataforma nem sobre quais módulos foram efetivamente percorridos. Terceiro, a participação voluntária pode ter atraído os estudantes mais engajados com a disciplina, o que tende a favorecer avaliações positivas.
 
-Quanto à comparação com o diagnóstico, embora as duas aplicações tenham envolvido as mesmas turmas de Álgebra Linear e o mesmo instrumento, elas diferiram em aspectos além da versão da plataforma: o diagnóstico foi realizado presencialmente e sob supervisão, com 33 estudantes que avaliaram os módulos de pontos e vetores, enquanto a avaliação da versão aprimorada foi realizada remotamente, com 11 estudantes que avaliaram módulos de conteúdo mais denso. Como as respostas não foram pareadas por participante, as duas amostras foram tratadas como independentes. Além disso, as afirmações L6 a L8 referem-se a recursos da versão original e, por isso, não avaliam diretamente os módulos desenvolvidos neste trabalho. Por essas razões, a comparação entre as duas aplicações tem caráter descritivo e não permite atribuir as diferenças observadas exclusivamente às alterações realizadas na plataforma.
+Quanto à comparação com o diagnóstico, embora as duas aplicações tenham envolvido as mesmas turmas de Álgebra Linear e o mesmo instrumento, elas diferiram em aspectos além da versão da plataforma: o diagnóstico foi realizado presencialmente e sob supervisão, com 33 estudantes que avaliaram os módulos de pontos e vetores, enquanto a avaliação da versão aprimorada foi realizada remotamente, com 11 estudantes que avaliaram módulos de conteúdo mais denso. A conferência dos nomes registrados nos dois formulários indicou que nenhum participante da validação respondeu ao questionário do diagnóstico; assim, as duas amostras são compostas por estudantes distintos das mesmas turmas, o que justifica o seu tratamento como amostras independentes. Ademais, entre maio e dezembro os estudantes cursaram a disciplina de Álgebra Linear, de modo que o maior contato com os conteúdos pode ter influenciado as percepções na segunda aplicação. Além disso, as afirmações L6 a L8 referem-se a recursos da versão original e, por isso, não avaliam diretamente os módulos desenvolvidos neste trabalho. Por essas razões, a comparação entre as duas aplicações tem caráter descritivo e não permite atribuir as diferenças observadas exclusivamente às alterações realizadas na plataforma.
